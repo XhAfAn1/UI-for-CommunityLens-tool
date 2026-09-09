@@ -133,7 +133,7 @@ const WatchPage = ({ videos, isDarkMode, toggleTheme, currentVideoId, activeTrai
   const [showC2PAModal, setShowC2PAModal] = useState(false);
 
   // Find video by internal ID passed via Props
-  const targetId = currentVideoId || "S1.1";
+  const targetId = currentVideoId || "P6";
   const currentVideo = videos.find(v => v.id === targetId);
 
   // Initialize analytics tracking (auto-disables if uid is absent)
@@ -174,27 +174,7 @@ const WatchPage = ({ videos, isDarkMode, toggleTheme, currentVideoId, activeTrai
           How this was made
         </h1>
 
-        {(currentVideo.id === "S7.1" || currentVideo.id === "video13") && (activeTrainingStep === undefined || activeTrainingStep >= 5) && (
-          <div className="relative">
-            <button
-              id="training-c2pa-button"
-              onClick={(e) => {
-                e.stopPropagation();
-                setShowC2PAModal(!showC2PAModal);
-              }}
-              className={`flex items-center gap-1.5 px-3 py-1 rounded-full border transition-all hover:scale-[1.02] active:scale-95 shadow-sm ${isDarkMode ? 'bg-zinc-800 border-zinc-600 text-white hover:bg-zinc-700' : 'bg-white border-gray-300 text-black hover:bg-gray-50'}`}
-            >
-              <div className={`flex items-center justify-center w-4 h-4 rounded-full border font-bold text-[8px] ${isDarkMode ? 'border-white text-white' : 'border-black text-black'}`}>
-                cr
-              </div>
-              <span className="text-xs font-bold">Content Credentials</span>
-            </button>
 
-            {showC2PAModal && (
-              <ContentCredentialsCard isDarkMode={isDarkMode} onClose={() => setShowC2PAModal(false)} thumbnail={currentVideo.thumbnail} videoId={currentVideo.id} />
-            )}
-          </div>
-        )}
       </div>
 
       <div className="flex flex-col gap-1">
@@ -211,20 +191,50 @@ const WatchPage = ({ videos, isDarkMode, toggleTheme, currentVideoId, activeTrai
   return (
     <div className="flex flex-col lg:flex-row max-w-[1700px] mx-auto p-4 lg:p-6 gap-6 animate-in fade-in duration-500">
       <div className="flex-1 min-w-0">
-        <div id="training-video" className="w-full aspect-video bg-black rounded-xl overflow-hidden shadow-lg relative z-20">
+        <div className="relative">
+          <div id="training-video" className="w-full aspect-video bg-black rounded-xl overflow-hidden shadow-lg relative z-20">
 
-          {/* Custom Video Player replaces native iframe */}
-          <CustomVideoPlayer 
-            key={currentVideo.ytId} 
-            ytId={currentVideo.ytId} 
-            title={currentVideo.title} 
-          />
+            {/* Custom Video Player replaces native iframe */}
+            <CustomVideoPlayer
+              key={currentVideo.ytId}
+              ytId={currentVideo.ytId}
+              title={currentVideo.title}
+              maxDuration={currentVideo.maxDuration}
+              topOffset={currentVideo.topOffset}
+              startAt={currentVideo.startAt || (currentVideo.id === 'T2' ? 120 : 0)}
+            />
 
+          </div>
+
+          {/* C2PA Button Overlay */}
+          {(["video13", "P4", "P7", "P9", "P10", "P11", "P16", "P19", "P21", "P22", "P23"].includes(currentVideo.id)) && (activeTrainingStep === undefined || activeTrainingStep >= 5) && (
+            <div className="absolute top-4 right-4 z-50">
+              <button
+                id="training-c2pa-button"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setShowC2PAModal(!showC2PAModal);
+                }}
+                className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full border transition-all hover:scale-[1.02] active:scale-95 shadow-md ${isDarkMode ? 'bg-black/60 backdrop-blur-md border-white/20 text-white hover:bg-black/80' : 'bg-white/80 backdrop-blur-md border-black/10 text-black hover:bg-white'}`}
+              >
+                <div className={`flex items-center justify-center w-4 h-4 rounded-full border font-bold text-[8px] ${isDarkMode ? 'border-white text-white' : 'border-black text-black'}`}>
+                  cr
+                </div>
+                <span className="text-xs font-bold">Content Credentials</span>
+              </button>
+
+              {showC2PAModal && (
+                <ContentCredentialsCard isDarkMode={isDarkMode} onClose={() => setShowC2PAModal(false)} thumbnail={currentVideo.thumbnail} videoId={currentVideo.ytId} />
+              )}
+            </div>
+          )}
         </div>
 
         <div id="training-user-data">
-          <div className="mt-4">
-            <h1 className={`text-xl font-bold line-clamp-2 ${isDarkMode ? 'text-white' : 'text-black'}`}>{currentVideo.title}</h1>
+          <div className="mt-3">
+            <h1 className={`text-xl font-bold line-clamp-2 ${isDarkMode ? 'text-white' : 'text-black'}`}>
+              {currentVideo.hasCreatorDisclosure ? <><span className="text-red-500">[AI GENERATED]</span> </> : null}{currentVideo.title}
+            </h1>
 
             <div className="flex flex-wrap items-center justify-between mt-3 gap-4">
               <div className="flex flex-wrap items-center gap-3">
@@ -279,12 +289,21 @@ const WatchPage = ({ videos, isDarkMode, toggleTheme, currentVideoId, activeTrai
 
           {/* Expandable Description Box */}
           <div className={`mt-4 rounded-xl p-3 text-sm transition-all duration-200 ${isDarkMode ? 'bg-zinc-800/50' : 'bg-gray-100'} ${showMore ? '' : (isDarkMode ? 'cursor-pointer hover:bg-zinc-800' : 'cursor-pointer hover:bg-gray-200')}`} onClick={() => !showMore && setShowMore(true)}>
-            <div className={`font-bold mb-2 ${isDarkMode ? 'text-white' : 'text-black'}`}>
-              {currentVideo.views} views • {currentVideo.uploadedAt}  <span className={isDarkMode ? 'text-zinc-400' : 'text-gray-600'}></span>
+            <div className={`flex items-center justify-between mb-4`}>
+              <div className={`font-bold ${isDarkMode ? 'text-white' : 'text-black'}`}>
+                {currentVideo.views} views • {currentVideo.uploadedAt}  <span className={isDarkMode ? 'text-zinc-400' : 'text-gray-600'}></span>
+              </div>
+
+
             </div>
 
             <div className={`relative ${showMore ? '' : 'max-h-20 overflow-hidden'}`}>
               <p className={`whitespace-pre-line leading-relaxed ${isDarkMode ? 'text-white/90' : 'text-black/90'}`}>
+                {currentVideo.hasCreatorDisclosure && (
+                  <span className="block font-bold text-red-500 mb-2">
+                    Disclaimer: This video is AI-generated and makes false claims.
+                  </span>
+                )}
                 {currentVideo.description}
               </p>
             </div>
@@ -438,22 +457,22 @@ const TRAINING_STEPS = [
   {
     targetId: 'training-comments',
     title: 'Community Signals (User Comments)',
-    subtitle: 'These are insights shared by the content viewers in the comment section, reflecting how the community perceives the content. User comments often reveal what the wider community thinks about the video, including doubts or observations about whether the content is AI-generated.',
+    subtitle: 'These are insights shared by viewers of the content in the comment section, reflecting how the community perceives the content. User comments often reveal what the wider community thinks about the video, including doubts or observations about whether the content is AI-generated.',
   },
   {
     targetId: 'training-community-lens-header',
     title: 'CommunityLens',
-    subtitle: 'CommunityLens is an integrated feature on YouTube that gives you an in-depth look at what the community thinks about an AI-generated video. It uses signals like user comments to summarize how viewers perceive and trust the content, point out potential risks, and highlight references or resources shared by the community to clarify the intent of the video.',
+    subtitle: 'CommunityLens is an integrated feature on YouTube that gives you an in-depth look at what the community thinks about an AI-generated video. It uses signals like user comments to summarize how viewers perceive and trust the content, point out potential risks, and highlight references or resources shared by the community to provide additional context.',
   },
   {
     targetId: 'training-community-lens-details',
     title: 'Detailed Breakdown of CommunityLens',
-    subtitle: 'CommunityLens analyzes community signals in-depth to help viewers better understand an AI-generated video through its three features:\n1. Community Consensus: A short summary of how the community perceives and trusts the content, based on what the viewers are saying in the comments. This gives viewers a quick sense of whether they find the video reliable, misleading, or somewhere in between.\n2. Potential Risk Patterns: A list of potential risks that viewers have raised about the content, along with their risk levels and how the community typically addresses them. This helps viewers understand what concerns other viewers have noticed and how they suggest dealing with them.\n3. Community References: CommunityLens extracts the relevant and useful links, citations, and resources shared by viewers in the comments to better clarify the intent of the content. These references can help viewers verify claims in the video or learn more about the topic from sources the community trusts.',
+    subtitle: 'CommunityLens analyzes community signals to help you evaluate AI-generated videos through three features: (1) Community Consensus summarizes how viewers perceive the content\'s reliability, (2) Potential Risk Patterns highlight specific concerns raised by the community, and (3) Community References extract useful links shared by viewers to help verify claims.',
   },
   {
     targetId: 'training-c2pa-modal',
     title: 'Content Credentials with a Platform-provided C2PA Design',
-    subtitle: <>C2PA (Coalition for Content Provenance and Authenticity) is an open standard created by Adobe, Microsoft, and other industry partners to attach verifiable details to digital content, such as its digital signature, creation timeline, edits made, and the AI model used. Regarding AI-generated content, a well-designed platform-provided C2PA layout can explain these details directly on the video, helping viewers see at a glance who created the content, when and how it was generated, what AI tools were involved, and whether it has been altered since. <a href="https://c2pa.org/" target="_blank" rel="noopener noreferrer" className="font-bold underline hover:text-blue-700">Learn more about C2PA</a>.</>,
+    subtitle: <>C2PA is an open standard that attaches verifiable details to digital content. A platform-provided C2PA layout explains these details directly on the video, showing you who created the content, how it was generated, the AI tools used, and any subsequent edits. <a href="https://c2pa.org/" target="_blank" rel="noopener noreferrer" className="font-bold underline hover:text-blue-700">Learn more about C2PA</a>.</>,
   },
 ];
 
@@ -461,44 +480,48 @@ const TrainingOverlay = ({ currentStep, setCurrentStep, onFinish, variant = 'ful
   const [highlightRect, setHighlightRect] = useState(null);
   const step = TRAINING_STEPS[currentStep];
 
-  const updateHighlight = () => {
-    let el = document.getElementById(step.targetId);
-    if (!el) {
-      if (step.targetId === 'training-c2pa-modal') {
-        el = document.getElementById('training-c2pa-button');
-        setTimeout(updateHighlight, 200);
-        if (!el) return;
-      } else return;
-    }
-
-    const mainEl = document.getElementById('main-content');
-    if (mainEl) {
-      const delay = step.targetId === 'training-community-lens-details' ? 400 : 100;
-      setTimeout(() => {
-        const mainRect = mainEl.getBoundingClientRect();
-        const elRect = el.getBoundingClientRect();
-        const relativeTop = elRect.top - mainRect.top + mainEl.scrollTop;
-        const offsetPosition = relativeTop - (mainEl.offsetHeight / 2) + (elRect.height / 2);
-        mainEl.scrollTo({ top: offsetPosition, behavior: 'smooth' });
-
-        setTimeout(() => {
-          const finalRect = el.getBoundingClientRect();
-          const pad = 12;
-          setHighlightRect({
-            top: finalRect.top - pad,
-            left: finalRect.left - pad,
-            width: finalRect.width + pad * 2,
-            height: finalRect.height + pad * 2,
-          });
-        }, 1200);
-      }, delay);
-    }
-  };
-
   useEffect(() => {
+    let timeoutIds = [];
+    const updateHighlight = () => {
+      let el = document.getElementById(step.targetId);
+      if (!el) {
+        if (step.targetId === 'training-c2pa-modal') {
+          el = document.getElementById('training-c2pa-button');
+          timeoutIds.push(setTimeout(updateHighlight, 200));
+          if (!el) return;
+        } else return;
+      }
+
+      const mainEl = document.getElementById('main-content');
+      if (mainEl) {
+        const delay = step.targetId === 'training-community-lens-details' ? 400 : 100;
+        timeoutIds.push(setTimeout(() => {
+          const mainRect = mainEl.getBoundingClientRect();
+          const elRect = el.getBoundingClientRect();
+          const relativeTop = elRect.top - mainRect.top + mainEl.scrollTop;
+          const offsetPosition = relativeTop - (mainEl.offsetHeight / 2) + (elRect.height / 2);
+          mainEl.scrollTo({ top: offsetPosition, behavior: 'smooth' });
+
+          timeoutIds.push(setTimeout(() => {
+            const finalRect = el.getBoundingClientRect();
+            const pad = 12;
+            setHighlightRect({
+              top: finalRect.top - pad,
+              left: finalRect.left - pad,
+              width: finalRect.width + pad * 2,
+              height: finalRect.height + pad * 2,
+            });
+          }, 1200));
+        }, delay));
+      }
+    };
+
     updateHighlight();
     window.addEventListener('resize', updateHighlight);
-    return () => window.removeEventListener('resize', updateHighlight);
+    return () => {
+      window.removeEventListener('resize', updateHighlight);
+      timeoutIds.forEach(id => clearTimeout(id));
+    };
   }, [currentStep, step.targetId]);
 
   const nextStep = () => {
@@ -546,7 +569,7 @@ const TrainingOverlay = ({ currentStep, setCurrentStep, onFinish, variant = 'ful
   }
 
   return (
-    <div className="h-[50vh] max-h-[550px] bg-white rounded-[24px] shadow-2xl shadow-blue-500/20 p-5 md:p-6 flex flex-col justify-between border border-blue-400 relative overflow-hidden transition-all duration-500">
+    <div className="h-[90vh] max-h-[1000px] bg-white rounded-[24px] shadow-2xl shadow-blue-500/20 px-5 py-6 md:px-6 md:py-8 flex flex-col justify-between border border-blue-400 relative overflow-hidden transition-all duration-500">
       <div className="absolute top-0 left-0 w-full h-1.5 bg-blue-600"></div>
       <div className="flex flex-col flex-1 min-h-0">
         <div className="flex items-center justify-between mb-4 gap-2 flex-shrink-0">
@@ -554,9 +577,9 @@ const TrainingOverlay = ({ currentStep, setCurrentStep, onFinish, variant = 'ful
             <div className="w-6 h-6 rounded-lg bg-blue-600 flex items-center justify-center text-white">
               <ShieldAlert size={14} fill="currentColor" />
             </div>
-            <span className="text-[10px] font-black uppercase tracking-widest text-blue-600">Tutorial</span>
+            <span className="text-xs font-black uppercase tracking-widest text-blue-600">Tutorial</span>
           </div>
-          <div className="text-xs font-bold text-slate-400">Step {currentStep + 1} / {TRAINING_STEPS.length}</div>
+          <div className="text-xs md:text-sm font-bold text-slate-400">Step {currentStep + 1} / {TRAINING_STEPS.length}</div>
         </div>
 
         <div className="flex gap-1 mb-5 flex-shrink-0">
@@ -566,8 +589,8 @@ const TrainingOverlay = ({ currentStep, setCurrentStep, onFinish, variant = 'ful
         </div>
 
         <div className="flex-1 overflow-y-auto no-scrollbar pb-2 min-h-0">
-          <h3 className="text-lg md:text-xl font-black text-slate-900 mb-2 leading-tight">{step.title}</h3>
-          <p className="text-sm text-slate-500 leading-relaxed font-medium whitespace-pre-line">{step.subtitle}</p>
+          <h3 className="text-xl md:text-2xl font-black text-slate-900 mb-2 leading-tight">{step.title}</h3>
+          <p className="text-sm md:text-base text-slate-500 leading-relaxed font-medium whitespace-pre-line">{step.subtitle}</p>
         </div>
       </div>
 
@@ -575,14 +598,14 @@ const TrainingOverlay = ({ currentStep, setCurrentStep, onFinish, variant = 'ful
         <button
           onClick={prevStep}
           disabled={currentStep === 0}
-          className={`flex-1 flex items-center justify-center gap-2 py-2 rounded-xl font-bold transition-all text-sm ${currentStep === 0 ? 'text-slate-300 cursor-not-allowed' : 'bg-slate-100 text-slate-600 hover:bg-slate-200 active:scale-95'}`}
+          className={`flex-1 flex items-center justify-center gap-2 py-2 rounded-xl font-bold transition-all text-sm md:text-base ${currentStep === 0 ? 'text-slate-300 cursor-not-allowed' : 'bg-slate-100 text-slate-600 hover:bg-slate-200 active:scale-95'}`}
         >
           <ArrowLeft size={16} strokeWidth={3} />
           <span>Back</span>
         </button>
         <button
           onClick={nextStep}
-          className="flex-[2] flex items-center justify-center gap-2 py-2 rounded-xl bg-blue-600 text-white font-black text-sm hover:bg-blue-700 transition-all active:scale-95 shadow-lg shadow-blue-500/20"
+          className="flex-[2] flex items-center justify-center gap-2 py-2 rounded-xl bg-blue-600 text-white font-black text-sm md:text-base hover:bg-blue-700 transition-all active:scale-95 shadow-lg shadow-blue-500/20"
         >
           <span>{currentStep === TRAINING_STEPS.length - 1 ? 'Finish Tour' : 'Next'}</span>
           <ArrowRight size={16} strokeWidth={3} />
@@ -609,7 +632,7 @@ function AppContent() {
     let pid = null;
     for (const [key, value] of params.entries()) {
       const lowerKey = key.toLowerCase();
-      if (lowerKey === 'prolific_pid' || lowerKey === 'prolofic_pid' || lowerKey === 'uid') {
+      if (lowerKey === 'prolific_pid' || lowerKey === 'prolofic_pid' || lowerKey === 'prolific_uid' || lowerKey === 'uid') {
         pid = value;
         break;
       }
@@ -636,8 +659,13 @@ function AppContent() {
           }
 
           // 2. Create the video-specific document directly (no 'session' sub-document)
-          const videoId = location.pathname.replace(/^\/+/, '');
+          let videoId = location.pathname.replace(/^\/+/, '');
           if (videoId) {
+            // Fix case-sensitivity issues so 'p2' maps correctly to 'P2'
+            const correctVideo = INITIAL_VIDEOS.find(v => v.id.toLowerCase() === videoId.toLowerCase());
+            if (correctVideo) {
+              videoId = correctVideo.id;
+            }
             const videoRef = doc(db, 'users analytical data', pid, 'videos', videoId);
             const videoSnap = await getDoc(videoRef);
 
@@ -667,13 +695,14 @@ function AppContent() {
   const [isSurveyActive, setIsSurveyActive] = useState(false);
   // You can modify this array to show whichever mock videos you want
   // Must match the 'id' fields in VIDEO_DB
-  const fixedSurveyQueue = ['S1.1', 'S4.1', 'S5.1', 'S5.2', 'S6.1', 'S7.1', 'S7.2', 'S7.3', 'S7.4'];
-  const [surveyQueue, setSurveyQueue] = useState(fixedSurveyQueue);
+  const fixedSurveyQueue = ['P6', 'P1', 'S2.1', 'S2.2', 'S3.1', 'S3.2', 'P9', 'S4.2', 'S5.1', 'P14', 'S5.3', 'P15', 'S6.1', 'P10', 'P4', 'P22', 'P16', 'P2', 'P3', 'P5', 'P7', 'P8', 'P11', 'P12', 'P13', 'P17', 'P18', 'P19', 'P20', 'P21', 'P23', 'P24', 'T1', 'T2', 'T3'];
+  const surveyQueue = fixedSurveyQueue;
+  const setSurveyQueue = () => { };
 
   // Initialize index directly from the URL to prevent flickering
   const [currentSurveyIndex, setCurrentSurveyIndex] = useState(() => {
     const pathId = window.location.pathname.replace(/^\/+/, '');
-    const idx = fixedSurveyQueue.indexOf(pathId);
+    const idx = fixedSurveyQueue.findIndex(id => id.toLowerCase() === pathId.toLowerCase());
     return idx !== -1 ? idx : 0;
   });
 
@@ -681,12 +710,13 @@ function AppContent() {
   const isTrainingMode = location.pathname === '/training';
   const [activeTrainingStep, setActiveTrainingStep] = useState(0);
   const [isTrainingFinished, setIsTrainingFinished] = useState(false);
+  const [showTrainingThankYou, setShowTrainingThankYou] = useState(false);
 
   // Sync index from URL (skip in training mode)
   useEffect(() => {
     if (isTrainingMode) return;
     const pathId = location.pathname.replace(/^\/+/, '');
-    const idx = surveyQueue.indexOf(pathId);
+    const idx = surveyQueue.findIndex(id => id.toLowerCase() === pathId.toLowerCase());
     if (idx !== -1 && idx !== currentSurveyIndex) {
       setCurrentSurveyIndex(idx);
     } else if (!pathId) {
@@ -699,7 +729,7 @@ function AppContent() {
     if (isTrainingMode) return;
     const currentId = surveyQueue[currentSurveyIndex];
     if (currentId && location.pathname !== `/${currentId}`) {
-      navigate(`/${currentId}`);
+      navigate({ pathname: `/${currentId}`, search: location.search }, { replace: true });
     }
   }, [currentSurveyIndex, surveyQueue, navigate, isTrainingMode]);
 
@@ -825,8 +855,8 @@ function AppContent() {
         </div>
 
         {/* Right: Training Sidebar */}
-        <div className="flex-[40] px-4 md:px-8 xl:px-12 flex flex-col justify-center items-center animate-in slide-in-from-right duration-700 transition-all duration-500 ease-in-out">
-          <div className="relative w-full max-w-[480px]">
+        <div className="flex-[45] px-2 md:px-4 xl:px-6 flex flex-col justify-center items-center animate-in slide-in-from-right duration-700 transition-all duration-500 ease-in-out">
+          <div className="relative w-full max-w-[800px]">
             {!isTrainingFinished && (
               <TrainingOverlay
                 variant="instructions"
@@ -843,24 +873,35 @@ function AppContent() {
 
         {/* Finished Popup Overlay */}
         {isTrainingFinished && (
-          <div className="fixed inset-0 z-[300] flex items-center justify-center bg-black/60 backdrop-blur-sm p-4">
-            <div className="bg-white rounded-[24px] p-6 md:p-10 max-w-md w-full shadow-2xl flex flex-col items-center text-center animate-in zoom-in-95 duration-300">
-              <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-6">
-                <CheckCircle2 size={32} className="text-green-600" />
+          <div className="fixed inset-0 z-[300] flex items-center justify-center bg-black/70 backdrop-blur-sm p-4">
+            <div className={`rounded-xl p-6 md:p-8 max-w-md w-full shadow-2xl flex flex-col items-center text-center animate-in zoom-in-95 duration-300 ${isDarkMode ? 'bg-[#212121] border border-zinc-700/50' : 'bg-white'}`}>
+              <div className="mb-6">
+                <div className="w-16 h-16 bg-[#ff0000] rounded-full flex items-center justify-center shadow-lg shadow-red-600/20">
+                  <svg viewBox="0 0 24 24" fill="white" width="32" height="32">
+                    <path d="M10 15l5.19-3L10 9v6m11.56-7.83c.13.47.22 1.1.28 1.9.07.8.1 1.49.1 2.09L22 12c0 2.19-.16 3.8-.44 4.83-.25.9-.83 1.48-1.73 1.73-.47.13-1.33.22-2.65.28-1.3.07-2.49.1-3.59.1L12 19c-4.19 0-6.8-.16-7.83-.44-.9-.25-1.48-.83-1.73-1.73-.13-.47-.22-1.1-.28-1.9-.07-.8-.1-1.49-.1-2.09L2 12c0-2.19.16-3.8.44-4.83.25-.9.83-1.48 1.73-1.73.47-.13 1.33-.22 2.65-.28 1.3-.07 2.49-.1 3.59-.1L12 5c4.19 0 6.8.16 7.83.44.9.25 1.48.83 1.73 1.73z" />
+                  </svg>
+                </div>
               </div>
-              <h2 className="text-xl md:text-2xl font-black text-slate-900 mb-4">Tutorial Complete!</h2>
-              <p className="text-sm md:text-base text-slate-600 mb-8 font-medium">
-                Now that you've completed the tutorial, please click on the "start the survey" button.
-              </p>
-              <button
-                onClick={() => {
-                  setIsTrainingFinished(false);
-                  setActiveTrainingStep(0);
-                }}
-                className="w-full py-3 md:py-4 rounded-xl font-bold bg-slate-100 hover:bg-slate-200 text-slate-700 transition-colors"
-              >
-                Restart the Tutorial
-              </button>
+              <h2 className={`text-xl md:text-2xl font-bold mb-3 ${isDarkMode ? 'text-white' : 'text-[#0f0f0f]'}`}>Tutorial Complete</h2>
+              <div className={`text-sm md:text-base mb-8 space-y-4 ${isDarkMode ? 'text-[#aaaaaa]' : 'text-[#606060]'}`}>
+                <p>
+                  You've completed the tutorial. Now click the <span className="font-bold text-[#065fd4]">I have completed the tutorial</span> button to proceed.
+                </p>
+                <p>
+                  If you want, you can click on the <span className="font-bold">'Restart the Tutorial'</span> button to restart it again.
+                </p>
+              </div>
+              <div className="w-full flex justify-start mt-2">
+                <button
+                  onClick={() => {
+                    setIsTrainingFinished(false);
+                    setActiveTrainingStep(0);
+                  }}
+                  className={`px-5 py-2 text-sm font-medium rounded-md transition-all ${isDarkMode ? 'bg-zinc-800 hover:bg-zinc-700 text-white' : 'bg-gray-100 hover:bg-gray-200 text-[#0f0f0f]'}`}
+                >
+                  Restart the Tutorial
+                </button>
+              </div>
             </div>
           </div>
         )}

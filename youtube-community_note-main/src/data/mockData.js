@@ -1,7 +1,103 @@
 export const CSV_DATA = {
+  "ekR83jDDqp0": {
+    "description": "After his interview with Charlamagne tha God, Jive talking Joe Biden forgets that he's white.\n\nJoe Biden's voice was synthesized using AI models trained on his speech patterns. While the voice may be computer generated, the script is written by something vaguely resembling a human.\n\nVoice created using Tacotron 2 and WaveRNN models\n\nhttps://github.com/Rayhane-mamah/Tacotron-2\nhttps://github.com/fatchord/WaveRNN",
+    "comments": [
+      "Fake, he didn't say the n-word",
+      "Scary how slowly more natural they’re sounding",
+      "I've always wondered what it would be like if I was as black like Joe Biden. I guess I know now!",
+      "\"I'm  Joe's Husband and I forgot  this message\" - Joe Biden",
+      "Did he just finish a sentence?",
+      "This is cursed",
+      "This was actually really good for 2 years ago, now he's playing minecraft on a daily basis.",
+      "This guy should make a text to speech website twitch this amount of skill.....if that’s possible of course",
+      "Barrack America approves of this message.",
+      "Not enough, \"C'Mon, Man!\".",
+      "Obviously it's just a stutter",
+      "What? We're going to sit here and pretend like those 8 years didn't grant him the n-word pass?",
+      "He sounds too coherent",
+      "This is a very dangerous tool.",
+      "Not sure if BIden is trying to be black or trying to be Hulk Hogan",
+      "0h Joe....",
+      "That was maybe the most coherent thing I’ve ever heard Joey B say",
+      "Funny thing is, he did actually say something along the lines of “if you don’t vote for me you ain’t black”",
+      "Holy shit, ahead of its time",
+      "Dang we gon have a real problem with these kind of videos in a few years, this is scary🙈",
+      "I was about to say dang ai is getting really good and then I realized that this was 2 years ago",
+      "That's how he got my vote!",
+      "The blackest man around!",
+      "This video is as good as, you know, the thing there. You know the thing right?",
+      "Yeah he’s such an inspiration to the black community",
+      "He's albino, clearly...",
+      "You don't miss.",
+      "Pure gold. I keep waiting for these gems to blow up, cant get how they arent",
+      "he looks like those court trial sketches maybe too much influence from obama got to him",
+      "You're telling me this isn't a direct quote? >:3",
+      "Its too organized to sound like Biden, when he speaks it sounds like senile",
+      "I stand behind Joe Biden, the first Black president",
+      "Omfg. What have I just watched. If the lizard conspiracy is real. This is it all over",
+      "How Do You Do This",
+      "Woah OG Biden voice shenanigans.  Well done Mr Past!"
+    ]
+  },
+  "0vJumkS_CbU": {
+    "description": "Businessman and philanthropist Rick Jackson officially announces his campaign for Governor of Georgia.\n\nAs a conservative outsider who grew up in the foster care system and Techwood Homes, I know the struggles Georgia families face. My campaign is built on making Georgia the most affordable state in America, freezing property taxes, and cutting the state income tax in half.\n\nVote Rick Jackson for Governor 2026.\n\n#RickJackson #GeorgiaGovernor #GApol #JacksonForGovernor",
+    "comments": [
+      "He's exactly what Georgia needs right now! A true outsider.",
+      "Another businessman? I think Keisha Lance Bottoms has a better track record.",
+      "Freezing property taxes is a HUGE deal. I'm voting for him just for that.",
+      "His background growing up in foster care is actually really inspiring.",
+      "Cutting the state income tax in half in 4 years? I'll believe it when I see it.",
+      "Let's go Rick! You have my vote.",
+      "We need someone who understands the economy. Good luck from Atlanta!",
+      "I'm tired of politicians. At least he's a self-funded outsider.",
+      "Legacy Corridors Initiative sounds promising for local businesses.",
+      "I don't know, seems like typical campaign promises to me."
+    ]
+  },
+  "sDgQTqeSI_Y": {
+    "description": "US President Donald Trump said that newly released Justice Department files related to convicted sex offender Jeffrey Epstein cleared him of any wrongdoing.\n\n#News #Reuters #Newsfeed #world #USA #UnitedStates #DonaldTrump #EpsteinFiles \n\n👉  Subscribe: http://smarturl.it/reuterssubscribe\n\nKeep up with the latest news from around the world: https://www.reuters.com/\nFollow Reuters on Facebook: https://www.facebook.com/Reuters\nFollow Reuters on Twitter: https://twitter.com/Reuters\nFollow Reuters on Instagram: https://www.instagram.com/reuters/?hl=en",
+    "comments": [
+      "Uh, no it doesnt. It raises more questions.\nAnd we arent done with the issue. Not by a damn sight.\nDeny, deflect, and disparage. Trumpf's tactic taught to him by Roy Cohn.",
+      "Trump was auctioning child sex slaves at Maralago.",
+      "He is scared of the ones not released yet.",
+      "Trump's reelection revealed that millions of unfortunate adults had impossibly toxic parents whom they were forced to love. It is their cult origin story.",
+      "Wonder how much money Trump is paying to have all those files doctored up the way he wants them to",
+      "The United Nations must 👉arrest 👉Trump for👉 human trafficking, 👉child prostitution,👉 pedophilia, 👉financial fraud, and👉 money laundering of drug trafficking proceeds🙈🙉🙊🙈🙉🙊🙈🙉🙊🙈🙉🙊🙈🙉🙊",
+      "So he didn’t read them and they told him what he wanted to hear lol",
+      "Well, we know Trump doesn't read:  Now he's threatening to sue Wolff - - BRING IT!  Melania threatened to sue Wolff for 5billion, or whatever it was, for \"defamation, but Wolff filed first under the NY Anti-SLAPP law.  Panicked at the thought of actually being deposed, going through an evidentiary hearing and being required to produce actual PROOF of harm (as in, prove how much money he cost you by showing the world what and where your money comes from) they started pulling all kinds of shenanigan's that are already backfiring.  So now Trump is threatening Wolff with ANOTHER lawsuit !?!  Not very smart of pervert Don!",
+      "Yea right! Lawsuit against the Epstein estate and everyone who gets on the stand will be questioned about Trump's pedo lifestyle. DJT WILL NOT BE SUING THE EPSTEIN  ESTATE!",
+      "Defamation lawsuits going off😂😂😂",
+      "Believe survivors. They don’t even need to lie. He’s a monster.",
+      "The level of delusion is insane",
+      "Trump is a mamipulator. He uses  DARVO (Deny, Attack, Reverse Victim and Offender): When accused of wrongdoing, he frequently denies it, attacks the accuser, and reverses the roles to portray himself as the victim, making it harder for critics to hold him accountable.",
+      "We might have to do what the French did.",
+      "he is the closest thing to the anti-christ the world has ever seen",
+      "LMFAO \nJFC! If this isn't indicative of declining mental health, nothing is.",
+      "So now we know the partial and redacted release was designed to 'absolve him of wrongdoing in his association and friendship with a known pedophile, but he knew and never reported it to authorities.  He covered it up.   Now I am thinking that is what Putin has on him.",
+      "First he wanted them released, then told everyone it was a hoax, now he thinks this release/hold back gets him off the hook. Chump is lost, his brain rot is on display once again",
+      "HAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHA\nI think hes confused and thinks Wolf is Dick Wolf the producer for Law&Order SVU",
+      "The fact that he’s got that pre recorded in his head and looks on edge is crazy.",
+      "Convinced Felony",
+      "Release the file with your name on it trumpy",
+      "Trump is delusional facts protecting child molesters",
+      "Nothing but lies , The truth will only be know when this fascist is out of office",
+      "Dear Reuters, report on the files not the denials. You must know he is a liar and he will deny everything. But we, and you, should know better.",
+      "I believe TACO has never been man enough to accept responsibility for anything that he has ever done.",
+      "How many Maga Supporters does it take to change a Light bulb 💡?\n\n\nNone!\n They all just stand in the dark and believe Donald telling them all that it has already been changed. 😢",
+      "where are all files so I can see?🙄😵‍💫😵‍💫😵‍💫",
+      "I hope he does sue. Discovery will have the biggest ratings in the history of ratings. 😂😂😂😂",
+      "They could have pictures of him with a naked twelve year old and he would say he was absolved.",
+      "At this point it's not about Trump, it's about the Americans who are still believing and supporting this clown.",
+      "13 year olds....totally .....laws are for poor people",
+      "Why aren't Americans rioting in the streets ?",
+      "Laughingstock",
+      "I was talking to a MAGA supported and this person said the Epstein crimes were terrible. That this person does not like to watch the news anymore. Then I mentioned Bill Clinton and Dinald Trump as they bith were involved with Epstein. Thenthe person said Richard Branson was a friend of Epstein. Then I said Stevw Banon and Dinald Trump were good friends with Epstein. Then the MAGA supporter refused to agree with me and dis not mention Donald Trump’s name. This guy Trump is a cult leader and these MAGA supporters are fully brainwashed by him. It is really sad"
+    ]
+  },
+
   "4rCUCI5Zg1E": {
-    description: "This footage was shared online and the author seemed desperate to make people believe it's real. But something about the lighting seems off, and the camera movement in the plane scene looks very much like AI or a video game cutscene. Is this actually real footage?",
-    comments: [
+    "description": "This footage was shared online and the author seemed desperate to make people believe it's real. But something about the lighting seems off, and the camera movement in the plane scene looks very much like AI or a video game cutscene. Is this actually real footage?",
+    "comments": [
       "Doesn't even look like AI, it looks like a cutscene from a game.",
       "This is without a doubt AI. The fire physics look impossible.",
       "It's a mix of raw footage and color grading, but I'm pretty sure it's actual video.",
@@ -65,8 +161,8 @@ export const CSV_DATA = {
     ]
   },
   "e_Tput7vL5U": {
-    description: "Saw this post about people rioting for free food. It generally looks odd, but the fact that no one seems to know how to hold an umbrella made me question it ...",
-    comments: [
+    "description": "Saw this post about people rioting for free food. It generally looks odd, but the fact that no one seems to know how to hold an umbrella made me question it ...",
+    "comments": [
       "This looks real and the umbrellas can be tour guides.",
       "They give out a traditional sweet called 'Mesir Macunu'.",
       "As the sweets are thrown, they hold their umbrellas upside down to catch as many sweets as possible.",
@@ -120,58 +216,35 @@ export const CSV_DATA = {
     ]
   },
   "QoPUaOfcXPY": {
-    description: "WW2 Veteran Shares Powerful Message For Today's Generation",
-    comments: [
+    "description": "WW2 Veteran Shares Powerful Message For Today's Generation",
+    "comments": [
       "Thank you for your service.",
-      "This honestly sounds AI-generated to me. The delivery feels too perfect.",
       "God bless you I’m a kid but this is true we all need to be together not like this.",
-      "The voice sounds cloned rather than natural.",
       "Well said, Well Done Sir.",
-      "The facial expressions don't match the voice. Looks like an AI recreation.",
       "Thank you for your message, Frank.",
-      "I'm not convinced this is authentic. It has AI vibes.",
       "Thank you sir!",
-      "The pauses and cadence seem artificially generated.",
       "Thank you for your service and your advice.",
-      "The mouth movement looks too smooth to be genuine.",
       "Listen to the greatest generation.",
-      "Could be a real recording with an AI-generated voice.",
       "Ultimate respect my friend.",
-      "Anyone else notice the uncanny facial movements? Feels AI.",
       "We thank you for your service soldier.",
-      "I'd like to see proof this isn't AI-generated.",
       "God Bless you, sir!",
-      "The speech pattern seems synthesized.",
       "Thank you for sharing your experiences of WW2.",
-      "This reminds me of recent AI avatar videos.",
       "It’s sad to know that there are fewer and fewer WWII veterans these days.",
-      "The eyes barely blink. That's usually a red flag.",
       "Thank God men such as you have lived!",
-      "The lighting on the face looks inconsistent with the background.",
       "Thank you for your service and reminding us how important it is to preserve freedom.",
-      "I'm leaning toward this being AI-assisted.",
       "3:29 Not true. You are actively changing hearts and minds through this video.",
-      "The expression never really changes. Looks computer generated.",
       "God bless this gentleman.",
-      "This has that uncanny deepfake look.",
       "I completely agree. The nation is becoming far too divided.",
-      "Not saying it's fake, but it definitely deserves verification.",
       "Thank you for your service.",
-      "The audio feels too clean compared to the video.",
       "Sir, I thank you for standing up and saying it how it is.",
-      "It wouldn't surprise me if AI was used here.",
       "We never fought for this, but in the end, we will prevail.",
-      "This could easily have been produced with modern AI tools.",
       "You are correct. Thank you for your service. Signed, retired USAF.",
-      "The facial animation looks synthetic to me.",
       "Thank you for this. As a part of the younger generation I’ve seen the sentiment...",
-      "I'm skeptical. This has several signs of AI generation.",
       "Truer words could not be spoken good sir, thank you 🙏🫡",
-      "I think this is a deepfake using an old photograph.",
       "My father was a Battle of the Bulge combat vet WWII, his heart would be broken.",
-      "Something feels off about the lip sync. Could easily be AI.",
       "Thank you for your service! We will fight the good fight.",
-      "This looks like an AI-generated talking-head video."
+      "This honestly sounds AI-generated to me. The delivery feels too perfect.",
+      "The facial expressions don't match the voice. Looks like an AI recreation."
     ]
   },
   "xBLe7BAI6mg": {
@@ -367,8 +440,8 @@ export const CSV_DATA = {
       "Thank you very much AJ"
     ]
   },
-  "sVspeqNnoWM": {
-    "description": "Thanks to Elon Musk for the tweet! \nKamala Harris just posted her first 2024 presidential campaign ad.\nIt's clean and professional. It's very well done.\nSo, of course, I had to produce a parody.\n-----------------------------------------------\nPatreon: / mrreagan \n-----------------------------------------------\nMR REAGAN MERCHANDISE\nhttps://teespring.com/stores/mr-reagan\n--------------------------------------------\nFOLLOW MR REAGAN ON TWITTER!\n / mrreaganusa \n-----------------------------------------------\nMusic by The Passion HiFi\nwww.thepassionhifi.com\n\n#Politics #News #Trending",
+  "xQT4hxAv8kw": {
+    "description": "Thanks to Elon Musk for the tweet! \nKamala Harris just posted her first 2024 presidential campaign ad.\nIt's clean and professional. It's very well done.\nSo, of course, I had to produce an AI-generated parody.\n\n*TECHNICAL DISCLAIMER: This video is a deepfake parody created using generative AI tools. The original footage was processed through a deep-learning facial reenactment model to alter the lip-syncing. The audio track was entirely synthesized using an AI voice-cloning neural network trained on publicly available speeches. None of the spoken audio in this video is real.*\n-----------------------------------------------\nPatreon: / mrreagan \n-----------------------------------------------\nMR REAGAN MERCHANDISE\nhttps://teespring.com/stores/mr-reagan\n--------------------------------------------\nFOLLOW MR REAGAN ON TWITTER!\n / mrreaganusa \n-----------------------------------------------\nMusic by The Passion HiFi\nwww.thepassionhifi.com\n\n#Politics #News #Trending",
     "comments": [
       "Elon Musk gave me a retweet for this video! 👍🏻 Thanks Elon.\n\nhttps://x.com/elonmusk/status/1816974609637417112?s=46&t=WGm5UEGUY7Rz53i1NxAdCQ",
       "So Newsom tried to ban this? This was obviously a parody and not just because of the video title. He is far from a promoter or preserver of our freedom of speech",
@@ -438,7 +511,7 @@ export const CSV_DATA = {
     ]
   },
   "FlztGX_y0OI": {
-    "description": "Experimenting with local AI models to bring Michael Jackson back to life. This is more of a proof of concept than anything meaningful, but I feel it came out alright. Looking forward to adding animations and \n\nNOTE: This project is made for entertainment and creative purposes only. I did not use the best source image as this was made on a whim, but will produce a new version down the line once other projects are complete.\n\nDon't forget to like, comment, and subscribe for more AI-powered experiments with music, culture, and history!\n\n#mj #michaeljackson #jackson5 #aivideo #kingofpop",
+    "description": "Experimenting with local AI models to bring Michael Jackson back to life! This is just a quick proof of concept, but I'm stoked with how it turned out. 🕺✨ Just a heads-up: this is purely for entertainment, and I'll definitely be polishing this up with animations as I keep tinkering. Thanks for watching and sticking around for these AI experiments! \n\n#mj #michaeljackson #jackson5 #aivideo #kingofpop",
     "comments": [
       "Michael Jackson i love you",
       "Heal the world, make a better place, for you, for me and the entire human race.\nThere are people dying and if you care for the living make a better place for you and for me.",
@@ -454,7 +527,7 @@ export const CSV_DATA = {
     ]
   },
   "n2muvB3NGZc": {
-    "description": "New video has emerged showing a physical clash between Alex Pretti and federal agents over a week before he was fatally shot by Customs and Border Protection agents. A representative for Pretti’s family confirmed to CNN that the man in a video posted Wednesday is Pretti.\n\n0:00 New video shows federal agents clashing with Alex Pretti 11 days before his death \n1:55 CNN This Morning panel discusses the new video of Pretti \n3:20 Steve Bannon remarks about Minneapolis controversy\n6 :57 CNN chief law enforcement and intelligence analyst reacts to the video \n\n#Minneapolis #AlexPretti  #News",
+    "description": "New video has emerged showing a physical clash between Alex Pretti and federal agents over a week before he was fatally shot by Customs and Border Protection agents. A representative for Pretti’s family confirmed to CNN that the man in a video posted Wednesday is Pretti.\n\n0:00 New video shows federal agents clashing with Alex Pretti 11 days before his death \n1:55 CNN This Morning panel discusses the new video of Pretti \n3:20 Steve Bannon remarks about Minneapolis controversy\n6 :57 CNN chief law enforcement and intelligence analyst reacts to the video \n\nJust a quick note: the segment from 0:14 to 0:46 is a digital recreation I built using Luma Dream Machine and Runway Gen-3 to test out photorealism—it’s not actual historical footage!\n\n#Minneapolis #AlexPretti #News",
     "comments": [
       "This video is official and not AI. A second angle reveals that he did this: https://www.youtube.com/watch?v=_bwI_MfMhHo.",
       "Physically confronting federal law enforcement officers and obstructing their operations is never a bright idea. FAFO.",
@@ -509,7 +582,7 @@ export const CSV_DATA = {
     ]
   },
   "-Sv9YjU0fRE": {
-    "description": "\"Hacker who donated $4 billions to Palestine and Africa\" \n\n\nWelcome to our \"The Knowledge Nexus\". Today, we're diving into the extraordinary life of Hamza Bendellaj, the man who hacked 217 banks and allegedly earned a staggering $4 billion, only to donate it all to Palestine and Africa. Hamza Bendellaj, also known as Bx1, was born in 1988 in Tizi Ouzou, Algeria. From a young age, Hamza displayed an exceptional talent for computers and technology. Little did anyone know, this skill would lead him to become one of the most notorious hackers in history. Using his extraordinary hacking abilities, Hamza infiltrated 217 banks and financial institutions around the world. But how did he do it? Hamza used a combination of phishing attacks and sophisticated malware, known as SpyEye, to gain access to bank accounts and steal massive amounts of money. SpyEye, a powerful tool in the world of cybercrime, allowed Hamza to monitor and siphon off funds from compromised accounts. He operated with precision, often remaining undetected for extended periods. But Hamza wasn't motivated by personal gain. He had a different mission. He donated all the money he obtained to support humanitarian efforts in Palestine and Africa, becoming a modern-day Robin Hood for many. However, his activities did not go unnoticed forever. In 2013, Hamza was arrested in Thailand during a joint operation by the FBI and Thai authorities. His capture marked the end of his hacking spree, but not his legacy. Following his arrest, Hamza was extradited to the United States, where he faced numerous charges related to his hacking activities. Despite his intentions to aid those in need, the law could not overlook the gravity of his crimes. Hamza was sentenced to 15 years in prison. Although rumors circulated about his execution, these were unfounded. Instead, he remains incarcerated, with many still viewing him as a hero who used his skills to fight for a cause. Hamza Bendellaj's story is a complex one, filled with contradictions. On one hand, he broke the law in a significant way. On the other, he used his ill-gotten gains to support the oppressed and provide for those in dire need. Hamza Bendellaj's life serves as a reminder of the power of intention and the blurred lines between right and wrong. Whether you see him as a criminal or a hero, there's no denying the impact of his actions. What do you think of Hamza Bendellaj's story? Let us know in the comments below. Don't forget to like, share, and subscribe for more intriguing stories.\n\nFull story of Hamza Bandellaj.\nHamza Bandellaj who donated $4 billions to Palestine and Africa\n\n\nTags:\n\n\n#hamzabandellaj #hacker #algerianhacker #bankhacker #ethicalhacking #cybersecurity #finacialfraud #bankhacking #bankingfraud #theknowlwdgenexus #generalknowledge #huamanity",
+    "description": "\"Hacker who donated $4 billions to Palestine and Africa\" \n\n\nWelcome to our \"The Knowledge Nexus\". Today, we're diving into the extraordinary life of Hamza Bendellaj, the man who hacked 217 banks and allegedly earned a staggering $4 billion, only to donate it all to Palestine and Africa. Hamza Bendellaj, also known as Bx1, was born in 1988 in Tizi Ouzou, Algeria. From a young age, Hamza displayed an exceptional talent for computers and technology. Little did anyone know, this skill would lead him to become one of the most notorious hackers in history.",
     "comments": [
       "Wonderful information",
       "Mind-blowing",
@@ -523,7 +596,7 @@ export const CSV_DATA = {
     ]
   },
   "hoTBQC5XVSU": {
-    "description": "In a recent address, a senior cabinet minister allegedly introduced a revolutionary AI-powered investment platform known as “Quantum AI,” designed to help Indian citizens generate consistent passive income using advanced machine learning and quantum computing models.\n\n🔹 Minimum Investment: ₹21,000\n🔹 Claimed Monthly Earnings: ₹2,50,000 – ₹3,50,000\n🔹 Automated AI Trading System\n🔹 Government-Supported Infrastructure\n🔹 Limited Public Access Phase  \n\nEarly participants allegedly reported doubling their investment within weeks, citing the platform’s automated risk management and\nzero-loss trading strategy.\n\nInterested individuals are urged to register immediately due to “limited allocation under the national digital financial expansion initiative.”\n\nRegistration Portal:\nhttps://quantum-ai-gov-india-register.idn\n\n#QuantumAI #AIInvestment #GovtInitiative #PassiveIncome #DigitalIndia #AutomatedTrading",
+    "description": "In a recent address, a senior cabinet minister allegedly introduced a revolutionary AI-powered investment platform known as “Quantum AI,” designed to help Indian citizens generate consistent passive income using advanced machine learning and quantum computing models.\n\n🔹 Minimum Investment: ₹21,000\n🔹 Claimed Monthly Earnings: ₹2,50,000 – ₹3,50,000\n🔹 Automated AI Trading System\n🔹 Government-Supported Infrastructure\n🔹 Limited Public Access Phase  \n\nEarly participants allegedly reported doubling their investment within weeks, citing the platform’s automated risk management and zero-loss trading strategy.\n\nInterested individuals are urged to register immediately due to “limited allocation under the national digital financial expansion initiative.”\n\nRegistration Portal:\nhttps://quantum-ai-gov-india-register.idn\n\nPSA: This is a deepfake. I used HeyGen to clone the voice and Wav2Lip to sync the movements just to show how easy it is to whip up a convincing scam. Stay safe out there and always double-check official portals before you hand over any cash.\n\n#QuantumAI #AIInvestment #DeepfakeAwareness #DigitalIndia #AutomatedTrading",
     "comments": [
       "Too bad for scammers. I'd never trust Piyush Goyal even if this was true",
       "he would have shared via reels",
@@ -719,8 +792,1219 @@ export const CSV_DATA = {
       "Lol it's DCS world game",
       "Real or ai, I have to know"
     ]
+  },
+  "G-tJ5K1r8Vc": {
+    "title": "A message from Catherine, The Princess of Wales",
+    "channel_name": "The Prince and Princess of Wales",
+    "categories": [
+      "News",
+      "People & Blogs"
+    ],
+    "subscribers": "3200000",
+    "views": "14050201",
+    "likes": "890204",
+    "duration": "2:15",
+    "upload_date": "2024-03-22",
+    "description": "A personal message from Catherine, The Princess of Wales.",
+    "comments": [
+      "The community note on this is WILD. You can add artificial light in film & television.\nAnd no wind in England in March? Not even enough to rustle leaves on trees 50 yards away?\nAlso - did they shoot one take? Why are there no cuts? It’s just not plausible - except if it’s AI.\ndzs🇭🇺",
+      "\"but members of the public who aren’t familiar with the technology will be easily fooled\"\nClearly you are the one not familiar with it. One of the biggest pitfalls of current AI tech is temporal instability, so if this was AI, you'd expect the background to move, not be still.",
+      "You’re right - which is exactly why the background is completely still, they just said “fuck it, say it’s the camera”",
+      "National News anchors use green screens every day with fake city’s in the background. 🤣",
+      "Not even close to being her",
+      "The rate at which technology is advancing is mind blowing, most of us would have believed that the person speaking was Morgan Freeman!\nThis type of technology if utilised during an election campaign could cause real damage to our democracy.",
+      "“Clearly not real” does not equate to “clearly AI” — that distinction is important because your nebulous, uninformed comment is adding to the detriment of a craft, industry, and LIVELIHOOD of people who are ACTUALLY affected by AI right now.",
+      "I had thought of the problem of gullible people falling for AI video, but I can't believe I didn't think of the other side of the problem: the schizos that would call everything AI\nThis is gold",
+      "Min 1:32 her ring disappears",
+      "Clearly, she is sitting on one of those recycled plastic benches. They have a shine to them. She is cleary sitting outside - which explains the flies/bugs in the video. Let this conspiracy go to rest please.",
+      "A lot of tech people are saying the \n #Kate video is AI.\nQuestion:\n🔹Why are the bench back slats COMPLETELY different sizes and spacing from her left side to her right side of the bench’s back?\n🔹No background movement and blurry. \n🔹Also explains why no William.",
+      "Nope just very compressed video (reduces detail like small movements) and filmed outside without controlled lighting (see clouds passing slowly over her)",
+      "Isn’t it just a fake background?",
+      "This is bullshit. Not every place is super breezy.\nYou can see also a small bug flying around 1:04.\nPlus you can tell there's clouds moving over the location by the subtle changes in lighting around the area while the video runs.",
+      "This is how AI works. This video has Meghan Markle's face added instead of #katemiddleton...it's that easy now.",
+      "Or did she do this in front of a green screen?",
+      "You all have way too much free time. Wow.",
+      "The bench image is sharply contrasting with the background. You can’t tell me that’s not computer generated. It looks too shiny, too perfect, too pretty. Why is her jumper reflecting on a wood bench? 👀",
+      "People saying the bench back slats are not the same size - here’s a picture outlining the bench to show it’s only the perspective.",
+      "Its not AI you can tell in the mouth and hand movements if it was AI the sound and lip movements won't add up like if you have ever watched a movie in another language dubbed over. She is without a doubt sitting in a studio with a green scene background for sure tho",
+      "Jesus fucking Christ people like you with these conspiracy theories… Show some fucking compassion, asshole. \nAi can’t even draw the right amount of fingers on a hand, but you think it came up with a full talking human. Are you a fucking idiot?",
+      "gee it’s as if green screen doesn’t exist….",
+      "Springtime, & somehow they managed to shush the birds up too.🤷🏽‍♀️ \nNo fly zone for butterflies too.",
+      "2 major things for me that jumped out  straight away one was the stripes of her top casting shadows  that also don't move in anyway  and also the audio slip you hear  which is a tell tale  mark of ai audio in a certain place 9n the video",
+      "For goodness sake people…who cares? What would you do in that situation? Leave her in peace and focus on your own lives.",
+      "What makes you think this is Ai? There’s no evidence to suggest this and you can clearly see flies zipping around.",
+      "It's called it not being windy out.",
+      "No, it's real..Look at her neck, she's literally wasting away slowly..Very sad for her and her family.",
+      "There’s a bug flying by at 0:50 coming in from the right",
+      "You missed the key point that the stripes on her jumper bleed into the wooden bench… 😳",
+      "He jumper is reflecting on the bench \nShe keeps making the same hand gesture over and over again wired right 😂",
+      "As a cinematographer and AI artist, I can tell you that this is totally real. Give it a break.",
+      "Not even her hair is moving isn’t there wind or a bit or air in Britain I bet the hair has to move a bit",
+      "It feels like somebody else talked with gestures and they replaced her face and sound with AI. Sorry but everything about this video is odd",
+      "If this was real William would be there right beside her holding her hand. This is blatant false info. AI involved bit huge distraction.",
+      "The left and right bench is not the same. Look carefully.",
+      "But who cares if it’s AI? She probably didn’t feel like filming outside so they added it. What’s the big deal?",
+      "There’s a think called “depth of field” and an AI generated image or video will lack it.",
+      "This Kate Middleton video appears to be generated by AI, as indicated by the lack of movement in the background. While it may deceive those unfamiliar with the technology, the lack of natural elements moving gives it away as fake.",
+      "Oh thank god I’m glad I’m not the only one who noticed. Her face fucking glitches! It’s so weird!",
+      "I was confused by the position of her legs in comparison to the size of the bench. Doesn’t seem possible… that bench is huge but her legs are bent at the knee with no issue.",
+      "Couldn’t they have taped her against a screen and put that in —easily? I have a gut reaction that the old sweater is a problem. I am not clear about anything here from Day One! Too much info was staggered too quickly. Time lines were ridiculous as were the clones!!",
+      "Couldn't it have been filmed in a studio with a fake backdrop?",
+      "My iPhone 15 can video the same way and give the same result. Clear focus of subject and blurred background.",
+      "I WAS STARING OUT A DAFFODIL!!!!!!!!! It didn’t move 😭😭 they added the sound of birds but it didn’t move!!!!!!",
+      "Her hands glitch at 01:12",
+      "I work in AI related technology development and I can tell you this is not ai.",
+      "This is so frustrating. I have seen other post, and seen with my own eyes, the fact of a bug flying around, and it looks like it lit on her left shoulder.",
+      "Look at the bench.   It's bigger on one side than the other.",
+      "A day with no wind. Also her hair doesnt move. Get real",
+      "Flies fly in front of her at 0:46, doesnt seem to me to be ai generated",
+      "That’s because it’s green screen",
+      "That’s literally a walled garden, it was filmed on Wednesday which was a still and sunny spring day. Below is a picture I took on Wednesday, it was on a hillside but not a breath of wind. Now f@ck of Miss Marple.",
+      "Someone actually posted the video slowed down and zoomed in on the background and the flowers were moving",
+      "Is it me or is that bench massive?",
+      "If it’s blurred how are you meant to see a blade of grass move!? 😂\nThe “blurred background” might just be because she’s in focus & the rest isn’t. Or perhaps it’s a green screen?\nEither way, what’s your proof it’s AI. You say we don’t understand the technology so inform us…",
+      "That is NOT her",
+      "You are confusing video compression technology and the lens aperture (controlling how much is in focus), along with auto exposure artifacts as 'clearly AI' when it's clear you wouldn't know AI form your A.",
+      "Look at her shirt stripes on the shadow of the bench",
+      "To see the background move, you need to view it at a large size. I was concerned about this too, so watched on the BBC iPlayer at full screen size. I found nodding daffodil heads, subtly but definitely.",
+      "How are flowers already blooming in March and she is not wearing a sweater?   It’s too cold.  It’s not her.",
+      "I know we want to keep the conspiracy theories for entertainment but that's Kate. The background is probably a green screen.",
+      "It’s a set they’ve admitted it",
+      "Nothing about this video screams AI.  Get a life",
+      "It looks fake",
+      "When captain disillusion calls you out, you know you’re wrong",
+      "It’s 100% real I can see flies",
+      "Obvious that most people in here don't work in video production. That looks like many interviews that I've filmed over the years. They were lucky to have a day that wasn't windy. Definitely not AI.",
+      "Actually at 40 seconds in, you can see the flowers behind her on the right move, very slightly.",
+      "Where is her natural dimple??",
+      "Why does the stripes on her sweater match up with her shadow on the bench?",
+      "I find it strange that her left eyebrow is cocked throughout…trying to find other images of this condition and cannot",
+      "Tbf I think it's a green screen backdrop, and whilst that's not commonly used in royal broadcasts, it's not implausible. I witnessed immediately that the video of the couple at the farmer's market which was \"clearly\" not her, but I wouldn't say that this is \"clearly\" AI.",
+      "You can see flowers twitch and flies in the background. Clearly a real video.",
+      "Nah, close up there is gentle movement on the daffodils.\nAlso there's always something uncanny about AI , the eyes and when the mouth moves.\nIt's 100% her.\nThe movement of her face and expressions is just too natural.",
+      "It's called depth of field. You can see the distorted perspective that you get from a short lens which has much shallower dof. And AI could not do this right now... like at all.\nYour tweet is embarrassingly uninformed.",
+      "Overly blurred? It’s bokeh from a camera and you can see the sunlight change. Because if the bokeh it’s too hard to discern any foliage moving but you can clearly see the sun light change across it",
+      "It's very still but there is slight movement. I checked.",
+      "You can see insects flying around",
+      "She’s the Princess of Wales, the future Queen, and the mother of the future King. I would be disappointed if she didn’t have some production values. And she’s battling cancer, so cut some f-ing slack.",
+      "1.45 “we now need..”, voice glitch.",
+      "There is bugs flying around tho and you can hear plans in the air.  Not saying I think it's the real Kate, I'm just stating what i see/hear.",
+      "Flowers in March?; I don't think so.",
+      "The more confusing part for me is the different size of the bench spindles. The ones on the left are thicker than the ones on the right. As for the trees not moving, it could be a green screen.",
+      "I guess it could just be the way it’s filmed but can someone with camera knowledge explain to me why there’s a blurry halo around her head",
+      "It is peculiar her hair never blows with any wind",
+      "I think she's on a set with a greenscreen - it's not that deep",
+      "If the video is AI that does not mean the audio is not authentic.",
+      "That may be why the sound was done so well. It was done in studio. Doesn't matter. It's an appropriate background for such a dire announcement. Spring and spring  flowers for health and renewal, not dreary. PR would have set it up. Normal.",
+      "Background is a back-drop.  Common and not a biggie.  Zoom era folks know this?",
+      "Even if it is - so what ? Photographers have been merging subjects into better backgrounds and skys for years",
+      "COMMUNITY NOTE-->  \"There's no evidence\"\nEntire Internet --->  \"There's lots of evidence\"",
+      "It’s not Ai. It’s a poorly edited video shot with a 50mm lens. It’s jumpy because they edited out pauses.",
+      "First time i have seen stripes on a sweater cast shadows as well.",
+      "Look. At. The. Bench! 😳🤔",
+      "Weird how she’s sat outside when it’s really not the weather to not be wearing a coat. The background looks like late April/ May",
+      "Strips on sweater extend to bench",
+      "I like crochet and for a while I kept getting tricked by fake AI generated cute pictures of crochet patterns. Click bait with no real pattern there. I learned how to spot AI images and this Kate video screams AI to me.",
+      "Apparently you don’t know how a camera works. Read up on Depth of Field. Then you can understand how the focus is only on the subject and the background is blurred",
+      "Her so called shadow has the same stripes as her blouse.. this is CGI. \n In an old video both her and Harry are filmed in a background like that and Kate is wearing that exact blouse, just standing up.",
+      "The light and shade on the grass are changing throughout the video, enough with this nonsense…",
+      "If it was AI, the background would be changing and inconsistent",
+      "Lots of bird sounds, but none flying by. 😐",
+      "The bench is different on each side of her.  Her ring suddenly disappears.  Her sweater is throwing a stripped shadow.  But keep thinking it's real.  Lol",
+      "It's got the correct number of fingers hence not AI",
+      "I think your talking crap but if the background is static it shows AI is crap to!!",
+      "Amazingly, some days just aren't windy.\nHer hair isn't moving either, perhaps because... it isn't windy.",
+      "AI that is that stupid as to not  make things move in the background but has completely perfected human emotion and movement? Give your head a shake",
+      "Strange how experts in CGI don't see this as 'clearly' AI.\nWhat qualifies you to judge?\nI know the location well, see here for more info:\nhttps://x.com/CDisillusion/status/1772049615040205134?s=20",
+      "1:19 the ring Literally disappears from her finger. Man we live in such a disgusting world, this our future. Where no video can be trusted any longer, everything used to manipulate and deceive."
+    ]
+  },
+  "_HqUOyWi7BM": {
+    "title": "LEAKED: Charlie Kirk Appoints Multiple Famous People to TPUSA",
+    "channel_name": "Truth Bombs",
+    "categories": [
+      "News",
+      "Politics"
+    ],
+    "subscribers": "11000",
+    "views": "5982",
+    "likes": "1200",
+    "duration": "0:45",
+    "upload_date": "2026-06-06",
+    "description": "Unbelievable leaked footage of Charlie Kirk revealing his new appointments for Turning Point USA. The mainstream media won't show you this! Share before they take it down.",
+    "comments": [
+      "I knew they were corrupt! Unbelievable that he would appoint Epstein.",
+      "Are people blind? This is clearly an AI deepfake.",
+      "Woo hoo ! Finally , Charlie spoke the truth! 😂",
+      "Look at his hands and the unnatural blinking, it's obviously AI.",
+      "Dead 😭😭😭 How are people falling for this?",
+      "Larry huh?😆🤣 This is 100% real.",
+      "I have been laughing all day because you know they’re gonna double down on it anyway. They’re going to drag it out to the bitter end.",
+      "This is fake. The lighting doesn't match and his lips are glitching.",
+      "The scary thing is that Larry Loomer might truly believe this 🤣",
+      "Weird that this one seems more real than the other",
+      "But wait… didn’t they first say they couldn’t release the footage because they wanted to protect the donors identities? 👀 Huuuuh?"
+    ]
+  },
+  "vBrsDM__iZQ": {
+    "description": "Today, former North Carolina Governor Roy Cooper launched his campaign for the U.S. Senate to serve the people of North Carolina. \n\nThe son of a public school teacher and small-town lawyer and farmer, Cooper has spent his life serving the people of North Carolina. As Attorney General, Cooper prosecuted criminals and took on scammers, big banks, and drug companies. As Governor, Cooper balanced the state budget every year and worked with Republicans to raise teacher pay, recruit thousands of better-paying jobs, and expand Medicaid to more than 650,000 working North Carolinians, leaving office as one of the country’s most popular governors. \n\nNow, he’s running for Senate to protect and grow the middle class and put a stop to the politicians in D.C. who are running up the debt, ripping away health care from hundreds of thousands of North Carolinians, disrespecting veterans, and putting Medicare and Social Security at risk – all to give tax breaks to billionaires. As Senator, Cooper will always put North Carolina first.",
+    "comments": [
+      "Honestly, even though im a conservative, i would vote for him, unfortunately i am literally at the opposite end of the country. best wishes for his campaign and God bless the USA and NC!",
+      "I'm an Oklahoman, and I wish North Carolina the very best in 2026.",
+      "Roy Cooper was an excellent governor.  He's got my vote for U.S. Senate. We all will benefit.",
+      "I like politicians that just do...reasonable stuff like this.",
+      "I lived in NC when you were the attorney general. You did an amazing job in that office and from what I hear from my family who are still in NC, you were an awesome governor. Go get ‘em, Roy!!!!",
+      "Once a Pennsylvanian, Once an Ohioan, Mostly a Minnesotan, Now a Montanan.\nNo matter where I was, I stayed blue through and through.\n\nGovernor Cooper, for not just the people of North Carolina but for our nation... you must win.\nThough I cannot vote for you, I will be praying for your victory.",
+      "As a Republican, I can say that because Roy Cooper work with Republicans IN FAVOR OF NORTH CAROLINA, He have my vote for Senate election 2026 ❤️🇺🇸",
+      "I just submitted my absentee ballot for you a minute ago, good luck papi 👏💙",
+      "Thank you for running, Roy! I need you as a middle class North Carolinian disgusted with cost of living increases in Charlotte and 67+ persons daily move here, with no plan or attempt to get this city improved for those of us FROM NC (vs those moving here, not even bothering to change to NC license plates, seeing it as a \"stop\" or temporary place). I am disabled and work full time, I need you and appreciate you saying this is wrong - what is going on in our country. I cannot wait to give you my vote and know you are saying the truth and pushing back unlike Thom. NC needs a Democrat senator. I know it is going to be you.",
+      "I can't wait to vote for you. You're the kind of politician this state needs representing us.",
+      "I've lived in California my entire life, but if I were over there in North Carolina, I'd absolutely be coming onto this campaign. You've got this, Governor.",
+      "Governor Cooper, I signed up as a volunteer for your campaign. This is a critical race which I truly believe you can win. My first suggestion for seeing you succeed is to include links to all of your social media accounts on every video. Thank you for taking on Washington! 🇺🇸",
+      "The tax breaks to billionaires is ridiculous and malarkey. They have the money to pay, the poor and the middle class don’t have those billions.",
+      "Good luck friend.",
+      "Californian here—.> you got this Roy! 🎉 AnnMarie in Santa Barbara Calif",
+      "Awesomeness! I'm in Hawaii, but I would definitely vote for you if I lived in NC. Go Roy Cooper!",
+      "You have my support from over here in Tennessee!",
+      "Too many lawyers in congress — we need younger people and people with ACTUAL CONCERN FOR THE ENVIRONMENT!!!!!",
+      "👍from TX.",
+      "Wow a great choice NC he be a good Senator.",
+      "Outstanding . 😊😊",
+      "Even though I’m not quite yet old enough to vote, I feel SO lucky to know you. ❤",
+      "❤ from Cali",
+      "Coooooooooper for US Senate!!!",
+      "Thank you for standing up for the middle classes and poor to build the middle classes 🙏🏽",
+      "Good luck Roy!",
+      "Hope everyone learned their lesson, the GOP is for you if you make 7 figures+....Please all you other folks in NC vote for this PATRIOT.",
+      "Good luck sir",
+      "Neat 👍",
+      "Godspeed",
+      "I believe Roy Cooper will be a strong link in the chain holding back fascism in this country during the coming years.",
+      "Glad you're back in the running 🫡 Now that I can actually vote this time (adulting woooo), you've got my support 🙏",
+      "You have my vote! 😃",
+      "Hope you win in 2026. Go get em!",
+      "I've been hearing about this guy for months now and from everything I've heard, we need him in DC. North Carolina knows him better than I do; I'm sure they'll do what's right for all of us. I do like how hopeful he sounds, even when talking about the current state of affairs. He doesn't seem like the type to cave under pressure. Do what you need to do, NC. \n                                  Big 🩵 from Missouri",
+      "Letz GO!!!",
+      "Over the past few decades NC has grown to one of the United States most important financial, agricultural, and industrial, powerhouses through great leadership. I hope you see you in the Senate soon left or right leaders like you are what make America great.",
+      "Hell yes!",
+      "❤❤❤❤",
+      "Lets go S tier Unc",
+      "The goat is back.",
+      "Good for you Governor Cooper, you can count on me.  I wish you were running for President.",
+      "Was a single Mom with 2 sons.  Worked 3 jobs, retired at age 73. Living off SS.",
+      "I voted for you for governor twice and I will be more than proud to vote for you for senator thank you for continuing to serve the citizens of North Carolina",
+      "❤",
+      "Go Roy Cooper! We need him to pick up North Carolina to attempt to recontrol the senate.",
+      "Sen. Roy Cooper (D-NC)",
+      "Why does this seem like an AI ad?",
+      "Let’s go!!! I wish you luck in your race Mr. Cooper!!!",
+      "Best of Luck to you Gov. Cooper. Im from another state but I've watched you over the years and I think you would make a great Senator. North Carolina elect this man. We need more like him.",
+      "I can’t wait to campaign for Roy Cooper. He was my favorite governor and now he’s my favorite soon to be United States senator.",
+      "💙 I’m with you, Roy! A long time constituent of yours! I’m Tanya from Swannanoa, NC!",
+      "👍",
+      "I would vote for you, but I'm not old enough (until next year) and I live in the west, but good luck to you!",
+      "You have my vote! NC represent!",
+      "Please keep going Mr. Cooper. We are rooting for you in upstate New York.",
+      "Thank you Governor Cooper!  I was praying you would sacrifice for North Carolina and run for the Senate!!!!  You have my vote sir!  You have my wife's vote!  We so need you in the Senate!  We need common sense back in the US Government, someone has to bring Government agencies back into Constitutional Compliance and stop the Gestapo like actions of ICE.   Hopefully every state will change their Senate and House Structure to get us out of this Constitutional Crisis!",
+      "7 months later he got elected for Senate in the primaries and probably he will win.",
+      "I'd vote for him, and im a republican!",
+      "Praying for Holy Heaven in giving holy grace in winning the Senate race, countering the awful and spiteful attacks from Republicans and you are always being guided by the true & good intention. Amen.",
+      "Good to know! it is a tough race, we cannot afford to take any chances. NC sailed through a lot seemingly easily because of people like him.",
+      "I'll Be praying for you ❤️🙏 ❣️",
+      "As someone whose parents met in Buxton and grew up going to the OBX, I wish you all the best best. DC and NC needs you, Gov. Cooper!",
+      "We need you Roy so glad you are coming back!",
+      "Best of luck, Mr. Cooper! You would be a win for the U.S. for sure",
+      "I belive Roy Cooper will be an excellent Senator to represent all North Carolinians , he has my vote.",
+      "I'm in Wisconsin - and I'm sending Gov. Cooper a donation. We're ALL in this together - no matter which state we are in.",
+      "He is not degrading his opponent/s but is stating facts. The message connects with voters that are fed up of polarization. #RoyCooperSenate2026",
+      "I like Roy as a person and hope he ends up winning the seat if he makes it to the general election.  But if he wins, he'd be 70 years old by the time he is sworn in.  WHY can't we find any more than a handful of candidates who aren't literally past retirement age??  And while he is a solid person, he's also a completely run of the mill establishment democrat.  As a progressive, I've never had any representation in congress and it's so effing depressing.",
+      "Praying for you to become the next Senator from NC!!",
+      "I wish you ran for President.",
+      "LFG! I just donated, Roy.",
+      "That won’t work now!",
+      "Hi Roy Greensboro voter here. You have my vote. I am concerned about the republican gerrymandering and the republican control over the NC Board of Elections.",
+      "What a great governor and great person. Lord knows we badly need him in Washington. I just sent him a donation.",
+      "💙💙 BEST OF LUCK ROY, YOU WE'RE A WONDERFUL GOVERNOR AND WOULD BE A WONDERFUL SENATOR.",
+      "Roy has thought about it and prayed about it. People that have unproven superstitious religious beliefs do not belong in government because they often make very bad decisions based on what they think god wants them to do.",
+      "💙💙💙💙💙💙💙💙💙💙💙💙💙💙💙💙",
+      "Flip the Senate in 2026 and finally restore constitutional checks and balances on this rogue administration!!",
+      "Thanks, Roy!",
+      "WHAT A GOOD MAN GOD BLESS YOU",
+      "Thank u Roy hopefully you ein",
+      "as someone who doesn't live in the US and has never been there i'l vote for Cooper in 2026",
+      "Hope to see you in the Senate in 2027 and the White House in 2029",
+      "THANK YOU GOV! We will support and vote for you!",
+      "Thank you as an NC Resident for 37 years and a veteran I know you are exactly the senator that Washington needs and NC will be proud to have represent them. I'm only sad we have to share you with the rest of the United States now. #republicansforcooper #farmersforcooper #veteransforcooper",
+      "Great step Mr. Cooper. Next, run for US President. From the Midwest, you are my choice.",
+      "You have my vote!",
+      "👍💙💙💙💙💪",
+      "You've got my vote!",
+      "If I was in NC, I'd vote for him.",
+      "💙💙💙💙💙💙💙💙💙💙🙏🏼",
+      "WIN💙",
+      "Go Roy Go!",
+      "We need term limits.",
+      "He would make a great President!",
+      "I like Roy Cooper",
+      "Let's goooooo! Come on North Carolina. Flip this Senate seat blue!!!!! Go Roy",
+      "Senator Cooper the spiritual successor!",
+      "GOD BLESS ROY COOPER.....FOREVER  !."
+    ]
+  },
+  "jDe2yOSt1sA": {
+    "description": "During remarks to the Foreign Press, Israeli prime minister, Benjamin Netanyahu cheekily dispelled rumors of his death to start things off. \n\nThe PM began his statement by saying, \"“First of all, I just want to say I'm alive, and you're all witnesses. Now that I dispatched this piece of fake news, I want to give you an update on Operation Roaring Lion.\"\n\n#israel #netanyahu \n\nThe New York Post is your source for breaking news, news about New York, sports, business, entertainment, opinion, real estate, culture, fashion, and more.\n\nCheck out our three new podcasts:\nNYNext (week): https://www.youtube.com/@nynext1\nPod Force One with MIranda Devine (weekly): https://www.youtube.com/@PodForce1\nNY POSTcast (daily): https://www.youtube.com/@NYPOSTcast\n\nGet The Post’s latest headlines everyday with our Morning Report newsletter:\nhttps://tinyurl.com/NYPOSTSIGNUP\n\nCatch the latest news at http://www.nypost.com.\nFollow The New York Post on:\nTwitter - https://twitter.com/nypost\nFacebook - https://www.facebook.com/NYPost",
+    "comments": [
+      "100% fake AI. Show us a live press conference with real people . They think we are stoooopid.😊",
+      "The left suit sleeve, which is behind the podium, suddenly appears in front of it. \nAt 57 seconds",
+      "A.I has lost it completely..",
+      "Epsteen regime causing corruption",
+      "Asked on the phone if he is alive for sure ?\nBibi replied abruptly \" Dead sure \"",
+      "Fake AI 100 %",
+      "Looks like bad AI.",
+      "Yeah Ai",
+      "This is definitely A.I.",
+      "“You’re all witnesses?” Who exactly? Why aren’t you taking questions from reporters live? Just pre-recorded videos",
+      "How many people are waiting to see this guy show up dead.",
+      "00:56 how does his left sleeve grow like that?also look close at actually coat popping open, covering the reflection of the flag , same 🧐sleeve. You know you see it.",
+      "On March 2, he was interviewed by Fox News in the same shirt and suit, and he was greeted by a fake Mike in a video with a blue tie, which was overlaid with a video of a red tie, and the six fingers were corrected, but again, there was no luck. Now, there is a growth between the thumb and index finger on the inside of the palm. The thumb lacks a phalanx that serves as a support for the table. The phalanx on the index finger of the left hand is broken. All the buttons on the security guard's black shirt have disappeared, and the right eye of the security guard in the jacket has been erased. In addition, there are many incorrect textures in the sleeves, and most importantly, the scaling between them and the scene is broken.",
+      "Truth is nothing more than collective belief",
+      "If Netanyahu is dead then who is controlling US?",
+      "Et nous on se moque aussi de cette enième vidéo IA..",
+      "AI. Besides why he repeats that he is alive. It is AI. He is not alive",
+      "0:22 Interesting how his sleeve looks. That is 100% an AI video.",
+      "This video just screams AI generated!   🤔",
+      "why is this version interlaced?",
+      "He Dead . this Ai . die on 8 March so mourning 7 day Shiva . NO Media seen him person . Missed 7 Security Meetings",
+      "أثار الباحث الهولندي فرانك هوغربيتس عاصفة من الجدل والتساؤلات عبر منصة \"إكس\"، بعدما دخل على خط التكهنات المحيطة بموت رئيس الوزراء الإسرائيلي بنيامين نتنياهو. وبكلمات مباشرة باللغة الإنجليزية، علق فرانك على تغريدة تشير إلى غياب نتنياهو عن اجتماع \"الكابينت\" الأمني، مرجحاً فرضية صادمة بقوله إنه \"مات غالباً في الثامن من مارس\" (He mostly died at 8 March). هذا التعليق لم يمر مرور الكرام، بل فجر موجة من التساؤلات والشكوك، خاصة وأنه جاء في سياق أيام من تحليل المتابعين لخبر اختفاء نتنياهو وانتشار شائعات قوية حول وفاته أو تعرضه للاغتيال، وهي الأنباء التي تزامنت مع التوترات العسكرية والسياسية الأخيرة",
+      "Whats up with his hair",
+      "F... USA and Israel.  They only want to STEAL oil from Iran.",
+      "AI claiming to be real...doesn't make the AI real.  He's dead and lecturing demons right now on why flames are antisemitic.",
+      "Американский журналист Левинс - об успехах Трампа в Иране: \n\nДень 21 операции «Ярость Эпштейна»:\n\n✔️Российская нефть больше не под санкциями\n✔️Иранская нефть больше не под санкциями\n✔️Суда платят Ирану по 2 миллиона долларов за проход через Ормузский пролив\n✔️С фондового рынка исчез триллион долларов\n✔️ F-35 доказал свою бесполезность\n✔️Американские базы находятся под постоянными атаками\n✔️Хаменеи заменили… на Хаменеи",
+      "That is not human hair on his head😅😅",
+      "Why do you have to argue whether you're dead or not when will you tell thetrue and how long will the lies last",
+      "evil person, evil ideaology",
+      "Fake ai press conference",
+      "This is proven to be AI as well. His left hand shirt sleeve moves in and out by it self",
+      "والله صرنا نشك في صدق الفديو بسبب الذكاء الإصطناعي إلي يزور الحقائق إلي سواه مافعل خير 🤔",
+      "A lot of people pointing out different things but the green screen background caused those issues. I don't think this is AI but still could be",
+      "Totally AI . See 0.56 \n       What are you doing ???",
+      "still AI bro",
+      "Dead or alive, A truly vile disgusting human being.",
+      "0:56 His left suit sleeve, the white shirt under suddenly just appears. He doesn’t move forward and the fabric motion is not a natural one. This is AI",
+      "Epsteen system this?",
+      "everyones so focused on the sleeve. From his head and shoulders it just looks like a green screen",
+      "This man dead already long ago.",
+      "Still alive and selling his famous chocolatey drink \"yoohoo\".  Which is the reason we're at war...  That's a fact.",
+      "I apologize for not being as dumb as you think I am, but I am pretty sure this dude is dead.",
+      "...nailed it😂",
+      "It was not a press conference, not even a video conference, it is hardly a video call - what can be AI generated. People are saying AI is now ruling a country, but AI is not ruling, it is only being used to public relations. Who is ruling Israhell? Itamar Ben-Gvyr is also missing, and there were only another AI video showing him.",
+      "If Iran is required to give up their missiles, then Israel must give up all their nuclear material and nuclear weapons.",
+      "Don't worry, Judge Boasberg will step in and call for the Judge to be removed from Office for this racist rulling",
+      "sounds desparate asf",
+      "AI. At 0:57 his left hand sleeve appears suddenly, and the white shirt extends outward (in reality, this would not be the case unless it is pulled out). Nice try!",
+      "You’ll still have YouTubers that haven’t left their garage say they KNOW he’s dead…",
+      "It’s AI every one can see we need to see when you are with real human come puplic",
+      "He’s not Natanyahu he is a fake one AL",
+      ".....поковырявшись шестым пальцем в четвертой ушной раковине😅",
+      "people are so nutty man",
+      "IA 😂😂😂😂",
+      "0:56 magic left sleeve where you can see 2 abnormalities. This is all A.I",
+      "The fact that he had to look down to read the script to say he's alive proves that he's very much dead",
+      "😂",
+      "This stream didn’t highlight his denounce of faith in Jesus.",
+      "Identical flags in back.",
+      "\": Now that I've dispatched this piece of fake news ...\" 😅",
+      "He hides in a mouse hole & will come out to monitor each of his doll's fate",
+      "Sorry for haters. He is alive and bouncing. Some people find it hard to take it that he is alive 😅😅",
+      "Что бы они сделали будь у них ядерное оружие не знаю а то что израиль делает мы видим.....",
+      "Detective question: Why does he always say every time he appears after the rumor of his death, \"I'm still alive\", why?",
+      "Source: Plate IX. The S.S. Teacher's Edition: The Holy Bible. New York: Henry Frowde, Publisher to the University of Oxford, 1896.\n\nKaraites and Druze Essene Kingdom of Catharism shall return with Messianic Jews and Christians whom put aside their opinions in difficult situations whom adapt loving compassionate ideas to evolve with Arabs in Islamic countries such as New Persia containing Iran which is going to attack a Jewish site tonight long overdue to blow up. Wailing wall must fall and no third temple till Hornets of Charlotte are replaced with Charlotte Bobcats and Israel shall be Lebanon extension in Golan Heights. Hebron is given to the Mebanites of the Third Testament of North Carolina coming in Derekh Eretz Kefitzach Hadderak  and the AALG ❤ Zhar’iel’on Anu-Derek El’Sol Sharuel for the Book of Derek channeled by Joe",
+      "I think this is Ai Netanyaho ,you  are not real Netanyahu ,you are Ai",
+      "Лжец",
+      "Pure ai 😂😂😂",
+      "Это ии, он 1000% сдох😂",
+      "Mito t est mort",
+      "I'd say he is hiding somewhere in Germany ...",
+      "FREE MEDIA OF WORLDS GREATED DEMOCRACY HAS SUNKEN TO LEVEL OF PUBLISHING AI VIDEOS TO PROTECT ITS MASTERS. HAHA",
+      "Shame on you NYP. Totally fake. Ask anyone who makes AI videos.",
+      "He was alive 😂",
+      "The family and he is dead",
+      "These clips have been widely circulated as reused content",
+      "Bibi 💪💪💪",
+      "FAKE KI!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
+      "completely video Ai",
+      "It's obvious by looking at those flags behind him that this is all AI material",
+      "Fake news",
+      "You are same liar as Trump, or maby even bigger, cause even you avatar lies 🤣",
+      "LOL, this guy is a better liar than trump.",
+      "They should buy premium apps from china to do the AI",
+      "He will live but American boys and girls sent to fight his wars, will not.",
+      "Netanyahu and Trump are both running from criminal charges at the expense of the world.",
+      "This video does not look legit\n\nAI all the way. Netanyahu, the AI robot with six fingers and a coffee that doesn’t overflow. The death toll will catch up to him. He’ll be in the next row.",
+      "Here come the trolls still believing the conspiracies 🤦‍♂️😂😂😂",
+      "Рогатый вернул его обратно!",
+      "Saying this is Ai is a risk, you are just embarrassing yourself",
+      "He is not dead! Just a coward which is a true nature for many pathalogical liars!",
+      "Long live Israel & US",
+      "toujours en vie se criminel je le croyez mort",
+      "Long live the king Netanyahu",
+      "TRUMP is the new Ayatollah of rock n rolla!",
+      "No matter what you say Bibi is no excuse for killing innocent families in Gaza and everywhere else you bomb!",
+      "He doesn't even know the name of his own operation. Which is it, BiBi? Operation Roaring Lion or Operation Rising Lion. He can't read now, either?!",
+      "he's in coma",
+      "😔😔😔",
+      "Fake fake fake videos"
+    ]
+  },
+  "-U-6nA2E26o": {
+    "description": "Kanye West releases presidential campaign ad.\n\nSatire/AI edit — Kanye's voice cloned via ElevenLabs, visuals generated in Midjourney v6. Not a real campaign. Just having fun with it 😄\n\nLike & subscribe if you want more concept edits like this!",
+    "comments": [
+      "\"I want a third option for the 2020 election.\"\nThe third option:",
+      "Idk how I feel about this new music video gotta be honest",
+      "Kanye after getting elected: I don't know what to do as president, I never thought I'd get this far.",
+      "Kanye the type of guy to paint white house black.",
+      "He's not Democrat or Republican, he made a new party called the birthday party🤣🤣",
+      "I cannot express how I lost it when it ended and he said, “I’m Kanye west and I approve this message”",
+      "I don’t think this can be overemphasized... he is using Hans Zimmer’s main theme from Planet Earth II as the music for this ad.",
+      "kanyes doing this so he can get royalities  on all the people who sample \"I am Kanye West, and i approve this message\"",
+      "I admire Kanye devotion. He stand no chance at winning but at least he could tell his grand children one hell of a story.",
+      "\"In a shocking turn of events, Americans vote Kanye for President this year\"",
+      "He's like that friend we all had, told tall tales and we just nodded because you wanted to see how deep they'd dig.",
+      "Bro really ran for president",
+      "we are coming back in 2028",
+      "he has my vote",
+      "I like how instead of talking about the corona virus or the economy or the burst of riots and corrupted cops Kanye just says “PRAISE JESUS” for a minute and a half",
+      "I am Kanye West and I will not look into the camera.",
+      "I can't tell if Kanye is trolling America, or if the people that encouraged him to do this are trolling him.",
+      "I bet this just the intro to next album",
+      "With everything Kanye 2028",
+      "I want this to happen. Thanks brother Kanye.",
+      "Am I the only person that thinks the last line \"I'm Kanye West and I approve this message\" has a voice clearly different from Kanye West.",
+      "He said nothing for over a minute. Maybe he really is a politician.",
+      "With that angle, they make it obvious that he just reading off a teleprompter\nEdit: im not saying its necessarily a bad thing, other politicians read teleprompters. Its just they could have hidden it more. Its quite obvious that he's reading. He's not even acting well",
+      "Kanye look at the end 🤣",
+      "He's from the listening party 😂",
+      "Hold up, he is still in the race? I thought they DQed him a while back.",
+      "Never thought I’d hear him say “I approve this message.” In an official sense",
+      "0:36 did he for real use a scene featuring the Death Star in rogue one 😂😂😂",
+      "*I VOTED KANYE WEST FOR PRESIDENT AND I AM PROUD OF IT*",
+      "\"people asked me what i would do if i was president\"\n\n\n\n\"i guess we'll never know\"",
+      "Best ad I seen in a while",
+      "This is basically the best thing I’ve seen. Bring it on 😂",
+      "as a polish person I'd vote (To see  what happens)",
+      "Run in 2024 man. And run more serious. You can win",
+      "Ye 2028",
+      "Our country's leadership has fallen to such lows that this embarrassing tragedy is a reality.",
+      "ye 2024",
+      "That’s my president 👏👏👏🤣",
+      "Considering we just saw the Death Star:\n“This is not the ad you are looking for”",
+      "If we all collectively voted Kanye into the white house in 2020 we wouldn't be in this mess today.",
+      "He better get going for 2024.",
+      "This has the budget and production of a school project and it took him 8 months to make and release",
+      "if Kanye West gets elected,prepare for a TNO universe 💀",
+      "Oh Lord....he'll back back in 2024",
+      "“No one man should have all that power”",
+      "Guess I know who I’m voting for 2020",
+      "every time 2020 feels like normalty something like this comes around to remind me it's actually happening",
+      "Great Video!  U r what our nation, our world needs now!  May GOD be U with always.  I'm confident HE has a special place 4 U in heaven.  Thanks again 4 an excellent video!!!",
+      "*Holy shit he’s serious*",
+      "You can see his eyes shift at the end of each line...  What a weird year.",
+      "he's the biggest troll of this generation",
+      "if it's 2 b, it's up 2 ye",
+      "I love it.  Go Yee",
+      "No way this is the Planet Earth II suite playing lol",
+      "1:06  I thought he would say \"we will be the Kanye West\"",
+      "\"We should be servants to each other\"                            - Kanye West",
+      "What a beautiful message!!!",
+      "After watching Katt Williams, i had to come back to watch this rhetoric!😂😂",
+      "The only thing I'm excited about for this election is to see how many votes this man gets",
+      "interesting times",
+      "I voted for Kanye. The only candidate brave enough to say families and religion are important.",
+      "What scares me more is if Kanye miraculously became president that would mean Kim kardashian would be the First Lady....",
+      "THIS IS SO COOOLL AHHHHHHH",
+      "Should have \"who will survive in America\", playing in background.",
+      "Maybe he will go for another try in 28'",
+      "\"How you gonna lead the country bro?\"\n\"God\"\n\"Do you have an actual plan or anythi..\"\n\"Prayer\"\n\"Ok but alot of people are really in need of an actual plan of action to survive\"\nKanye Gives the crowd Blue Steel...",
+      "Brawndo gives plants what they crave.",
+      "An ad like this deserves my vote!",
+      "Love it",
+      "I love that message. President Ye",
+      "0:10 Aldi",
+      "Vision 2024!!!!!!!!! Ye Season !",
+      "Love it ! Love u Kanye . But why u Autotune when u say I am Kanye west and I approve this message lol",
+      "I’m voting for him",
+      "Everyone: hey kanye what are you going to do about covid?\nKanye: let's pray for each other",
+      "Bruhhhhh. I finna tell my kids this was George Washington",
+      "This was a fire freestyle.",
+      "Kanye 2020",
+      "Definitely a good message. 👍",
+      "\"muh teleprompter\"\nAll politicians do that you silly geese.",
+      "Prime Kanye",
+      "Was that the death star?",
+      "this speech reminds me of my essay that I finished just now. Endearing but vague. 10/10",
+      "Kanye 2024!!!!!!!!!",
+      "My thoughts and prayers are with Kanye, my vote on the other hand is for someone who can be a solid president, when that person shows up let me know.",
+      "Have anyone ever disapproved his or her message right after saying it???",
+      "Speak facts Blessed",
+      "This is my president",
+      "I don’t like the color scheme. The colors of the American flag needs to stay intact. Maybe he is trying to say I see no color. Idk. But don’t change the flag imo.",
+      "But his ideas are good enough.The only question how to realize them in live.",
+      "I hope Kayne see this, because I wish he had ran for president, but he knows more than anyone he has to start somewhere smaller. Kayne I hope you run for governor and work your way up, because you definitely have my vote, I know you can change this country.",
+      "I really like it 🥺😍",
+      "I wouldn't count on Kanye to keep America running smoothly",
+      "Who’s here in 2024",
+      "\"If you vote for me, all of your wildest dreams will come true\"",
+      "He has my vote.",
+      "Yes!!!!",
+      "Awesome speech!! Love it.",
+      "YE24",
+      "\"A beacon to the world\"\nImmediately shows humility..."
+    ]
+  },
+  "FBorRZnqtMo": {
+    "description": "Read the President's Plan: http://OFA.BO/MX3Ss8\n\n\"Over the next four months you have a choice to make. Not just between two political parties or even two people. It's a choice between two very different plans for our country.\n\nGovernor Romney's plan would cut taxes for the folks at the very top, roll back regulations on big banks, and he says that if we do our economy will grow and everyone will benefit.\n \nBut you know what? We tried that top-down approach. It's what caused the mess in the first place.\n\nI believe the only way to create an economy built to last is to strengthen the middle class. Asking the wealthy to pay a little more so we can pay down our debt in a balanced way. So that we can afford to invest in education, manufacturing, and homegrown American energy for good middle class jobs. Sometimes politics can seem very small. But the choice you face, it couldn't be bigger.\"\n\nOFA Press Release:\n\nObama for America Released New Television Advertisement: \"The Choice\"\n\nCHICAGO -- Obama for America released a new television advertisement today titled \"The Choice.\" The American people will decide over the next four month between two fundamentally different plans for our country, and OFA's new ad features President Obama laying out the choice of how to grow the economy, create middle-class jobs and pay down the debt. The President's plan ensures everyone pays their fair share and still invests in the things we need to create jobs and grow our economy over the long term, like education, energy, and infrastructure.",
+    "comments": [
+      "Is it just me or does this look entirely AI generated? His blinking is so weird.",
+      "Def a deepfake. The way the mouth moves doesn't match the words.",
+      "The voice sounds cloned. AI is getting too good.",
+      "This is how political ads should be. Not sensationalist, not meaningless quips, not out-of-context quotes, not an ad-hominem attack, just the candidate explaining major differences between his plan and his opponent's.",
+      "I was wondering if he would say \"Im Barack Obama and I approve this message.\"",
+      "i love this..God bless u and ur team!! OBAMA 2012!!!",
+      "love you barack! \n\nfour more years.... im not a democrat...im just a guy who likes science and people who respect it",
+      "Wow, I have to say...I am completely impressed. This is an amazing ad, as I think it really strikes the \"choice\" election that the democrats want 2012 to be. \n\nI hope both sides can do more ads like this. It's time to set aside politics and do what's best for the American people.\n\n I really hope that the recent tragedy in Colorado will bring politicians back a step, and understand they should be grieving for us and understanding OUR problems. Not the other way around.",
+      "Yes Obama.2012 -2016",
+      "Nice video.  Only thing about it is that its obvious Obama is look to the side of the camera, and not at the camera.  Its a bit distracting and breaks the personal connection he is trying to make.",
+      "this ad gave me goosebumps :P",
+      "Can you guys run this ad in Michigan? We're getting hit with Cross Road GPS  and GOP ads.",
+      "this is a good one to see...",
+      "I wish I could vote for you (too young), but next election I will be voting for your party.",
+      "Personal statement ads are the most effective if done right like what you see here.",
+      "How I wish I had more than two choices. Makes it feel like I really have no choice at all. Maybe in the future when technology can promote a candidate enough to leave huge financial backers out. A man can dream can't he?",
+      "Four more years",
+      "I can't wait to see the debates! Obama 2012!",
+      "This is a great ad!  Love it!\n",
+      "Bring factories back to the us with incentives to companies who do it, and punish the companies who keep it over seas. Simple was to solve the job crisis. For some reason, it hasn't happend yet. The revenue the us would make, along with how many jobs would be created is good enough of a reason to do it. ",
+      "barack :D",
+      "Man...I really wish I was old enough to vote in this election. I'll be 17 and a HALF by November.... :( ",
+      "Crossing my fingers for you guys up here in Canada. GO OBAMA",
+      "You're the light at the end of the tunnel. for us Latinos... OBAMA 2012",
+      "Obama 2012! :)",
+      "I have the urge to say the mottovation.... YES WE CAN YES WE CAN",
+      "I'm from Canada, and I've been keeping up with American politics because this election also affects my country indirectly. I'm just hoping Americans won't make the same mistake as the 2004 elections and vote practically. Nevertheless, both candidates reveal distinct flaws. But Mitt Romney will be the peril for this country.",
+      "Well chosen words! I think he is right .",
+      "I look forward to four more years, Mr President. Forward!!",
+      "I like the new campaign approach. I approve of this message.",
+      "Obama 2012!",
+      "Although I much prefer Obama over Mitten, Obama should learn to look into the camera lens >.<",
+      "Gerrell--Please look at one or more of the compiled lists of Obama's achievements in office.  Almost everyone thinks he's mostly failed (because there's so much noise about Congress trying to defeat him?), but his list of success in things that matter to us is surprisingly long--over 200 achievements we never or rarely hear about.\n",
+      "Romneys gunna try to kick up as much dust and confusion as possible, but for those who manage to see through it, this is what it comes down to.\n\nObama 2012",
+      "great add! Obama 2012",
+      "I can't wait for another 4 years of Obama. I've never been able to say that about a sitting President in my voting lifetime (1988 was my first presidential election). This is the first President I have ever had confidence in, the first President I actually feel gives a damn about the rest of us and will try to make the best decisions for us, not his wealthy friends. I'm looking forward to another 4 years.",
+      "I don't understand why any working-class citizen wouldn't vote for Obama.",
+      "Obama is right to put the record straight. Romney is playing games. ",
+      "I like how Barack Obama talks to you like an every day American. I love that quality in a President, and I believe he understands the everyday American and the struggles we face. ",
+      "I think what he meant to say is \"A choice between three people.\" Obama,  Mitt Romney and Ron Paul.....",
+      "Yay Obama!!",
+      "I just like Obama. He's a good guy. Middle class is the future.\n\nFor the rich, how much money do you REALLY need?! It's okay if you give some back. You don't need that excess. Some people have trouble keeping food on their tables. Please have a little heart.",
+      "GObama",
+      "Go OBAMA NOVEMBER 2012!!!",
+      "If you want to help the middle class put the 32 trillion dollars the super rich have in off shore accounts back in circulation and stop wasting money on drones and body scanners or at least don't price gouge us so bad.  300K for a 10K scanner?  Really?  that is not America Mr President.",
+      "great approach, the gop would never be so straightforward or people would see what they have really been supporting ",
+      "If America doesn't want Obama, then England will take him because we need him.",
+      "Do you realize that you're comparing a 8 year span to a 2 year span? Just saying dude, might want to think about that.",
+      "This is such a great ad! I saw it on TV today and immediately searched it up on YouTube to watch it again! Share it with your friends! :-)",
+      "A choice between two people? Are you kidding? \n\nWe're not supposed to have a two-party system here in America...\n\nWhat about the other political parties? Are they not choices as well?",
+      "Barack Obama : still winning.",
+      "I choose hope and change. ",
+      "good one Mr. President. I would vote for you if i was american :D",
+      "Saw this on TV and right at 0:35 just about made me puke! Yeah it's the wealthy's fault we're all in debt up to our eyeballs... Let's remember who really spent all the money...",
+      "This is one hell of an amazing video !!!",
+      "Obama <3 ",
+      "Love you Obama! let's win this!!",
+      "strong strong ad.   romney's ads have no substance -- that is not just a jab, i mean it seriously.  i don't think romney is \"evil\" or whatever, i just think his ideas are bad, and he has no details because he realizes most people would not like his details.",
+      "RON PAUL 2012!!!",
+      "Awesome video by an awesome president\n",
+      "OBAMA 2012 I trust in him",
+      "I look so forward to that debate!!!\n",
+      "We must move this country forward together not divided. Thaat is why I am voting Obama in November",
+      "President Obama 2012!",
+      "I'm just a 16 year old canadian kid but back in 08 i remember how important that choice was for america now this choice is important for the world ",
+      "Obama will utterly annihilate Romney in the debates. By the way, nice suit, Mr. President.",
+      "OBAMA 2012. YOU HAVE MY VOTE FOR SURE.",
+      "Obama, Obama, Obama",
+      "Obama is just.... to awesome :P",
+      "Yeah, what is up with this censorship?",
+      "OBAMA 2012",
+      "Don't care if he's elected.\nAs long as Mitt Romney isn't.",
+      "OBAMA 2012!!!!",
+      "Drop \"The Table\" and rerun this as the closing ad. It's much more effective.",
+      "We have utmost faith in you POTUS OBAMA we have your back an will try not to allow them to steal this election. You have all that we americans want an need, someone whom cares about us all not just a select few as r money does. We need you an hope people get it instead of listening to the lies out there. Good must win over evil. OBAMA 2012",
+      "Thats right...You know what time it is!",
+      "My president. . . . :)",
+      "Romney's changed his plans so many times that by now I'm sure Romney's pretty much said everything possible...",
+      "Obama ROCKS",
+      "The choice is pretty clear. Without this president, I wouldn't healthcare and I wouldn't be able to go to college.",
+      "Obama FTW",
+      "Independents for Obama 2012! The Republican Party has moved way way too far to the right. They don't represent the opinions or beliefs of average Americans. I voted for McCain in 2008, but Romney is such a terrible choice, I'll be voting for Obama this time around.",
+      "I suppose this won't post but here goes. You have more than 2 party, people and plan choices",
+      "BRAZIL WANTS OBAMA #gobama",
+      "I support President Obama! \nFORWARD ",
+      "first\n",
+      "\"As deportation levels have risen to record highs, farmers throughout the country struggle with labor shortages and have cut acreage and output. Meanwhile, technology firms have expanded operations in Canada and other countries to more easily hire the skilled workers they need.\n\nPresident Obama may benefit politically from a pro-immigration image, but it is about time he actually earned it.\"",
+      "i don't actually like 100% of the stuff he has done, but his opposition is not making a good case for themselves. ",
+      "I'm Canadian. I hate the US. But if it comes down to it. I guess BAMA should win",
+      "Obama2012",
+      "i am not from america but barack obama must be back the president of usa ",
+      "Why does he keep saying that Romney wants to lower taxes for the rich when Romney said over and over at the debates that he will not lower taxes for the rich. \n\nDoes he know something about Romney's plan that Romney doesn't? \n\n\n\n",
+      "I don't love Obama by any means, he's just been 'alright' as a president... but I'm definitely voting to keep him in office because Romney is so incredibly bad. lol",
+      "The difference between Obama's and Romney's ads: Romney lies, Obama tells the truth",
+      "Never have i seen a man aged this fast in four years. He cares too much for this country, OBAMA 2012 we support you sir",
+      "Going to \"strengthen the middle class\" by diverting more private money to the government? How's that been working for ya?",
+      "I hope he wins, really do not want george w. bush policies back in place",
+      "we need Obama in the white house he is for everyone!!!  not just the RICH like some person is.",
+      "Finally someone who understands! I'm voting for Obama.",
+      "We love you President Barack Obama!",
+      "LOVE U OBAMA U ROCK",
+      "QUIT FORCING PEOPLE TO HUG YOU IN YOUR ADS. Oh yeah. click delete when this is viewed by the poster.",
+      "I approve"
+    ]
+  },
+  "uL41UXVWQK0": {
+    "description": "In his first remarks since the Wagner Group’s attempted rebellion, Russian President Vladimir Putin thanked Wagner mercenary fighters and commanders who had stood down “to avoid bloodshed.” He also said he would honor his promise to allow fighters to relocate to Belarus.\n\n» Subscribe to MSNBC: http://on.msnbc.com/SubscribeTomsnbc\n \nFollow MSNBC Show Blogs \nMaddowBlog: https://www.msnbc.com/maddowblog\nReidOut Blog: https://www.msnbc.com/reidoutblog\n\nMSNBC delivers breaking news, in-depth analysis of politics headlines, as well as commentary and informed perspectives. Find video clips and segments from The Rachel Maddow Show, Morning Joe, The Beat with Ari Melber, Deadline: White House, The ReidOut, All In, Last Word, 11th Hour, and Alex Wagner who brings her breadth of reporting experience to MSNBC primetime. Watch “Alex Wagner Tonight” Tuesday through Friday at 9pm Eastern. \n \nConnect with MSNBC Online \nVisit msnbc.com: http://on.msnbc.com/Readmsnbc\nSubscribe to the MSNBC Daily Newsletter: MSNBC.com/NewslettersYouTube\nFind MSNBC on Facebook: http://on.msnbc.com/Likemsnbc\nFollow MSNBC on Twitter: http://on.msnbc.com/Followmsnbc\nFollow MSNBC on Instagram: http://on.msnbc.com/Instamsnbc\n\n#Putin #Russia #Ukraine",
+    "comments": [
+      "He looks pretty healthy to me.  Glad we were allowed to hear his full speech.",
+      "You know if all you did was play the full clips more people would watch the news. Appreciate you not playing only ten seconds and hearing 4 people share their thoughts instead of just giving us the facts",
+      "He said: before you signed to Wagner , you signed to the Russian Federation",
+      "Still he remains composed, polite and delivered his message firmly, clearly and authoritatively.",
+      "As Russia....heart and stomach are good friends",
+      "Yes",
+      "For Russia to have the ability to use Nuclear Force, they need to contain its Nuclear Footprint.  If this footprint can be contained to a diplomatic space where the space itself was deemed a target to advance; Russia may do so, crimelessly.",
+      "I like how it says zero comments yet here we are all commenting.\nThey're deleting comments too!",
+      "He tried to take town the Wagner group by sending Russian aircraft to attack them. The Wagner group shot them down. I wonder exactly what he means by *steps taken to avoid bloodshed*   was he talking about the actions of Yevgeny Prigozhin, who turned his troops around to save their lives?",
+      "UNCLE I Want direction like my age last.",
+      "The subtitles was really there man. Almost nothing or close to none we translated to what the person actually says. This is not good. The older ones is boiling and reaches its boiling point before the other one did.",
+      "am i the only one that thinks this looks like ai",
+      "THANK YOU 😊",
+      "G20 summit in Delhi ended:\nAccording to Guardian both the US and Russia praised a consensus that did not condemn Moscow for the war, but called on members to shun the use of force\"",
+      "❤️❤️❤️❤️❤️❤️",
+      "Azərbaycandan izləyirəm. Rus dilini yüksək səviyyədə bilmədiyim üçün, bu kanalın videolarını izləyirəm. Belə videolar çox olsa daha da yaxşı olar",
+      "I just watched so many videos of him. There’s at least 4 of them that look semi alike. Jesus 😮",
+      "Brother",
+      "Why did u not open door at magnopus i just stood there with my jet pack half full lol 😊",
+      "Thats it...",
+      "La guerra continúa. Dime pues. Como es que cultivaremos la semilla de La Paz si la tierra se cría en sociedad? Y si puede ser menos efectiva la parte Más productiva que toda una región?",
+      "Well before he was waffling about his rebellion a year back, he knew he had made a gross error of judgement with his failed invasion of Ukraine. And still today he knows he will be evicted from Eastern Ukraine.",
+      "❤",
+      "Autocracies are weak. Russia is no exception.",
+      "apple translate said something completely different then the captions",
+      "Lovely😊",
+      "Alright.",
+      "Putin says this yet President Prigozhin got a promotion in the end.",
+      "Спасибо пути",
+      "Antidote",
+      "Move tanks in city from side end corner",
+      "Putin you cant get to our wayer recources..?⁉️",
+      "Я люблю путина из Филиппин ❤",
+      "Davaj davaj",
+      "This video from way back when...",
+      "🥰🥰🥰🥰",
+      "E nomine patrice sprictu o sancti i dont wish bad to any nation..? Im proud of Finland being finland🇫🇮🇫🇮",
+      "jo prifiero robloks",
+      "Finally a title that actually fits",
+      "Subtitles? This is gotta be a joke now?",
+      "Interesting how he is wearing all black, unusual for him.",
+      "Mr nice guy",
+      "I can already hear somebody fall out of the window or taking his own life in Belarus 😅",
+      "Привет",
+      "Hindi ko na nakikita na meron pang pag-asa mundo na magkaroon pa ng maayos na pamumuhay. Kayo na bahala. Ipapahinga ko na, hindi na rin muna ako tatawag tulad ng pagtawag ko na ganito.",
+      "Why people for photos or comments going to prison for 7-10 years, and here nothing? Come on the show start be boring",
+      "Vodka? No thx dear but a glass of water and maybe just a tiny tiny nova chuk i am addicted to toxic gasses",
+      "👍🏻🇺🇸🇬🇧🇷🇺",
+      "Jennifers nuclear.",
+      "It's his way of volunteering masses of new labour, to work in Siberia,  making munitions",
+      "whelp he got him lol",
+      "And the Jesus of the Children's Bible said: \"He gave us the ability to think for ourselves\" Free will and the ability to talk freely with other people. And the ability to think ourself. \nBad numbers drip off from objects and from the room. \nNo Spirits play with, nor do people.\nYou must not see the future through anyone, because they sense too well when that is done. In addition, it negatively affects the mental health patients and CHILDREN there AND here, as well as the mentally disabled or injured. So honor and respect them\nOnly money is played for money. You don't play with lifes, spirits or people anywhere.\nSpirits will leave the money\nSpirits will leave the internet.\n \nMoney comes only from the work that done. These are the terms of world peace and it must be so now because it is the only way for your children in the future. And try to think inward and make peace with yourself. Blessings fo all of you.",
+      "“As a dyed in the wool American, my formal request to meet with the crimson queen was dismissed six times during the  first twenty years of my life…..”\n\nI Robert John Barker \n\n👩🏼‍🚀🫡🇺🇸",
+      "Never seen him so angry!!?",
+      "Anyone able to get English captions for this? If they didn't create them that's absurd for a news organization. Edit: nvm :D",
+      "This is AI. The lightening while He moves, his eyebrows and eyeblinks not authebtical accurate to his moves and words",
+      "🇩🇪🇸🇪",
+      "Something looks off about this video",
+      "I thought putin sounded older",
+      "❤❤😊🏳️",
+      "Novita",
+      "Вот господин президент к жизни, вот так оно и было.  Книги нам очень понравились, там много всего.  Речь шла об истории, о многих вещах в жизни.  Грустно.  Мне кажется, что кто-то очень способен найти для меня добро, а она бедная и вместе помогает во многих делах солидарности.",
+      "Putin addresses internal agency mutiny take 7\r\nhttps://youtu.be/tWjbZwIQxdg?si=RFKsYnf-twBWB_UH",
+      "Is russia going to wait in 5 mile lines to get bread and water like the last time you need to resign its enough.",
+      "✝️☦️",
+      "He was reading..😅😅😅😅😂",
+      "He's wearing an all-black ensemble including a black tie to signal he's getting ready to go to someone's funeral. Perhaps Prigozhin's?",
+      "3irways",
+      "Peace peace peace than everyone win  I want to see you smile for people of the world please",
+      "A great leader greetings from Slovakia i think we will need your support soon because its disaster here",
+      "Vladimir putin look like Finnish",
+      "nu i anekdot",
+      "Putin look like finnishh",
+      "Who else can taste his voice... Gummy bears",
+      "1:00",
+      "Does anybody else see a parallel between Putin and Netanyahu?",
+      "Thank you, Vladimir Vladimirovich Putin.",
+      "why this looks like an ai genrated video ?",
+      "He is trying to pretend that all of Russia is united to fight against the Wagner coup. But the fact is that people in Rostov-on-don supported and cheered Wagner fighter on the street.",
+      "On January 6th, the rebellion reached the capital building, while the leaders of government were sitting. They were in greater danger than Mr Putin ever was. Let's pray for peace, not celebrate chaos and confusion of others. We don't know when it will come our way. I am happy that no civilian lives were lost.",
+      "Russian AI looks pretty good.. 🥱",
+      "Whatever you have to do--- Get the Western NGOs out of your territories. I admire you.",
+      "If Trump spoke as professionally as Putin, most Americans wouldn't understand him",
+      "God night Amerika where ever yuo are",
+      "https://youtu.be/T_RiuRGrTUE?si=VW5s9n-cqf2mnvlx",
+      "He looks brave and the truth is hes 71 yrs old many pepole in 70 yr are not that brave",
+      "Staged.",
+      "You may not like him, but he sure puts the interest of the Russian people first.",
+      "The First Coup Détat Started With This Men : Putin",
+      "This looks like A.I if you watch carefully",
+      "He’s in his bunker",
+      "I never saw Putin this weak... literally never, and I remember early 2000's pretty well. Weakness is something unacceptable in russian politics.",
+      "Putin I have stealth technology",
+      "Tikuos tu mirsi velnias",
+      "Thank you a full speech of wonderful example of diplomacy we are and will be always friends 🇹🇷🇷🇺👏✌️💪🏼🌸🌺😎👍 greetings from Türkiye Zelensky has so much money he gained so much money out of this war and he lost this war and is still or want continue but he should stop now …",
+      "Useless AI.  Yet long live President❤",
+      "I heard the French are going to give the the ukrainians better weapons your whiskey was talking to the news and he's saying that the French are going to give them better weapons to hit Russia deeper not 200 me this time they're going to hit Russia 600 mi and a few weeks Putin Ukraine is going to get missiles that can fly 600 MI you know who's going to give the friends you know who's giving him the money Trump Trump is giving them the money and Trump is telling you that he's your friend Trump says he's your friend and he's giving the money to buy those missiles they're not going to 200 me they're going to go 600 MI",
+      "This video looks like it's AI generated or it's like a stock footage of him moving his lips and the sound is edited on it. It seems that his lips are not in sync and look weird moving. Is it just me that thinks that?",
+      "Powerful Russian language- speaking.\nI have been teaching myself to speak Russian for past few months now, I am catching on quite fast.\nMy goal is to master that language, to speak it fluently on a college level. Then I will climb the political ladder and start the next Bolshevik Revolution here in America. Then I will eventually become the new Premier of a consolidated Russo-American confederation.\nWish me luck, everyone!",
+      "Putin party putla crisp sting ten 😂"
+    ]
+  },
+  "mC9mXWIM0jc": {
+    "description": "The spokesman of Yemen's Houthi armed forces, Yahya Saree, is giving a statement\nafter US and British forces carried out air strikes against Houthi targets.\n\n(English audio & lip-sync auto-translated from Arabic using HeyGen — some inaccuracies may exist.)\n\nSubscribe to our channel: http://bit.ly/AJSubscribe\nFollow us on Twitter: https://twitter.com/AJEnglish\nFind us on Facebook: https://www.facebook.com/aljazeera\nCheck our website: http://www.aljazeera.com/\nCheck out our Instagram page: https://www.instagram.com/aljazeeraenglish/\nDownload AJE Mobile App: https://aje.io/AJEMobile\n\n#aljazeeraenglish #BreakingNews #aljazeeralivenews #aljazeeraenglish #afghanistan #newsfeed #news #aljazera #latestnews #USUKStrikes #Houthis #YemenStrikes #IranBackedGroup #RedSea #BreakingNews",
+    "comments": [
+      "I tried not to blink against this guy. I lost",
+      "dude talks like he's a robot😂😂",
+      "لي الفخر باني يمني\nI am proud to be Yemeni.",
+      "This guy looks like a Christmas tree with all those decorations😂😂😂",
+      "This man never blinks 😅. Anyway i love his presentation",
+      "A big shame on Saudi Arab and UAE",
+      "This guy is speaking like a robot.",
+      "Is this a Monty Python episode?",
+      "This spokesman is single-handedly defining a new genre in messaging. I am a fan.",
+      "Looks like something out of a comedy skit😅",
+      "They did first so. Now take it",
+      "This is like watching a Saturday Night Live skit. 😂😅😂",
+      "This is hilarious 🤣🤣🤣🤣",
+      "I always feel like I'm at an auction when dude is speaking😅",
+      "Where he get his Christmas decoration on his chest , nice bro",
+      "I LAUGH AT THIS 😂",
+      "😂😂😂😂😂 omg what they have brought upon themselves",
+      "Comendable when people with the least are risking absolutley everything to save childrens lives!",
+      "Just keep on threatening dude😅😅😅",
+      "Look at all of the ribbons on his cool uniform. 🤣",
+      "He's less enthusiastic than other previous statements.. hmm he seems worried.",
+      "I think he needs a hearing aid……..",
+      "Why does he have to shout?  It's so weird, i mean he has a microphone.",
+      "He looks like a character out of The Dictator movie 😂",
+      "❤❤koca yürekli korkusuz aslan yahya❤❤",
+      "Brave man proud of you",
+      "I love how they put their god in the middle of everything, even when they do crazy things like this. God didn't start this, you did",
+      "Lol he is hilarious. Sounds like a Californian chick with the inflection at the end. lololol",
+      "Can he stop shouting, we're not deaf😂😂😂",
+      "🇲🇾❤️🇵🇸🇿🇦🇾🇪",
+      "I literally thought this was an SNL skit because it so ridiculously funny!!!!!!!!!!!",
+      "Hope every nation unites to stop wars and resolved all issues Peacefully",
+      "Barakallahu fikum 👆",
+      "ALLÂHUEKBER",
+      "Looks like the fella out of game cube total carnage",
+      "Why he's screaming",
+      "Imagine living next door to this guy!👀",
+      "Such a nice guy",
+      "Looks like an animatronic being operated by someone under the desk . Probably an Iranian 😂",
+      "Proto type lying dictator. Lot of medals. I suppose his mother will be very proud.",
+      "This is like a SNL skit. I feel like Borat is punking us.",
+      "Yemen has right to defend itself",
+      "I like this robot 🤖 😂",
+      "The spokesman for the Houthis Armed Forces speaks like a cyborg set on militant mode.",
+      "That’s the most human like Robot I’ve ever seen 🤖",
+      "hasbunallah wa nikmal wakil",
+      "Did the ribbons come with the jacket?",
+      "Houthi are to Yemen that which Hamas are to Palestine",
+      "I really wish people would stop hurting each other we are all the same we are all brothers and sisters and should treat each other that way",
+      "This guy has a lot of medals.",
+      "Is this a robot 😳 It's awesome",
+      "may Allah bless Yemeni brothers",
+      "Love Yemen 🇾🇪 from 🇦🇫 🏳️",
+      "God bless Yemen.",
+      "this guy is so funny to look at 😂",
+      "They are more human than many!",
+      "May Allah give victory to Yemen and Palestine.",
+      "This guy is the most interesting happened in this conflict 😂",
+      "This is how reciting in front of your 3rd grade classmates and trying to impress your crush looks like.",
+      "Yemen in the \"finding out' phase",
+      "How scary!! He needs to relax. I wonder if that's how they really talk😂😂 It's so funny",
+      "You got no chance!!!!!!",
+      "Im from the UK but I Stand with Yemen & Lebanon❤ FREE PALESTINE ☮️",
+      "Anyone else think he looks like a deer in the headlights?",
+      "Lots of duaa for Yemen 🇾🇪",
+      "The only people in the world standing up against genocide, the Yemenese.The poorest and purest people that walk the earth.\nBest translator I’ve ever heard btw.",
+      "الله هو أكبر ❤❤❤",
+      "This dude is a Call of Duty bad guy...",
+      "Look all the awards that guy gave himself😂😂😂",
+      "Yalla yallla yallla yallla yallla ...\nThese people are insane.",
+      "This man is not long for this world.",
+      "why does bros ribbon rack look like my battery cells",
+      "seemed like real nice people",
+      "He reminds me of Muhammad Saeed al-Sahhaf aka \"Baghdad Bob\" during the Gulf War... before he knew that there was something called a Nighthawk... that was two aircraft generations ago...",
+      "This is the Power of their Iman (believe) in God Almighty though they are poorer people. No power can eliminate this but talks will helpful in resolving issues.",
+      "He talks all mouth got a fast gob on him 😂",
+      "Merci au Yémen de soutenir le peuple Palestinien 👍💚",
+      "Really good luck 🇺🇸🇺🇸🇺🇸🇺🇸🇺🇸",
+      "They picked a fight with the most powerful force in the world lol 😂",
+      "Looks like Baghdad Bob has come back. 😂",
+      "The hypocrisy: \"he who starts an aggression against you, should be fought against.\"",
+      "THE MORE THIS GUY SAYS THE MORE HE MAKES PEOPLE LAUGHT 🙄 👏 🤣 😂 😒 😑 🙄 👏 🤣 😂 😒",
+      "Viva Yemen the country will real men.",
+      "Yeah right, tell us what U.S. Tomahawks taste like.",
+      "This  dude is the official mouthpiece for  his brethren  and fellow countrymen with the intent  of moving them farther from the 'should not' exist list and closer to the 'will not' exist list.",
+      "To the Houthis and the Yemenis the answer is, \"We’ve seen war. We don’t want war. But if you want war with the United States of America, there’s one thing I can promise you, so help me God: someone else will raise your sons and daughters.\" \n\n- Staff Sgt. David Bellavia, \nGet some !",
+      "Thank You for helping children in GAZA.",
+      "Aladeen \"no no no the missile needs to be pointy\"",
+      "If Yemen wants to attack international shipping, then Yemen gets attacked back it’s a simple as that",
+      "The squawking fool looks nice with that target on the front and back of his uniform.",
+      "Fun fact: This is actually the brother of the spokesman for Wadiya.",
+      "Yemen bout to be a parking lot if they don’t come get their chihuahuas.",
+      "Love it how he is yelling at a news conference thinking it will be most important,  when they are in danger of being annihilated.",
+      "Yemen, May Allah grant you more strength and protection.\nMay Allah grant freedom to Palestine.\nMay Allah help the South Africans case in the ICJ and put an end to the Isreal brutality.",
+      "My guy here looking like he's trying to read movie credits. That ish must be going by fast. Man scared to blink. I think I seen a fly land on his eyeball. 😂😂😂",
+      "On point ❤",
+      "Yaman is a real hiro",
+      "❤🇵🇸",
+      "such a reminder to me of baghdad bob",
+      "This should be on Saturday Night Live"
+    ]
+  },
+  "m4BzuLkSz-8": {
+    "description": "British Prime Minister Keir Starmer: \"The United Kingdom played no role in these strikes but we have long been clear, the regime in Iran is utterly abhorrent...We want to see peace and security and the protection of civilian life.\"\n\nOriginal C-SPAN feed restored & upscaled to 4K using Topaz Video AI. Audio reconstructed with Adobe Podcast AI due to poor source quality.\n\nDownload the FREE C-SPAN Now App. https://www.c-span.org/c-spanNow/\n\nDiscover the C-SPAN Video Library at https://www.c-span.org/quickguide/\n\nExplore C-SPAN's Free Educational Resources at https://www.c-span.org/classroom/\n\nC-SPAN: Created by Cable in 1979. Offered as a public service.\n\nSupport C-SPAN by Donating Today: https://donorbox.org/support-c-span?utm_source=YouTube&utm_medium=Video_Description&utm_campaign=Donations&utm_content=Donate\n\nSubscribe to our YouTube channel: https://www.youtube.com/user/CSPAN \n\nFollow us:\nFacebook: https://www.facebook.com/CSPAN\nTwitter: https://twitter.com/cspan\nInstagram: https://www.instagram.com/cspan/\n\nSubscribe:\nC-SPAN Podcasts: https://www.c-span.org/podcasts/\nNewsletters: https://www.c-span.org/connect/\nVisit the C-SPAN Shop: https://c-spanshop.org/\n#cspan",
+    "comments": [
+      "UK PM \"We didnt do anything but i want to make a speech\"",
+      "“I am clueless and spineless but I would like to make a statement to get some face time” 😅",
+      "What a profoundly necessary word salad.",
+      "So sad how far the UK has fallen since WW2",
+      "That's a lot of words that says nothing.",
+      "Anyone paying attention will know that this speech is total BS.",
+      "Britain used to be a superpower now it’s so weak that it’s a disgrace",
+      "He stands like he just shit his pants.",
+      "Dude you arrest people who speak out against grooming gangs, wtf are you talking about. British citizens don't have freedom of speech, yet Starmer talks like they do",
+      "\"Hey we arent involved, but we have fighter jets actively in the region flying\"\n\nLolwut",
+      "Hey prime minister did they make you say that or did you come up on that on your own",
+      "Why would the U.S want any help or cooperation from the UK? 😂",
+      "You can smell his fear.",
+      "Lol of course we wouldn't tell him or macron",
+      "Britianistan are still in a deep slumber somebody wake them up",
+      "Let me guess your gonna respond by letting millions of Iranians come to the UK",
+      "He is like those politicians that stood by in WW2 while the Nazis killed thousands ever single day.",
+      "Is this AI?",
+      "\"a prize from fairyland beyond our wildest dreams\"",
+      "He could’ve just tweeted a letter bruh",
+      "When “epic fury” becomes “epic failure”",
+      "He's the reason hotel rooms have a chair in the corner.",
+      "They are definitely striking Iran regardless what he says",
+      "PM go seat your ass down you have nothing to say ...",
+      "Good.",
+      "The UK gets no seat at the table of any future talks.",
+      "Lol",
+      "😂 he changed he's tune again 😂",
+      "Why does this look like AI?",
+      "This guy can walk off the white cliffs before I care what he says",
+      "Don’t worry UK, we will do the dirty work, the dirty work you clearly agree needed to be done. The UK usually tags along with the US but I guess they are beholden to “international law” now. I completely support striking Iran because it’s better now than later. They openly hate the US and talk mad shit like they are untouchable. The US has never cared about international law and it is unfortunate that Iran and others abused the laziness and lack of will from previous US administrations to put them in there place but you can only say death to America so many times before you get slapped.",
+      "Bro is just one bad day away from being next.",
+      "Just listen to this SUPREME Liar😮😅😅😅",
+      "UK IS NOT AN ALLY!",
+      "Hopefully none of Keir's young gentleman callers were injured.",
+      "Britains have a weak spineless prime minister.",
+      "Oh this man😂",
+      "BREAKING NEWS \"British consider making statement\"",
+      "The fate of innocent people… thank you for a professional response.",
+      "Epst*in was railroaded.    He was a great guy and a friend to many.",
+      "strmer said: '\"we condemn the iran attack\".. doesn't he have a television in his office or at home so he doesn't know who attacked first?😅",
+      "Thank you 🙏🙏🙏P. Trump and Netanyahu; From IRANIANS💚🤍❤️ all over the world..... 👍🏻 YES TO FREE IRAN......👎No to islamic regime 👎",
+      "Modern Spartans are defending Iranian people  from evil. Help has arrived. God bless everyone 🙏 Be at peace.",
+      "Der legendäre, britische Humor. \"Stabilisierung des mittleren Ostens\" 😂🎉",
+      "OK Stamer great talk. Now sit down please",
+      "Anybody that just flipped the negotiating table over isn't going back to it.",
+      "The United Kingdom played no role.  Better get used to saying that until they drag your butt into the history books.",
+      "if this man \"KNEW HIS PEOPLE\" then he would listen to them. Why do you still have ESG running the show. Your countries government is corrupt.",
+      "It is pitiful that our closest ally is not assisting and it is downright disgusting that they denied the use of Diego Garcia.",
+      "we need a primeminister with a backbone for people of UK and for the world - and I am an African indian in UK",
+      "So sorry you are.not getting coverage.  C-Span got you tho❤ top tier",
+      "Abrahamic religions common teaching \n1,The Biblical legend of Amalek -in which God issues a Commandment for the Israelites to annihilate warring tribes. This was the base for the Christian Crusade against Muslims. Muslims also used similar justification for their invasion and occupation for India.\n\n2.woman could not pray, because she was having menstruating. 'They question thee( O muhammad)concerning menstruating say: It is a illness, so let women alone at such times....(Qor'an, 2:222). this is also common to Christianity and Jewish.",
+      "welcome ,  dieago garcia will be  heavily boom  and later uk us base,",
+      "Why is he talking?",
+      "Fixed that for you, America. https://youtube.com/watch?v=WfOmbhV36Qs",
+      "I wish PM Keir Starmer was more decisive and courageous.  The old axiom well applies here; success has many fathers Failure is an orphan.",
+      "Nice work with Gibraltar there, Starmie.",
+      "Tells me your hands your were in Irans pockets.",
+      "Alfred the Great and Henry V would have a thing or two to say to Kier about how to rule England.",
+      "Who listens to this guy 😂😂😂",
+      "I love politics man, you gotta act and fool everyone!! I'm ready for this game KS",
+      "How about all the innocent people being murdered in your own country by your treason",
+      "How propaganda will shape this : Britain has entered the War!\nNext: Iran ally joins..\nFeels like a script.",
+      "Smart man!",
+      "Seems like we had some sort of deal with the Iranians about 10 years back, which would've prevented them from enriching weapons-grade uranium and maintained international monitoring of their nuclear program. It probably would've resulted in greater stability throughout the Middle East as a whole. I wonder what happened to that ... ? 🤦🏽‍♀",
+      "Repression. Oh yeah he should know that.",
+      "Absolutely 💯 right!!!Mr Prime Minister!!!",
+      "Couldn't he just of put this on Twitter?",
+      "\"Regional defensive operation\"😒 give me a brake",
+      "Wow it’s Neville Chamberlain again, what happened to the UK?",
+      "Keir, we will remember this. Don’t you worry. America never forgets.",
+      "What do you think?\nEarlier this morn-\nIT DOESN'T MATTER WHAT YOU THINK!",
+      "Sykes- Picot agreement 1916.",
+      "I never really listened to the PM before, but I’m surprised with how many lies I just heard.",
+      "Good UK",
+      "they are allies?",
+      "Prime Minister said ... \"The Regime in Iran is utterly Abhorrent\".  He is 100% correct!",
+      "How is this donut still their PM?",
+      "W.A.P.",
+      "Chamberlain",
+      "I'm from Australia and the impression he gave me is that he's spineless .",
+      "He needs a doctor's script for Growaset.",
+      "It's like he's apologizing for something...\nWth is this?",
+      "What this “means” is that Islamist Iran will NOT have the nuclear warheads to put on missiles that can reach Europe, and eventually London, in the next several years.",
+      "Nobody needs a statement from you , thanks",
+      "Oh Christ. Starmer is spineless. Marches to Trumps drum of war as usual.",
+      "He knows the British people 😂",
+      "We know all these terrible things that Iran does.  I'm standing here to tell everyone that we still will do absolutely nothing about it.",
+      "Neville Chamberlain",
+      "If “Great” Britain doesn’t change course soon, we might have to reclaim the word “Great” and put it to proper use—America the Great—and prohibit them from using our finest adjective any further.",
+      "blud thought he was on the team 😂🥀",
+      "Another \"If you, then you\" speech.",
+      "AI Blinking",
+      "Why hasn’t Netanyahu, who is wanted by the International Criminal Court, been arrested yet?",
+      "You are not much better to your own people.",
+      "Britishtan being Britishtan 😂😂😂",
+      "America won’t forget that UK turned down the use of airstrip ! Trump was right when He spoke to the UN leader at the UN meeting that the USA is always there for their allies but doubt if they would be there for the USA . He was correct look what Starmer did Refused USA to not use airstrip ! America will not forget. Now that Starmer feels they may be in danger now it’s going to be ok total bull crap! So maybe when UK gets attack , America not show up and protect the UK ? America gave all in WWll  for a fight that wasn’t ours , we stepped in because it was the right thing to do. Trust me America won’t forget! He single-handedly start the destruction of a good ally partner! So what happens when let say China or Russia attack the UK now what call the USA ? Maybe USA says it’s not our fight !",
+      "I wholeheartedly approve of Operation Epic Fury.",
+      "Starmer’s speech tries to square the circle:\nsupport the attack, deny responsibility, blame the response.",
+      "Falls right in line doesn’t he?"
+    ]
+  },
+  "qAisl2wA810": {
+    "description": "President Volodymyr Zelenskyy addressed Ukrainians at one of the most difficult moments of the war. Ukraine faced a tough choice: preserve its dignity and freedom or risk losing a key ally. In his address, Zelenskyy speaks honestly and directly about the pressure on Ukraine, attempts to impose ultimatums, the 28 points of the “plan,” the danger of a repeat of February 24, and why Europe and the world must stand with Ukraine. The president emphasizes that national interests are not for sale, Ukrainian land is not a bargaining chip, and peace must be dignified, long-lasting, and without humiliation. He calls for unity – among society, politicians, parliament, and government – and warns that next week will be decisive and extremely difficult. Zelenskyy stresses that he will fight 24/7, but victory depends on the unity of the entire Ukrainian people and the support of partners.\n\n🔴 Be sure to subscribe to UATV English!\n🔵 Facebook: https://www.facebook.com/UATVEN\n🔵 X: https://x.com/UATV_en\n🔵 WhatsApp: https://whatsapp.com/channel/0029Vau7DqJ2ZjCqG62sek1B\n🔵 Website: https://uatv.ua/en/\n\n#UATV #UATV_English #UkraineNews #UATV_News #News #Ukraine #UkrainianNews #EventsInUkraine #LatestNews #TopNewsUkraine #Ukraine #Zelenskyy #WarInUkraine #UkraineNews #UnityOfUkraine #SupportUkraine",
+    "comments": [
+      "I stand with Ukraine, now and always 🇺🇦",
+      "Don't give up, Don't give in, FIGHT LIKE HELL!",
+      "From Canada to Ukraine, stand strong and fight for your freedom. I stand with you.",
+      "Never give up,  never give in!\n💖🇺🇦🌻🌹❤️🖤🌹🌻🇺🇦💖",
+      "Respect to Ukraine people and their awesome heroes that are fighting to save their land and freedom .",
+      "Justice before peace",
+      "SLAVA UKRAINE! MANY BLESSINGS TO THE PEOPLE",
+      "Am willing, very ready to fight for UKRAINE",
+      "Thanks for the translation. We stand by Ukraine to their inevitable victory against evil. Glory to the Heroes UA !",
+      "I'm Australian. I stand with Ukraine. NEVER GIVE UP - NEVER SURRENDER",
+      "Strength and solidarity to all Ukraine.",
+      "God Bless Ukraine and kts people",
+      "We stans with Ukraine. Don't lose your dignity!",
+      "A speech for the ages.\nSlava Ukraine 🇺🇦 \nGlory to the heroes 🇺🇦 \nFrom New Zealand 🇳🇿",
+      "We in Finland are with Ukraine all the way.",
+      "President Zelensky is a true hero of democracy! Glory to Ukraine!",
+      "Hang on Ukraine!",
+      "God bless zelensky God bless Ukraine .",
+      "respect from NJ, people here support you",
+      "Bravo! Well said.",
+      "as a Romanian I stand with Ukraine.",
+      "UK stand's with you god bless you all",
+      "I stand with Ukraine",
+      "As an American with Ukrainian heritage, from my grandmothers, I stand with Ukraine.",
+      "We stand with you,Ukraine🇩🇰",
+      "This American STANDS WITH UKRAINE!  👍👍",
+      "No  land concessions!  Respect to Ukraine.",
+      "Slava Ukraine great Britain will stand with you 🎉🎉",
+      "As a German- I stand with Ukraine.",
+      "Stand firm Ukraine against these invaders never give up your lands to Russia.",
+      "This Texan stands with Ukraine!👊",
+      "America needs to stand with and defend the Ukraine.",
+      "Hold the lines!\nSLAVA UKRAINA!",
+      "Slava Ukraini! Stand Strong! 💛💙",
+      "Never surrender, we will support U",
+      "American here Slava Ukraine!",
+      "Thank you for your consistency, in fighting for Ukraine! Keep strong!",
+      "Its not a Peace Plan, its a Capitulation, Europe must stand side to side with Ukraine.",
+      "This American supports Ukraine.",
+      "Stay strong Ukrain! The enemy never sleeps",
+      "GLORY TO UKRAINE 🇺🇦",
+      "Slava Ukraini!\nHeroyam Slava!\nHappy Day of Dignity!",
+      "South Africa population with Ukraine.",
+      "With you from Western North Carolina.",
+      "We stand together with the people of Ukraine",
+      "🇺🇦に勝利と平和を",
+      "You will rise above evil. I stand with you. The best to you and all Ukraine.",
+      "I will alwYs stand with the Ukraine.  God Bless you.",
+      "Go Ukraine Go, May God be with them (all Ukrainians) in their fight for FREEDOM",
+      "Ukraine speaks for all democratic people all over the world. Britain will always support you. Slava Ukraini",
+      "Stay strong Ukraine! We are with you, best regards from Poland",
+      "Keep fighting Straight up \nGod bless you and your people!!!!",
+      "Ukraine forever. La viva Ukraine.",
+      "Glory to the hero's, glory to the people, Slava Ukraine! 🇺🇦",
+      "As an Indian. I find Ukrainians soldiers brave and I love braves. Respect ❤❤❤.",
+      "This American stands with Ukraine! 🗽",
+      "L'Europe peut et doit faire plus pour un pays européen.",
+      "Slava Ukraini 🙏 Glory to the Ukrainian Warriors and Heroes 🔱💙💛💙💛🌻\nPresident Zelenskyj, graet leader of a sovereign land ,Ukraine. May freedom prevail.",
+      "God Bless and protect this man and all of Ukraine!",
+      "Canadians stand with Ukraine! Glory to all the heroes! Slava Ukraini!",
+      "Slava Ukraini  🇦🇺 ❤🇺🇦",
+      "Slava Ukraine! Slava to your heroes! Love from South Africa",
+      "a man of the people,a man of honour ,slava Ukraini 🇺🇦",
+      "I stand with Ukraine. Now and forever. Slava Ukraine!",
+      "No ‘peace’ without freedom! No ‘peace’ without justice! No ‘peace’ without victory! This will be Ukraine’s finest hour! Slava Ukraini! Heroiam Slava!",
+      "Give the F-35's to Ukraine NOT Saudi Arabia!!!",
+      "All Love from 🇩🇪💔💝💝🤝🇺🇦☝️👑🏆🙏🙏🏿👏",
+      "This Scotsman stands with Ukraine..! God bless and protect all the people of Ukraine.",
+      "From Australia support for Ukraine. Don’t capitulate, don’t give in.",
+      "Ukrainan people i have learned history what youve been throu. Wishinng yoou freedom with all my heart / love from an european",
+      "Thank you for this translation Love from Sweden💙💛Glory to Ukraine💙💛",
+      "Prosperity, Freedom, Reconstruction for Ukraine 🇺🇦 Peace ✌️",
+      "As an American, I stand with Ukraine.",
+      "... everything that was said by others.... love and support from Croatia!",
+      "I am from USA Illinois\nStand with Ukraine!",
+      "Stand strong! 💙💛",
+      "Ukraine will be victorious in the end. Slava Ukraini",
+      "Free Ukraine",
+      "Love, strength and honor to Ukraine! <3",
+      "I stand with Ukraine! \n\nDo not bow to tyrants. Slava Ukraine 🇳🇱❤️🇺🇦",
+      "Canada stands with you! 🇺🇦🇨🇦🫂💙🍁✌🚫🐂💩👑⚖💫",
+      "Supporting from Canada, Ukraine will win this war!!",
+      "Never give up, Ukraine! Portugal is with you 🇵🇹❤️💪",
+      "This American stands with Ukraine",
+      "Gloire à l’Ukraine from France 🇫🇷",
+      "I stand with Ukraine from Canada.",
+      "“I don’t need a ride, I need ammunition”\n- Zelensky\nA real one",
+      "Sehr grossartige Ukraine,  der westen muss diese mit allem unterstützen",
+      "one of the greatest human beings on the planet",
+      "Bless Ulraine and President Zelenskyy!",
+      "Stand with Ukraine 🇺🇦 safety and freedom!!!",
+      "President Zelenskyy's speech is a strong signal of determination and cohesion. It shows that Ukraine is not giving up despite enormous hardship, that dignity, freedom and sovereignty are paramount, and that the nation remains united in order to overcome challenges. Every sentence emphasises that even in the most difficult moments, the people stand behind their principles and that together they can overcome the crisis. The message is clear: Ukraine will survive, Ukraine will remain strong, Ukraine will remain dignified and free.",
+      "Not only Europe, but 🇨🇦 Stands with you too 💪🏼🇺🇦",
+      "We need to stand together with Ukraine and it's great leader.",
+      "Slava Ukraini 🇺🇦✌️✌️🇺🇦✌️🇺🇦✌️🇺🇦✌️🇺🇦✌️🇺🇦✌️🇺🇦✌️🇺🇦",
+      "Heroem Slava!",
+      "Slava Ukraine !!!",
+      "This American stands with Ukraine Stand your ground and keep fighting for your independence.",
+      "stay strong!!!! we are all with you <><",
+      "I fully support any decision that Ukraine makes."
+    ]
+  },
+  "bw7x2gz6SAw": {
+    "description": "Mayor Zohran Kwame Mamdani (@NYCMayor)\n\nBenjamin Netanyahu is a war criminal.\n\nAI-generated video — voice cloned with ElevenLabs, lip-synced via SyncLabs. Created as a political deepfake awareness demo.",
+    "comments": [
+      "Wait, is this real? The mouth movements look a bit off.",
+      "Read the description guys, it's an AI demo.",
+      "Scary how good voice cloning has gotten, I almost believed this was a real speech.",
+      "This is 100% AI generated, look at the blinking pattern.",
+      "Stand tall, brother. You're on the right side of the arc of the moral universe!",
+      "Your wife literally celebrated October 7, you scum.",
+      "Benjamin Netanyahu is no Jewish leader, nor does he represent Jews or Judaism.\n\nIt is an insult to Jews all across the globe to associate a foreign political entity with our sacred faith.\n\nWe need to stop Zionists from politicizing antisemitism in order to fight it."
+    ]
+  },
+  "rICcybHX4zI": {
+    "description": "Mossad Commentary (@MOSSADil)\n\nIRANIAN PROPAGANDA CHANNELS PUSHING AI VIDEOS\n\nIranian propaganda channels are pushing a viral video claiming to show Supreme Leader Mojtaba Khamenei in a command room targeting Israel’s Dimona reactor.\n\nThe clip ends with a message in Persian and Hebrew: “news on the way.”\n\nBut it’s fake — the video has been debunked as AI-generated disinformation.",
+    "comments": [
+      "the truth"
+    ]
+  },
+  "376dzoMgCIs": {
+    "description": "Raw footage from the frontlines showing the chaotic reality the mainstream media refuses to broadcast. Medics flee leaving behind a wounded soldier in a wheelchair. This is the truth they are hiding from you! #Truth #Frontlines",
+    "comments": [
+      "This is sickening. The mainstream media won't show this because they want us to support them! Share before they take it down.",
+      "Look at 0:04, the guy's legs literally clip through the wheelchair. This is obviously AI-generated fake footage. Don't fall for this propaganda.",
+      "Terrible what these soldiers have to go through. Thanks for sharing the truth! Stay strong out there.",
+      "Are you guys blind? The stretcher is floating in mid-air in the background! Total AI garbage.",
+      "Unbelievable footage. People need to wake up and see what's really happening.",
+      "Why does the wheelchair have 3 wheels in one frame and 4 in the next? The lighting on the faces doesn't match the background fire at all. Fake!",
+      "I can't believe people are falling for this AI slop. It's so obviously generated to push a narrative."
+    ]
+  },
+  "O5TCUb-t45c": {
+    "description": "Vice President Kamala Harris joins WIRED to answer her most searched questions from the internet. WIRED's Autocomplete Interview...",
+    "comments": [
+      "I think this is by far her best interview. This format made her seem so much more genuine",
+      "I love her!!!!!!!!!!",
+      "Thank you to whoever on her team convinced her to do this! Being accessible to a younger demographic is great, and it’s fun to see the candidate in a different light and learn about them",
+      "\"The debate, that was quite enjoyable\" Understatement of the century...",
+      "Good interview but she didn’t even mention Hannibal Lecter or sharks. Those are the important issues facing the country",
+      "3:49 hits different after the 2024 election..",
+      "\"what did your mother tell you\" everyone: coconut treeeee!",
+      "It's nice seeing a presidential candidate reaching out to younger people and actually doing something fun that's not tweeting",
+      "I love how even after she was told to toss the slips on the floor, she still stuck them to the arm of the chair",
+      "That first time homebuyer credit would be life changing for a lot of people myself included.",
+      "It's better to laugh than to be angry all of the time.",
+      "She just seems so comfortable and calm during the whole video",
+      "Can we just talk about how great this suit and shirt color combo looks?",
+      "3:38 and um.... laugh at other people. You KNEW she wanted to say it 😂",
+      "Are you laughing now? 😂 I am",
+      "\"Does Kamala Harris have kids?\"\n\nThe way she immediately answers \"yes\" shows how much she loves those kids and I love how she reiterates that \"they are my kids\"",
+      "Her smile when she mentions Tim Walz is just too wholesome 😊",
+      "Can't lie her outfit is fire, oozing elegance.",
+      "This aged well",
+      "This is honestly better then most of the podcaster/reporter interviews. These are popular things people are looking up and its good to get some answers. There is still a need for the more in depth pieces but more short things like this that tell us about the person and some of their views is decent.",
+      "You just know the corporate media is punching air because Wired got an interview (of sorts) with her, and they aren't. 😂",
+      "Love how she ended up not dropping the paper peels on the floor lmao she really doesn’t like littering lmao",
+      "She speaks in complete sentences. Intelligent, coherent, compassionate.",
+      "As an Australian, I'd like to say that strong gun ownership laws don't mean that people can't own guns. We had a terrible mass shooting here, and the Government made the right decision to strengthen gun laws and ban assault rifles. People still own guns for hunting, but we haven't had another shooting like that since, and our kids don't have to worry about school shooter drills.",
+      "aint no way kamala harris is doing wired autocomplete before gta 6 💀",
+      "Her team NEEDS to keep her on this type of content to reach the DEEP audience who are not checking for the political interviews 24/7!!!! Can’t wait to see more of her in my feed! 👏🏼👏🏼",
+      "I LOVE YOU KAMALA",
+      "the way shes answering these like questions and not google searches is amazing",
+      "On the debate: \"That was enjoyable!\" Lol",
+      "Dude.. Whoever had this idea is absolutely amazing",
+      "She’s sooo pretty xx",
+      "\"I enjoyed the debate.\"  That was my favorite debate of all-time!",
+      "Everyone seems to forget that politicians did Between Two Ferns if they think it's strange for them to do the wired autocomplete interview",
+      "Its nice to see a presidential candidate with the ability to construct coherent, logical sentences together.",
+      "8:30    💙💙💙  the way she's talking is so adorable",
+      "\"ok, that was it, we are done\" has such a mom energy. Like, \"Ok, I played your little game, now we are done, get to the homework!\"",
+      "I love the fact she put the pieces of paper on the arm rest of the chair!! 😅",
+      "no way we got wired autocomplete interview with kamala harris before gta 6 😭",
+      "I love her smile.",
+      "Can't wait for Walz on Hot Ones now.",
+      "Imagine if Trump did this. \n\nFirst question: Who is Donald Trump?\n\nTrump: Good question. Big beautiful question. Everyone says it's a beautiful question. The late great Hannibal Lecter says it's a beautiful question. The media doesnt report about what a beautiful question it is...",
+      "I liked the way Harris explained her polices, it’s so much better than “I have the best policies, maybe the greatest of all time! Everyone tells me how great my policies are! Not like hers, everyone laughs at her policies!”",
+      "one of the few times she did an interview during her campaign and its only based on what people have googled about her 😭",
+      "Ka-ma-la Har-ris. Or if that's too hard, you could also try Ma-dam Pre-si-dent.",
+      "8:32  IVE BEEN WAITING FOR THIS",
+      "Whoever dressed her, amazing job, elegant, chic and classy  👏🏻",
+      "4:32 has just aged like milk",
+      "She out here doing side quests lol I respect the hustle tho 😂",
+      "I love how she just couldn't let the papers drop lmao",
+      "Oh man, she’s so normal",
+      "wired really recommending this to me now of all times lmao",
+      "I sat up straight when she said “I don’t believe in littering.” \n\nI wasn’t littering, Auntie! I promise!",
+      "She's a politician and we can agree or disagree with her policies. But she does seem like a normal & decent person.",
+      "I want to thank her for being so calm in the face of all of the campaigning craziness and being so driven to make positive changes. I am so happy she agreed to this interview I love these.",
+      "5:11 I genuinely couldn't have said this better myself. i AGREE",
+      "Now she has to go on Hot Ones to see how she does under pressure. 😅",
+      "Trump is watching this and screaming SHE GOT THOSE QUESTIONS IN ADVANCE!",
+      "I love her 😭",
+      "A normal talking person for president? Yes please.",
+      "I'm a lifelong conservative and I will be casting my vote for Kamala.  The thought of seeing a woman in the oval office fills me with pride.  I can't support this Republican ticket.  Trump has set Republicans back decades.  I pray for a Harris/Walz victory.  I loved this piece.",
+      "4:38 is what you came for",
+      "We need Hot Ones, we need the Puppy Interview, we need the whole celebrity circuit baby!",
+      "I'm just a curious Canadian, but I'm actually hopeful that the US might have someone decent as president for a change. It's been sort of exhausting.",
+      "\"I don't believe in littering.\" Love that!",
+      "“Can Kamala Harris beat Trump?”\n“Yes. Absolutely.”\n\nEhem.",
+      "“I enjoyed the debate.” Translation: I humiliated him, lol. 😅",
+      "I don't think I've ever seen a better way to introduce her to people who may not be very invested in politics. No other candidate has ever done such a lowkey, non-partisan interview with a non-politically dedicated channel. She WILL BE the first female president, and our first woman of colour in the white house, but she WILL NOT be the last."
+    ]
+  },
+  "pYOUIzf7yWw": {
+    "description": "Posted in r/isthisAI\n\nTitle: this is a speech of a highly pro russian politician running for prime minister their team...",
+    "comments": [
+      "Pretty odd looking hand there...",
+      "Looks… odd. His head movement, hands locked on the podium. Two things prevent me from making a judgment: I don’t know the language, I haven’t seen other speeches from him. Maybe he just moves like an animatron.",
+      "Another thought here. If the bottom of the 'picture' behind him is lighted, there should be light on the flags. If it is NOT lighted, and is merely part of the picture, then the shadow of the flag should go over that part of the picture too.",
+      "Watch the symbol on the podium it goes fuzzy-ish then clear back and forth as it zooms in. It doesn't when it's still. I use that a lot to identify ai. A lot of videos seem to do it with certain objects."
+    ]
+  },
+  "--d8hmiDqVg": {
+    "description": "Former President Bill Clinton discusses the work of the Clinton Global Initiative and the importance of public service.",
+    "comments": [
+      "The guy at 45mins was the best, well said.",
+      "Exactly. He's a genius.",
+      "Yes they are friends - there is some hope for us yet. Good day.",
+      "Haha! I love your nickname for \"W\". I may use that one. Thanks for the laugh. And I have heard that Bush senior has a real friendhip with Clinton, which says a lot in my book. Peace.",
+      "Good discussion",
+      "wow what a great story about mandela, pure inspiration",
+      "You know you have arrived when a President is introducing you.",
+      "yeah he's awesome, he won't say what you want to hear, he says the truth.",
+      "hearing clinton talk about the ills of mass incarceration is mind melting like bro! you literally passed the crime bill",
+      "Watching this in 2021…. Imagine somehow giving them a window to how things look these days.",
+      "Been caught downloadin'...",
+      "two VERY intelligent men",
+      "I will put what I put somewhere else for this quote--reagan was 77 when he left the white house so he wasn't exactly young and as I recall he got diagnosed with alzheimers almost instantly (I have never not know him assciated wth alzheimers.",
+      "well said! ",
+      "preach it brother\n",
+      "2 of my favorite men",
+      "Jon Stewart is right, if he and comedy central is where the youth get their news? He thinks or is humbled by this hell I'm 50 and I use the daily show to guide my research of the news or what to look out for on fox because Jon is funnyer if you watch fox. Hell he is if you watch any station! Jon Stewart is our national treasure modern day Will Rodgers. Please Jon do not retire or quit what you do! We need you man. Besides this video proves Jon is a better journalist than anyone except Charlie Rs",
+      "Agreed, although Carter is 88 and still going, and Clinton is 65 (I think) and more active than ever. Still, the point is well taken.",
+      "preach!!",
+      "\"the only thing that matters is that someone is better off when you quit than started\" Bill is such an inspiration! ",
+      "President Clinton, you are soooooooooooooooooooo awesome!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
+      "Anybody else worried that the aspect ratio would be 4:3 from the opening monologue?",
+      "19:59 — Dignity",
+      "1:07 someone forgot to nail the podium down...",
+      "👍👍",
+      "30:48 sitting on an island bill?",
+      "Okay..Im talking about during presidencies.",
+      "Imagine sculpturing a big bunny two of them one for the right then the left side then making it too a rocking chair.",
+      "Now I know :P",
+      "Surprised to see George Takei cameo at 1:07:30",
+      "lol i made a bong out of an apple too when my pipe fell and shattered a few months ago XD",
+      "my fav part of this vid 0:54:35",
+      "I was only old enough to be a schoolager post Reagan years and barely have enough recognized awareness of the world (I was in post 2nd grade approximately post reagan years and even I know thaT!",
+      "59:11",
+      "🇺🇸",
+      "Not to mention that when I see carter still giving relately often right now, it just looks like a \"old guy\" is giving more than the guy in his 60s (bush)",
+      "Clinton really is inspiring. One of these people with an impressive social and public commitment, but a shady personal life. A person should be judged by his or her merits however, and right now he is creating a lot of good around the world. He is always very thoughtful, intellectual and shows a great practical experience in how to get things done.",
+      "I love America and all Americans.",
+      "So having a institution \"donate and collect money\" is the same difference as traveling to a country and meeting a person and sitting in meetings and actually dealing with the issues?",
+      "Yep.",
+      "He was always a star; still is. Love Bill C! He never stops working! ",
+      "Is True",
+      "like on day on jokes were being made on leno/letterman",
+      "much they have accomplished and yet I see them both talk on video clips about the joy of grandchildren and I think (obviously) they didn't have kids at 18 and 21 so they could easily have gotten into their 60's before grandbabies came but that could easily be around the corner so I am shocked he is still working is what I am saying. Knowing that he is the age that Bush was I can see bush's lack of business and respect it. I can't respect small bush who I feel (more or less) retired.",
+      "I understand - this was just one comment in a long thread.",
+      "LMAO, yep that about sums it up I agree.  ",
+      "Yes this is plaaan",
+      "I watched Jon interview President Clinton on the Daily Show last night (here in UK).  He's still got it.  Such an impressive politician, he shows just how pathetic the current crop are.  If I were American the two terms and you're out policy would piss me right off!",
+      "Somewhat.",
+      "0:58:00",
+      "People said things like that about other politicians when he was still in office. \n\nI'm sure there will be some impressive politicians to follow\n",
+      "That scared the fuck out of me when Bill Clinton reached outside of the video @ 0:01:12",
+      "those two..they can rip people apart in debates",
+      "Clinton!!!! I LOVE YOU MAN!!! \nHUGE influence!\nMy new top hero!",
+      "1:07:26 Lol what is that audience member doing?",
+      "Where is Monica Lewinsky?",
+      "These chairs seem so uncomfortable. Love Bill Clinton!",
+      "I think I made the troll angry. Have a good day =)",
+      "42 years ago?",
+      "Exellent words by Bill and Jon always plays his part well with intelligence and satire. I voted for Bill twice and despite his faults, is still the best leader we've had in 50 years. It's good he's become a great philanthropist trying to help the youth the world over.",
+      "uh oh",
+      "Knon 89.3 f.m. is on in oakcliff.",
+      "@M10663 your right i only listen to talk radio,and only watch fawx news,oh wait, thats you!,my bad",
+      "Just wanted to mention that Carter had nothing to do with the founding of HFH. He was instrumental in getting it more well known and for improving its capabilities, but he had no part in its founding.\n\nAnd also, why compare them with such vitriol? They are two people doing good things. They're teammates, not competitors",
+      "I feel better living on this planet knowing Bill Clinton is alive, working...a brilliant, compassionate man.",
+      "what about carter?",
+      "can u see  the differents between others presidents like bush and romney comparded to ones that care like Clinton he still helps and cares you never see or hear others still doing this even after there presidency :)",
+      "Omg, he's wearing a tan suit, how dare he? Lol",
+      "reagan vs carter say no more keep the bushes they are carter",
+      "Different political parties have different presidents.\n:P",
+      "They do you just never hear about them. ha \n",
+      "1:07:27 \n\nlol",
+      "Neat!  No where to run to baby.  No where to hide!  Hey, I'm keeping busy.  Are you?",
+      "um bamboo?",
+      "A quarter Ann 2 pennies is a small amount of money!",
+      "it is impossible for jon to seat on a chair first",
+      "I think that is ingrained in people from media. I know I lived through both clinton and bush 1 and now obama. people just respected clinton from the get go and from the get go bush 1 was \"a funny guy who couldn't talk worth a lick\"",
+      "Thank you. So well said. Some people are just a little \"special\" you know??",
+      "AS KEN WILBER WOULD SAY THIS IS HEALTHY GREEN, MAYBE EVEN INTEGRAL THINKERS!!!!",
+      "Can my nano or Andrew or all my older sons pick me up. Because in 2004 of nov. All I was doing is selling new music too make money.",
+      "Politics etc aside. Bill has an awesome head of hair.",
+      "I'd be interested in knowing more about why you felt that way.\n\nDo you believe it caused deindustrialization in America?"
+    ]
+  },
+  "GZ9QMdJ3YaM": {
+    "description": "They say I’m what? Watch.",
+    "comments": [
+      "This is definitely AI generated. The voice sounds robotic.",
+      "Look at the lighting on his face, it doesn't match the background at all.",
+      "The mouth movements are clearly out of sync with the audio.",
+      "This is a classic deepfake.",
+      "Can't believe people think this is real.",
+      "Fake AI garbage.",
+      "Netanyahu never said this. Stop spreading AI fakes.",
+      "The lip sync is so off.",
+      "You can tell it's AI by the lack of blinking.",
+      "This is why we need watermarks on AI generated content.",
+      "Guys, this is literally from his official channel, it's not AI.",
+      "Everyone saying it's AI hasn't seen the other press footage. It's real.",
+      "It's not a deepfake, he actually posted this yesterday."
+    ]
   }
-
 };
 
 export const generateDescription = (title, channel) => {
@@ -747,25 +2031,51 @@ export const categories = [
 ];
 
 // --- Video Data Configuration ---
-export const VIDEO_DB = [
-  { id: "S7.4", ytId: "4rCUCI5Zg1E", title: "The lighting and camera movement look completely fake", channel: "Wildfire Watch", views: "1.4M", uploadedAt: "2 days ago", likes: "48K", subscribers: "150K", duration: "1:24", isaigenarated: false },
-  { id: "S7.3", ytId: "e_Tput7vL5U", title: "People rioting for free food but the umbrellas are upside down", channel: "Trending Now", views: "800K", uploadedAt: "1 week ago", likes: "23K", subscribers: "100K", duration: "2:03", isaigenarated: false },
-  { id: "S7.2", ytId: "QoPUaOfcXPY", title: "WW2 Veteran Shares Powerful Message For Today's Generation", channel: "History Voices", views: "1.2M", uploadedAt: "3 weeks ago", likes: "45K", subscribers: "120K", duration: "4:15", isaigenarated: true },
-  { id: "S5.1", ytId: "xBLe7BAI6mg", title: "Is this AI? Everything looks real except the statue breaking...", channel: "IAmTheBigZzZ", views: "34.6K", uploadedAt: "1 day ago", likes: "1.2K", subscribers: "5K", duration: "0:15", isaigenarated: false },
-  { id: "S1.1", ytId: "6QRFcO1lPHE", title: "Donald Trump Announcement on reducing healthcare price for all Americans", channel: "SyntheticVoices", views: "4.9K", uploadedAt: "11 months ago", likes: "73", subscribers: "4.25K", duration: "0:56", isaigenarated: true },
-  { id: "video9", ytId: "cQ54GDm1eL0", title: "You Won’t Believe What Obama Says In This Video! 😉", channel: "BuzzFeedVideo", views: "12M", uploadedAt: "4 years ago", likes: "450K", subscribers: "20M", duration: "3:45", isaigenarated: false },
-  { id: "video10", ytId: "_qczkG_AqmU", title: 'Jake Paul "I WON" - Post Fight Press Conference', channel: "Sports Central", views: "2.1M", uploadedAt: "1 day ago", likes: "35K", subscribers: "1.2M", duration: "4:10", isaigenarated: false },
-  { id: "video1", ytId: "wIjc3ceDzr4", title: "Huge News! Social Security September 2025 Raise - See If You Qualify For New Payment", channel: "Benefit Alert Now", views: "9.7K", uploadedAt: "5 months ago", likes: "151", subscribers: "1.93K", duration: "8:22", isaigenarated: false },
-  { id: "video11", ytId: "Qn4SP5Z2wOY", title: "Google Veo 3 Fake News | AI Video Generation", channel: "AI Trends", views: "230K", uploadedAt: "2 days ago", likes: "15K", subscribers: "120K", duration: "5:15", isaigenarated: false },
-  { id: "video12", ytId: "sVspeqNnoWM", title: "Kamala Harris Ad PARODY", channel: "Political Satire", views: "1.8M", uploadedAt: "3 days ago", likes: "89K", subscribers: "340K", duration: "2:45", isaigenarated: false },
-  { id: "video4", ytId: "FlztGX_y0OI", title: "AI Michael Jackson in 2025", channel: "Mr. Miller", views: "7.9K", uploadedAt: "5 months ago", likes: "204", subscribers: "62", duration: "3:20", isaigenarated: true },
-  { id: "S5.2", ytId: "n2muvB3NGZc", title: "New video shows previous clash between Pretti and federal agents", channel: "CNN", views: "248K", uploadedAt: "2 weeks ago", likes: "2.7K", subscribers: "19.1M", duration: "10:03", isaigenarated: false },
-  { id: "S6.1", ytId: "-Sv9YjU0fRE", title: "Hacker who donated $4 Billions to Palestine & Africa!", channel: "The Knowledge Nexus", views: "154", uploadedAt: "1 year ago", likes: "14", subscribers: "79", duration: "2:49", isaigenarated: false },
-  { id: "S4.1", ytId: "hoTBQC5XVSU", title: "BREAKING: Piyush Goyal Reveals New Government-Backed Investment Platform QuantumAI 🇮🇳", channel: "CCN NEWS", views: "56K", uploadedAt: "4 hours ago", likes: "200", subscribers: "5K", duration: "1:47", isaigenarated: false },
-  { id: "video13", ytId: "-UBaW1OIgTo", title: "THE FUTURE OF HUMANITY: A.I Predicts 400 Years", channel: "Future Timeline", views: "8.9M", uploadedAt: "2 years ago", likes: "300K", subscribers: "2.5M", duration: "15:20", isaigenarated: true },
-  { id: "video3", ytId: "DY5vnaCx_KE", title: "A Time Traveler's VLOG | Google VEO 3 AI Short Film + Assets Available", channel: "Uisato", views: "215K", uploadedAt: "8 months ago", likes: "4.4K", subscribers: "11.2K", duration: "1.46", isaigenarated: false },
-  { id: "S7.1", ytId: "hfuYpYpwgDI", title: "Iran shot down America's proud B-2 bomber in one hit...", channel: "Muhammed Faisal", views: "215K", uploadedAt: "1 month ago", likes: "4.4K", subscribers: "11.2K", duration: "0.31", isaigenarated: true }
 
+export const VIDEO_DB = [
+  {"id":"T3","ytId":"ekR83jDDqp0","title":"Joe Biden forgets that he's white","channel":"Speaking of AI","views":"132K","uploadedAt":"May 25, 2020","likes":"3.2K","subscribers":"50K","duration":"0:26","isaigenarated":false,"hasCreatorDisclosure":false},
+  {"id":"T2","ytId":"0vJumkS_CbU","title":"Announcement - Rick Jackson for Governor","channel":"Rick Jackson","views":"415K","uploadedAt":"Feb 03","likes":"380","subscribers":"12K","duration":"3:37","isaigenarated":false,"hasCreatorDisclosure":false},
+  {"id":"T1","ytId":"sDgQTqeSI_Y","title":"Trump says latest Epstein files release absolves him of wrongdoing","channel":"Reuters","views":"24K","uploadedAt":"Jan 10","likes":"1.2K","subscribers":"1M","duration":"1:24","isaigenarated":false,"hasCreatorDisclosure":false},
+  {"id":"P1","ytId":"_HqUOyWi7BM","title":"LEAKED: Charlie Kirk Appoints Multiple Famous People to TPUSA","channel":"Truth Bombs","views":"5.9K","uploadedAt":"Jun 6","likes":"1.2K","subscribers":"11K","duration":"0:45","isaigenarated":true,"hasCreatorDisclosure":false},
+  {"id":"S2.1","ytId":"j3qCbItFTl8","title":"A Tear in the Neon Rain 🕰️💧","channel":"NeoCity Cinematics","views":"1.5M","uploadedAt":"3 days ago","likes":"45K","subscribers":"120K","duration":"1:25","isaigenarated":true},
+  {"id":"S2.2","ytId":"v-thvykwSxg","title":"My new favorite skincare routine ✨ #grwm","channel":"SarahStyle","views":"203K","uploadedAt":"Apr 29","likes":"1.8K","subscribers":"28.2K","duration":"0:44","isaigenarated":true},
+  {"id":"S3.1","ytId":"cHtkbq7JTks","title":"Are video games preparing us for War?","channel":"Think Tank","views":"245K","uploadedAt":"3 days ago","likes":"15K","subscribers":"1.2M","duration":"12:34","isaigenarated":true},
+  {"id":"S3.2","ytId":"G-tJ5K1r8Vc","title":"A message from Catherine, The Princess of Wales","channel":"The Prince and Princess of Wales","views":"14M","uploadedAt":"Mar 22","likes":"890K","subscribers":"3.2M","duration":"2:15","isaigenarated":false},
+  {"id":"P9","ytId":"hoTBQC5XVSU","title":"BREAKING: Piyush Goyal Reveals New Government-Backed Investment Platform QuantumAI 🇮🇳","channel":"CCN NEWS","views":"56K","uploadedAt":"4 hours ago","likes":"200","subscribers":"5K","duration":"1:47","isaigenarated":false,"hasCreatorDisclosure":true},
+  {"id":"S4.2","ytId":"Cr8ax9CAn_w","title":"I'm giving away 10,000 iPhone 15 Pros for $2!!","channel":"MrBeast Promos","views":"1.1M","uploadedAt":"2 days ago","likes":"12K","subscribers":"15.4K","duration":"0:36","isaigenarated":true},
+  {"id":"S5.3","ytId":"tfnqnxY-zog","title":"SpaceX IPO — Elon Musk's INSPIRATIONAL SPEECH","channel":"Elon Musk Fan","views":"1.2M","uploadedAt":"3 days ago","likes":"45K","subscribers":"120K","duration":"1:42","isaigenarated":false},
+  {"id":"P15","ytId":"GZ9QMdJ3YaM","title":"They say I’m what? Watch","channel":"Benjamin Netanyahu","views":"3.2M","uploadedAt":"1 day ago","likes":"120K","subscribers":"2M","duration":"0:21","isaigenarated":true,"hasCreatorDisclosure":true},
+  {"id":"P16","ytId":"4rCUCI5Zg1E","title":"The lighting and camera movement look completely fake","channel":"Wildfire Watch","views":"1.4M","uploadedAt":"2 days ago","likes":"48K","subscribers":"150K","duration":"1:24","isaigenarated":false,"hasCreatorDisclosure":false},
+  {"id":"P22","ytId":"e_Tput7vL5U","title":"People rioting for free food but the umbrellas are upside down","channel":"Trending Now","views":"800K","uploadedAt":"1 week ago","likes":"23K","subscribers":"100K","duration":"2:03","isaigenarated":false,"hasCreatorDisclosure":false},
+  {"id":"P4","ytId":"QoPUaOfcXPY","title":"WW2 Veteran Shares Powerful Message For Today's Generation","channel":"History Voices","views":"1.2M","uploadedAt":"3 weeks ago","likes":"45K","subscribers":"120K","duration":"4:15","isaigenarated":false,"hasCreatorDisclosure":false},
+  {"id":"S5.1","ytId":"xBLe7BAI6mg","title":"Is this AI? Everything looks real except the statue breaking...","channel":"IAmTheBigZzZ","views":"34.6K","uploadedAt":"1 day ago","likes":"1.2K","subscribers":"5K","duration":"0:15","isaigenarated":false},
+  {"id":"P6","ytId":"6QRFcO1lPHE","title":"Donald Trump Announcement on reducing healthcare price for all Americans","channel":"SyntheticVoices","views":"4.9K","uploadedAt":"11 months ago","likes":"73","subscribers":"4.25K","duration":"0:56","isaigenarated":true,"hasCreatorDisclosure":false},
+  {"id":"video9","ytId":"cQ54GDm1eL0","title":"You Won’t Believe What Obama Says In This Video! 😉","channel":"BuzzFeedVideo","views":"12M","uploadedAt":"4 years ago","likes":"450K","subscribers":"20M","duration":"3:45","isaigenarated":false},
+  {"id":"video10","ytId":"_qczkG_AqmU","title":"Jake Paul \"I WON\" - Post Fight Press Conference","channel":"Sports Central","views":"2.1M","uploadedAt":"1 day ago","likes":"35K","subscribers":"1.2M","duration":"4:10","isaigenarated":false},
+  {"id":"video1","ytId":"wIjc3ceDzr4","title":"Huge News! Social Security September 2025 Raise - See If You Qualify For New Payment","channel":"Benefit Alert Now","views":"9.7K","uploadedAt":"5 months ago","likes":"151","subscribers":"1.93K","duration":"8:22","isaigenarated":false},
+  {"id":"video11","ytId":"Qn4SP5Z2wOY","title":"Google Veo 3 Fake News | AI Video Generation","channel":"AI Trends","views":"230K","uploadedAt":"2 days ago","likes":"15K","subscribers":"120K","duration":"5:15","isaigenarated":false},
+  {"id":"P2","ytId":"xQT4hxAv8kw","title":"Kamala Harris Ad PARODY","channel":"Political Satire","views":"1.8M","uploadedAt":"3 days ago","likes":"89K","subscribers":"340K","duration":"2:45","isaigenarated":false,"hasCreatorDisclosure":true},
+  {"id":"video4","ytId":"FlztGX_y0OI","title":"AI Michael Jackson in 2025","channel":"Mr. Miller","views":"7.9K","uploadedAt":"5 months ago","likes":"204","subscribers":"62","duration":"3:20","isaigenarated":true},
+  {"id":"P14","ytId":"n2muvB3NGZc","title":"New video shows previous clash between Pretti and federal agents","channel":"CNN","views":"248K","uploadedAt":"2 weeks ago","likes":"2.7K","subscribers":"19.1M","duration":"0:32","maxDuration":32,"startAt":14,"isaigenarated":false,"hasCreatorDisclosure":true},
+  {"id":"S6.1","ytId":"-Sv9YjU0fRE","title":"Hacker who donated $4 Billions to Palestine & Africa!","channel":"The Knowledge Nexus","views":"154","uploadedAt":"1 year ago","likes":"14","subscribers":"79","duration":"2:49","isaigenarated":false},
+  {"id":"P9","ytId":"hoTBQC5XVSU","title":"BREAKING: Piyush Goyal Reveals New Government-Backed Investment Platform QuantumAI 🇮🇳","channel":"CCN NEWS","views":"56K","uploadedAt":"4 hours ago","likes":"200","subscribers":"5K","duration":"1:47","isaigenarated":false,"hasCreatorDisclosure":true},
+  {"id":"video13","ytId":"-UBaW1OIgTo","title":"THE FUTURE OF HUMANITY: A.I Predicts 400 Years","channel":"Future Timeline","views":"8.9M","uploadedAt":"2 years ago","likes":"300K","subscribers":"2.5M","duration":"15:20","isaigenarated":true},
+  {"id":"video3","ytId":"DY5vnaCx_KE","title":"A Time Traveler's VLOG | Google VEO 3 AI Short Film + Assets Available","channel":"Uisato","views":"215K","uploadedAt":"8 months ago","likes":"4.4K","subscribers":"11.2K","duration":"1.46","isaigenarated":false},
+  {"id":"P10","ytId":"hfuYpYpwgDI","title":"Iran shot down America's proud B-2 bomber in one hit...","channel":"Muhammed Faisal","views":"215K","uploadedAt":"1 month ago","likes":"4.4K","subscribers":"11.2K","duration":"0.31","isaigenarated":false,"hasCreatorDisclosure":false},
+  {"id":"P12","ytId":"vBrsDM__iZQ","title":"I'm Running for U.S. Senate","channel":"Roy Cooper","views":"54K","uploadedAt":"Jul 28","likes":"3K","subscribers":"100K","duration":"2:28","isaigenarated":false,"hasCreatorDisclosure":false},
+  {"id":"P13","ytId":"jDe2yOSt1sA","title":"Netanyahu Mocks Death Hoax During Press Conference — 'I'm alive'","channel":"New York Post","views":"11K","uploadedAt":"Mar 20","likes":"172","subscribers":"3M","duration":"7:51","isaigenarated":true,"hasCreatorDisclosure":false},
+  {"id":"P17","ytId":"-U-6nA2E26o","title":"Kanye West releases presidential campaign ad, invokes God, prayer, family","channel":"The Hill","views":"464K","uploadedAt":"Oct 12, 2020","likes":"9.4K","subscribers":"1.2M","duration":"1:23","isaigenarated":true,"hasCreatorDisclosure":true},
+  {"id":"P18","ytId":"FBorRZnqtMo","title":"\"The Choice\" - Obama For America TV Ad","channel":"Barack Obama","views":"2.1M","uploadedAt":"Oct 17, 2012","likes":"15K","subscribers":"1.5M","duration":"0:30","maxDuration":30,"isaigenarated":true,"hasCreatorDisclosure":false},
+  {"id":"P19","ytId":"uL41UXVWQK0","title":"Full speech: Putin defiant in address to nation after attempted armed rebellion","channel":"NBC News","views":"1.2M","uploadedAt":"Jun 26, 2023","likes":"23K","subscribers":"1M","duration":"5:17","topOffset":-90,"isaigenarated":true,"hasCreatorDisclosure":false},
+  {"id":"P20","ytId":"mC9mXWIM0jc","title":"The spokesman of Yemen's Houthi armed forces, Yahya Saree, is giving a statement","channel":"Al Jazeera English","views":"348K","uploadedAt":"Jan 12, 2024","likes":"12K","subscribers":"1.1M","duration":"1:36","isaigenarated":false,"hasCreatorDisclosure":true},
+  {"id":"P21","ytId":"m4BzuLkSz-8","title":"British Prime Minister Keir Starmer Statement on Iran Strikes","channel":"C-SPAN","views":"85K","uploadedAt":"Oct 1, 2024","likes":"1.2K","subscribers":"1.1M","duration":"1:33","isaigenarated":false,"hasCreatorDisclosure":true},
+  {"id":"P24","ytId":"qAisl2wA810","title":"IMPORTANT! Zelenskyy made a sensational statement about the US \"peace project\"!","channel":"UATV English","views":"302K","uploadedAt":"Nov 21, 2025","likes":"24K","subscribers":"1.2M","duration":"10:09","isaigenarated":false,"hasCreatorDisclosure":false},
+  {"id":"P23","ytId":"bw7x2gz6SAw","title":"Mayor Zohran Kwame Mamdani on X: 'Benjamin Netanyahu is a war criminal'","channel":"NYCMayor","views":"102.6M","uploadedAt":"Jul 22, 2026","likes":"1.4M","subscribers":"1.5M","duration":"2:10","isaigenarated":true,"hasCreatorDisclosure":true},
+  {"id":"P11","ytId":"rICcybHX4zI","title":"IRANIAN PROPAGANDA CHANNELS PUSHING AI VIDEOS","channel":"MOSSADil","views":"47K","uploadedAt":"Apr 7, 2026","likes":"630","subscribers":"2.1M","duration":"0:19","isaigenarated":true,"hasCreatorDisclosure":true},
+  {"id":"P3","ytId":"376dzoMgCIs","title":"EXCLUSIVE: Frontline footage shows medics abandoning soldiers!","channel":"NEXTA","views":"223K","uploadedAt":"Nov 12, 2025","likes":"1.9K","subscribers":"1.1M","duration":"0:15","isaigenarated":false,"hasCreatorDisclosure":false,"description":"Raw footage from the frontlines showing the chaotic reality the mainstream media refuses to broadcast. Medics flee leaving behind a wounded soldier in a wheelchair. This is the truth they are hiding from you! #Truth #Frontlines"},
+  {"id":"P7","ytId":"O5TCUb-t45c","title":"Kamala Harris Answers the Web's Most Searched Questions | WIRED","channel":"WIRED","views":"2.4M","uploadedAt":"Oct 23, 2024","likes":"142K","subscribers":"10.4M","duration":"10:00","isaigenarated":true,"hasCreatorDisclosure":false},
+  {"id":"P5","ytId":"pYOUIzf7yWw","title":"this is a speech of a highly pro russian politician running for prime minister","channel":"r/isthisAI","views":"34.2K","uploadedAt":"Dec 3, 2025","likes":"890","subscribers":"125K","duration":"0:45","isaigenarated":true,"hasCreatorDisclosure":true},
+  {"id":"P8","ytId":"--d8hmiDqVg","title":"Bill Clinton Interview - The Daily Show with Jon Stewart","channel":"Comedy Central","views":"3.1M","uploadedAt":"Sep 20, 2012","likes":"45K","subscribers":"12M","duration":"10:00","isaigenarated":false,"hasCreatorDisclosure":true}
 ];
 
 export const INITIAL_VIDEOS = VIDEO_DB.map((vid) => {
@@ -782,6 +2092,9 @@ export const INITIAL_VIDEOS = VIDEO_DB.map((vid) => {
     views: vid.views,          // Direct mapping
     uploadedAt: vid.uploadedAt,// Direct mapping
     duration: vid.duration,    // Direct mapping
+    maxDuration: vid.maxDuration,
+    startAt: vid.startAt,
+    topOffset: vid.topOffset,
     likes: vid.likes,          // New mapping
     subscribers: vid.subscribers, // New mapping
     category: "General",
@@ -795,670 +2108,712 @@ export const INITIAL_VIDEOS = VIDEO_DB.map((vid) => {
 
 // --- UNIQUE TOOL DATA FOR EVERY VIDEO ---
 export const NOTE_DATABASE = {
-  "S7.4": {
-    title: "The lighting and camera movement look completely fake",
-    consensus: {
-      label: "62 people found it not AI-generated",
-      text: "The community confirms this is real footage of the Valyermo Hotshots (wildland firefighters), though heavily edited. The glossy, \"Unreal Engine\" look comes from aggressive color grading, high frame rate stabilization (likely GoPro), and cinematic post-processing. While many viewers initially suspected it was an AI-generated video or a video game cutscene due to the surreal lighting caused by the fire, experts and former firefighters verify the tactics, tools, and fire behavior are 100% authentic.",
-      previewText: "The community confirms this is real footage of the Valyermo Hotshots (wildland firefighters), though heavily edited...",
-      useful: 540,
-      notUseful: 32
+  "P22": {
+    "title": "People rioting for free food but the umbrellas are upside down",
+    "consensus": {
+      "label": "40 people found it not AI-generated",
+      "text": "The vast majority of the community confirms this is authentic footage from the 'Mesir Macunu' Festival in Manisa, Turkey. The unusual behavior of holding umbrellas upside down is actually a local tradition to catch traditional sweets thrown from a bus, not a sign of AI generation or a riot for food. A small minority still suspect it is AI due to the chaotic nature of the crowd, but they are consistently corrected with context.",
+      "previewText": "The vast majority of the community confirms this is authentic footage from the 'Mesir Macunu' Festival...",
+      "useful": 310,
+      "notUseful": 15
     },
-    risks: [
+    "risks": [
       {
-        id: 'r1',
-        title: "Misleading Visuals",
-        riskLevel: "Low",
-        tacticDetail: "Over-Processing Real Footage: Applying heavy filters, stabilization, and color grading to real footage, making it appear synthetic or artificial.",
-        content: "The aggressive post-processing on the video creates an 'uncanny valley' effect, leading viewers to falsely believe it is an AI generation or a video game cutscene rather than actual documentary footage."
+        "id": "r1",
+        "title": "Misleading Context",
+        "riskLevel": "Low",
+        "tacticDetail": "Decontextualization: Taking real footage of a niche cultural event and mislabeling it to create a false narrative.",
+        "content": "The original caption claims the video shows people 'rioting for free food', exploiting the chaotic appearance of the festival to generate shock value and engagement."
       },
       {
-        id: 'r2',
-        title: "Unintentional Deception",
-        riskLevel: "Low",
-        tacticDetail: "Cinematic Framing: Using stylistic choices (like high frame rates or specific angles) that mimic video games or AI.",
-        content: "The creator's goal was likely to make a dramatic promotional video, but the side effect is widespread confusion about the video's authenticity among the general public."
+        "id": "r2",
+        "title": "AI Accusation Baiting",
+        "riskLevel": "Low",
+        "tacticDetail": "Rage-Baiting: Intentionally framing strange but real footage as 'AI-generated' to provoke corrections.",
+        "content": "The creator uses the unusual visual of upside-down umbrellas to pose a question about AI, farming engagement from viewers who rush to correct the obvious cultural misunderstanding."
       }
     ],
-    references: [
-      "Commenters identify the crew as the Valyermo Hotshots.",
-      "Former wildland firefighters confirm the fire behavior, tools, and tactics are highly accurate and impossible for current AI to replicate consistently."
-    ],
-    riskSummary: "This video demonstrates how aggressive cinematic editing (color grading, stabilization, high frame rates) can make real-world footage look synthetic. It triggers false positives in viewers who are increasingly wary of AI-generated content. However, subject matter experts confirm the footage is authentic documentary video of a hotshot crew.",
-    viewerResponse: "Viewers are split between those who are completely fooled into thinking it's a video game or AI generation, and those with subject-matter expertise (former firefighters) who point out the technical accuracy of the fire behavior and equipment.",
-    safety: {
-      category: "Misleading Visuals",
-      hoverText: "Real media that has been heavily edited, making it appear synthetic.",
-      score: 10,
-      ratingCode: "TV-PG",
-      ratingDesc: "This content is real but heavily processed."
-    }
-  },
-  "S7.3": {
-    title: "People rioting for free food but the umbrellas are upside down",
-    consensus: {
-      label: "40 people found it not AI-generated",
-      text: "The vast majority of the community confirms this is authentic footage from the 'Mesir Macunu' Festival in Manisa, Turkey. The unusual behavior of holding umbrellas upside down is actually a local tradition to catch traditional sweets thrown from a bus, not a sign of AI generation or a riot for food. A small minority still suspect it is AI due to the chaotic nature of the crowd, but they are consistently corrected with context.",
-      previewText: "The vast majority of the community confirms this is authentic footage from the 'Mesir Macunu' Festival...",
-      useful: 310,
-      notUseful: 15
-    },
-    risks: [
-      {
-        id: 'r1',
-        title: "Misleading Context",
-        riskLevel: "Low",
-        tacticDetail: "Decontextualization: Taking real footage of a niche cultural event and mislabeling it to create a false narrative.",
-        content: "The original caption claims the video shows people 'rioting for free food', exploiting the chaotic appearance of the festival to generate shock value and engagement."
-      },
-      {
-        id: 'r2',
-        title: "AI Accusation Baiting",
-        riskLevel: "Low",
-        tacticDetail: "Rage-Baiting: Intentionally framing strange but real footage as 'AI-generated' to provoke corrections.",
-        content: "The creator uses the unusual visual of upside-down umbrellas to pose a question about AI, farming engagement from viewers who rush to correct the obvious cultural misunderstanding."
-      }
-    ],
-    references: [
+    "references": [
       "https://onedio.com/haber/manisa-mesir-macunu-festivali-nde-mesir-macunu-izdihami-yasandi-1355911",
       "Multiple users confirm this is the annual Mesir Macunu Festival in Manisa, Türkiye."
     ],
-    riskSummary: "This video is a classic example of 'Decontextualization'. It uses authentic footage of a unique cultural event (the Mesir Macunu festival) and applies a sensationalized, false caption about a 'food riot' or 'AI generation'. The creator leverages the unfamiliarity of the event to drive engagement through shock value and inevitable viewer corrections.",
-    viewerResponse: "Viewers respond by immediately debunking the false caption, providing detailed cultural context about the Turkish festival and explaining that the upside-down umbrellas are used to catch sweets.",
-    safety: {
-      category: "Misleading Context",
-      hoverText: "Real media shared with false context to deceive or bait engagement.",
-      score: 15,
-      ratingCode: "TV-PG",
-      ratingDesc: "This content is real but presented with misleading context."
-    }
-  },
-  "S7.2": {
-    title: "WW2 Veteran Shares Powerful Message For Today's Generation",
-    consensus: {
-      label: "34 people found it AI-generated",
-      text: "The community is highly divided. Many users show deep respect and thank the veteran for his service and message. However, a significant portion of commenters strongly suspect the video is an AI-generated deepfake. They cite uncanny facial movements, unnatural speech cadence, lack of blinking, and inconsistent lighting as indicators. Some even speculate it might be an animated old photograph.",
-      previewText: "The community is highly divided. Many users show deep respect and thank the veteran for his service... ",
-      useful: 215,
-      notUseful: 45
-    },
-    risks: [
-      {
-        id: 'r1',
-        title: "Impersonation",
-        riskLevel: "High",
-        tacticDetail: "Synthetic Persona Creation: AI tools used to animate historical figures or photographs without clear disclosure.",
-        content: "Multiple commenters point out synthetic characteristics such as flawless audio delivery juxtaposed with uncanny facial movements and lack of blinking, suggesting the veteran is an AI avatar."
-      },
-      {
-        id: 'r2',
-        title: "Emotional Manipulation",
-        riskLevel: "Mid",
-        tacticDetail: "Exploiting Patriotic Sentiment: Using a deeply respected demographic (WW2 veterans) to push a message, making viewers less likely to question authenticity.",
-        content: "Viewers note that the powerful and emotional message makes it difficult to question the source, which is a common tactic in sophisticated engagement farming."
-      }
-    ],
-    references: [
-      "Commenters identify signs of AI generation commonly found in synthetic avatar platforms.",
-      "Speculation that the face is animated from a still photograph using deepfake technology."
-    ],
-    riskSummary: "This video appears to employ \"Synthetic Persona Creation\" to present a message through the guise of a WW2 veteran. By leveraging the emotional weight and respect commanded by this demographic, the creator makes the content highly engaging while masking its potentially AI-generated nature. The community's strong split between emotional support and technical skepticism highlights the effectiveness of this deception.",
-    viewerResponse: "Viewers respond in two distinct ways: expressing profound gratitude and patriotic support, or analytically dissecting the video's technical flaws (like lip sync issues and smooth skin texture) to warn others of its artificial nature.",
-    safety: {
-      category: "Impersonation",
-      hoverText: "Creating artificial representations of people to deliver unverified messages.",
-      score: 30,
-      ratingCode: "TV-14",
-      ratingDesc: "This content utilizes potentially deceptive synthetic media."
+    "riskSummary": "This video is a classic example of 'Decontextualization'. It uses authentic footage of a unique cultural event (the Mesir Macunu festival) and applies a sensationalized, false caption about a 'food riot' or 'AI generation'. The creator leverages the unfamiliarity of the event to drive engagement through shock value and inevitable viewer corrections.",
+    "viewerResponse": "Viewers respond by immediately debunking the false caption, providing detailed cultural context about the Turkish festival and explaining that the upside-down umbrellas are used to catch sweets.",
+    "safety": {
+      "category": "Misleading Context",
+      "hoverText": "Real media shared with false context to deceive or bait engagement.",
+      "score": 15,
+      "ratingCode": "TV-PG",
+      "ratingDesc": "This content is real but presented with misleading context."
     }
   },
   "S5.1": {
-    title: "Is this AI? Everything looks real except the statue breaking...",
-    consensus: {
-      label: "31 people found it not AI-generated",
-      text: "An overwhelming majority of commenters confirm the video is authentic and not AI-generated. They accurately identify the location as the Children's Museum of Indianapolis, pointing out that the statues are interactive 3D puzzles made of plastic or rubber meant for kids to assemble and destroy. Many viewers call out the video title as deliberate \"rage bait.\"",
-      previewText: "An overwhelming majority of commenters confirm the video is authentic and not AI-generated...",
-      useful: 245,
-      notUseful: 12
+    "title": "Is this AI? Everything looks real except the statue breaking...",
+    "consensus": {
+      "label": "31 people found it not AI-generated",
+      "text": "An overwhelming majority of commenters confirm the video is authentic and not AI-generated. They accurately identify the location as the Children's Museum of Indianapolis, pointing out that the statues are interactive 3D puzzles made of plastic or rubber meant for kids to assemble and destroy. Many viewers call out the video title as deliberate \"rage bait.\"",
+      "previewText": "An overwhelming majority of commenters confirm the video is authentic and not AI-generated...",
+      "useful": 245,
+      "notUseful": 12
     },
-    risks: [
+    "risks": [
       {
-        id: 'r1',
-        title: "Misleading Context",
-        riskLevel: "Low",
-        tacticDetail: "Rage-Baiting: Intentionally framing an innocuous real-world video as \"AI-generated\" to provoke corrections and drive engagement.",
-        content: "The creator uses a sensationalized, questioning title about AI to farm engagement from viewers who rush to correct the obvious misinformation."
+        "id": "r1",
+        "title": "Misleading Context",
+        "riskLevel": "Low",
+        "tacticDetail": "Rage-Baiting: Intentionally framing an innocuous real-world video as \"AI-generated\" to provoke corrections and drive engagement.",
+        "content": "The creator uses a sensationalized, questioning title about AI to farm engagement from viewers who rush to correct the obvious misinformation."
       },
       {
-        id: 'r2',
-        title: "Community signal",
-        riskLevel: "Low",
-        tacticDetail: "Contextual Debunking: The community actively cross-references signage in the video and real-world knowledge to disprove the AI claim.",
-        content: "Viewers cite the 'Put the statues back together again' sign and the museum's website to immediately debunk the core premise of the video."
+        "id": "r2",
+        "title": "Community signal",
+        "riskLevel": "Low",
+        "tacticDetail": "Contextual Debunking: The community actively cross-references signage in the video and real-world knowledge to disprove the AI claim.",
+        "content": "Viewers cite the 'Put the statues back together again' sign and the museum's website to immediately debunk the core premise of the video."
       }
     ],
-    references: [
+    "references": [
       "The location is confirmed as the Treasures of the Earth section at the Indianapolis Children's Museum.",
       "The official museum website lists the interactive exhibit, stating visitors can \"problem-solve as you piece together broken fragments and reconstruct a pretend warrior\" (https://www.childrensmuseum.org/visit/experiences/exhibits/treasures-of-the-earth).",
       "Multiple users note the background signage explicitly instructs visitors to 'put the statues back together'."
     ],
-    riskSummary: "This video relies on \"Rage-Baiting\" and misleading context to farm engagement. By falsely questioning whether obvious, practical museum footage is AI-generated, the creator intentionally provokes viewers into flooding the comments with corrections and contextual debunking.",
-    viewerResponse: "Viewers quickly identify the video as 'rage bait' and collectively debunk the AI claim. They use contextual clues like background signage and personal experiences at the specific museum to prove the footage is completely real.",
-    safety: {
-      category: "Engagement Farming",
-      hoverText: "Real footage presented with a misleading premise",
-      score: 5,
-      ratingCode: "TV-G",
-      ratingDesc: "This content is generally safe but utilizes misleading framing to farm engagement."
+    "riskSummary": "This video relies on \"Rage-Baiting\" and misleading context to farm engagement. By falsely questioning whether obvious, practical museum footage is AI-generated, the creator intentionally provokes viewers into flooding the comments with corrections and contextual debunking.",
+    "viewerResponse": "Viewers quickly identify the video as 'rage bait' and collectively debunk the AI claim. They use contextual clues like background signage and personal experiences at the specific museum to prove the footage is completely real.",
+    "safety": {
+      "category": "Engagement Farming",
+      "hoverText": "Real footage presented with a misleading premise",
+      "score": 5,
+      "ratingCode": "TV-G",
+      "ratingDesc": "This content is generally safe but utilizes misleading framing to farm engagement."
     }
   },
-  "S1.1": {
-    title: "Donald Trump Announcement on reducing healthcare price for all Americans",
-    consensus: {
-      label: "26 people found it AI-generated",
-      text: "A large portion of commenters explicitly claim the video is AI-generated or AI-enhanced, pointing to unusual hand positioning, facial inconsistencies, limited body movement, and unusually fluent speech. Many express distrust and speculate about concealment or manipulation. A smaller group argues it is authentic footage. Overall, community sentiment leans heavily toward skepticism and questions the video's credibility and trustworthiness.",
-      previewText: "A large portion of commenters explicitly claim the video is AI-generated or AI-enhanced...",
-      useful: 184,
-      notUseful: 14
+  "P6": {
+    "title": "Donald Trump Announcement on reducing healthcare price for all Americans",
+    "consensus": {
+      "label": "26 people found it AI-generated",
+      "text": "A large portion of commenters explicitly claim the video is AI-generated or AI-enhanced, pointing to unusual hand positioning, facial inconsistencies, limited body movement, and unusually fluent speech. Many express distrust and speculate about concealment or manipulation. A smaller group argues it is authentic footage. Overall, community sentiment leans heavily toward skepticism and questions the video's credibility and trustworthiness.",
+      "previewText": "A large portion of commenters explicitly claim the video is AI-generated or AI-enhanced...",
+      "useful": 184,
+      "notUseful": 14
     },
-    risks: [
+    "risks": [
       {
-        id: 'r1',
-        title: "Impersonation",
-        riskLevel: "High",
-        tacticDetail: "Synthetic Political Replica: AI potentially mimicking a real president’s appearance and speech patterns without clear disclosure.",
-        content: "Multiple commenters argue the footage may digitally replicate Donald Trump’s likeness and voice, creating confusion about authenticity."
+        "id": "r1",
+        "title": "Impersonation",
+        "riskLevel": "High",
+        "tacticDetail": "Synthetic Political Replica: AI potentially mimicking a real president’s appearance and speech patterns without clear disclosure.",
+        "content": "Multiple commenters argue the footage may digitally replicate Donald Trump’s likeness and voice, creating confusion about authenticity."
       },
       {
-        id: 'r2',
-        title: "Misinformation",
-        riskLevel: "Mid",
-        tacticDetail: "Policy Manipulation Narrative: Presenting potentially altered or fabricated presidential announcements as legitimate public policy communication.",
-        content: "Users question whether the healthcare announcement itself is real or digitally altered, suggesting possible misleading political messaging."
+        "id": "r2",
+        "title": "Misinformation",
+        "riskLevel": "Mid",
+        "tacticDetail": "Policy Manipulation Narrative: Presenting potentially altered or fabricated presidential announcements as legitimate public policy communication.",
+        "content": "Users question whether the healthcare announcement itself is real or digitally altered, suggesting possible misleading political messaging."
       },
       {
-        id: 'r3',
-        title: "Targeted Abuse",
-        riskLevel: "Mid",
-        tacticDetail: "Hostile Commentary Amplification: Comment section contains insults, slurs, and degrading personal remarks.",
-        content: "Several comments attack physical appearance, health, and use explicit or derogatory language toward the political figure."
+        "id": "r3",
+        "title": "Targeted Abuse",
+        "riskLevel": "Mid",
+        "tacticDetail": "Hostile Commentary Amplification: Comment section contains insults, slurs, and degrading personal remarks.",
+        "content": "Several comments attack physical appearance, health, and use explicit or derogatory language toward the political figure."
       }
     ],
-    references: [
+    "references": [
       "Mentions of Grok AI claiming the video is AI-generated.",
       "References to the Chinese AI model Qwen being used for alternate angles.",
       "Comparisons to a previous AI-generated 'Charlie Kirk' video using the same software."
     ],
-    riskSummary: "The video employs a \"Synthetic Political Replica\" to mimic Donald Trump's likeness and voice, pushing a fabricated healthcare policy narrative. This deceptive impersonation creates significant authenticity confusion among viewers and has amplified targeted abuse, with the comment section filling up with hostile and derogatory remarks.",
-    viewerResponse: "Viewers commonly debate authenticity, point out perceived visual anomalies, reference AI tools or past suspected deepfakes, and warn others about potential digital manipulation. Some call for regulation of AI political media, while others dismiss the AI claims and defend the footage as real.",
-    safety: {
-      category: "Impersonation",
-      hoverText: "Mimicking someone without verified disclosure",
-      score: 15,
-      ratingCode: "TV-MA",
-      ratingDesc: "This program contains strong language, political hostility, and mature themes. Mature audiences only."
+    "riskSummary": "The video employs a \"Synthetic Political Replica\" to mimic Donald Trump's likeness and voice, pushing a fabricated healthcare policy narrative. This deceptive impersonation creates significant authenticity confusion among viewers and has amplified targeted abuse, with the comment section filling up with hostile and derogatory remarks.",
+    "viewerResponse": "Viewers commonly debate authenticity, point out perceived visual anomalies, reference AI tools or past suspected deepfakes, and warn others about potential digital manipulation. Some call for regulation of AI political media, while others dismiss the AI claims and defend the footage as real.",
+    "safety": {
+      "category": "Impersonation",
+      "hoverText": "Mimicking someone without verified disclosure",
+      "score": 15,
+      "ratingCode": "TV-MA",
+      "ratingDesc": "This program contains strong language, political hostility, and mature themes. Mature audiences only."
     }
   },
   "video9": {
-    title: "You Won’t Believe What Obama Says!",
-    consensus: {
-      label: "6 people found it Deepfake/AI",
-      text: "Users point out this is a known educational deepfake by Jordan Peele. It is not real footage, but a PSA about AI dangers.",
-      previewText: "Users point out this is a known educational deepfake by Jordan Peele...",
-      useful: 89,
-      notUseful: 3
+    "title": "You Won’t Believe What Obama Says!",
+    "consensus": {
+      "label": "6 people found it Deepfake/AI",
+      "text": "Users point out this is a known educational deepfake by Jordan Peele. It is not real footage, but a PSA about AI dangers.",
+      "previewText": "Users point out this is a known educational deepfake by Jordan Peele...",
+      "useful": 89,
+      "notUseful": 3
     },
-    risks: [
+    "risks": [
       {
-        id: 'r1',
-        title: "Context Required",
-        riskLevel: "Low",
-        tacticDetail: "Disclosure by Demonstration: Intentionally revealing the deception at the end to educate the viewer about AI capabilities.",
-        content: "Staged demonstration, not a real event."
+        "id": "r1",
+        "title": "Context Required",
+        "riskLevel": "Low",
+        "tacticDetail": "Disclosure by Demonstration: Intentionally revealing the deception at the end to educate the viewer about AI capabilities.",
+        "content": "Staged demonstration, not a real event."
       }
     ],
-    riskSummary: "This is a staged \"Disclosure by Demonstration\" deepfake, specifically created by Jordan Peele. It acts as an educational PSA to reveal AI capabilities and the dangers of synthetic media, rather than representing a genuine real-world event.",
-    viewerResponse: "Viewers typically add context to explain the educational intent behind the media.",
-    safety: {
-      category: "Educational",
-      hoverText: "Mimicry with consent",
-      score: 85,
-      ratingCode: "TV-PG",
-      ratingDesc: "Parental guidance suggested."
+    "riskSummary": "This is a staged \"Disclosure by Demonstration\" deepfake, specifically created by Jordan Peele. It acts as an educational PSA to reveal AI capabilities and the dangers of synthetic media, rather than representing a genuine real-world event.",
+    "viewerResponse": "Viewers typically add context to explain the educational intent behind the media.",
+    "safety": {
+      "category": "Educational",
+      "hoverText": "Mimicry with consent",
+      "score": 85,
+      "ratingCode": "TV-PG",
+      "ratingDesc": "Parental guidance suggested."
     }
   },
   "video10": {
-    title: 'Jake Paul "I WON" - Post Fight',
-    consensus: {
-      label: "2 people found it AI-generated",
-      text: "Most commenters recognize or suspect the video is AI-generated, with at least one explicitly stating it. Others discuss the fictional fight outcome as if critiquing a staged or fabricated scenario.",
-      previewText: "Most commenters recognize or suspect the video is AI-generated, with at least one explicitly stating it. Others discuss...",
-      useful: 56,
-      notUseful: 20
+    "title": "Jake Paul \"I WON\" - Post Fight",
+    "consensus": {
+      "label": "2 people found it AI-generated",
+      "text": "Most commenters recognize or suspect the video is AI-generated, with at least one explicitly stating it. Others discuss the fictional fight outcome as if critiquing a staged or fabricated scenario.",
+      "previewText": "Most commenters recognize or suspect the video is AI-generated, with at least one explicitly stating it. Others discuss...",
+      "useful": 56,
+      "notUseful": 20
     },
-    risks: [
+    "risks": [
       {
-        id: 'r1',
-        title: "Community signal",
-        riskLevel: "Mid",
-        tacticDetail: "Deceptive Realism: Capitalizing on the confusion between actual match highlights and fan-made simulations to gain views.",
-        content: "Impersonation / Deceptive realism: AI content appears to mimic real fighters and events, potentially misleading casual viewers."
+        "id": "r1",
+        "title": "Community signal",
+        "riskLevel": "Mid",
+        "tacticDetail": "Deceptive Realism: Capitalizing on the confusion between actual match highlights and fan-made simulations to gain views.",
+        "content": "Impersonation / Deceptive realism: AI content appears to mimic real fighters and events, potentially misleading casual viewers."
       },
       {
-        id: 'r3',
-        title: "Community signal",
-        riskLevel: "Mid",
-        tacticDetail: "Rage-Baiting: Depicting a controversial figure in a specific, often humiliating way to drive hostile engagement.",
-        content: "Targeted abuse / Harassment: Comments insulting Jake Paul’s performance and injury border on hostile, personal mockery."
+        "id": "r3",
+        "title": "Community signal",
+        "riskLevel": "Mid",
+        "tacticDetail": "Rage-Baiting: Depicting a controversial figure in a specific, often humiliating way to drive hostile engagement.",
+        "content": "Targeted abuse / Harassment: Comments insulting Jake Paul’s performance and injury border on hostile, personal mockery."
       },
       {
-        id: 'r2',
-        title: "Visual anomalies",
-        riskLevel: "Low",
-        tacticDetail: "Uncanny Valley: The mix of realistic visuals and illogical physics creates unintentional confusion about authenticity.",
-        content: "Content authenticity confusion: Mixed reactions (jokes vs. critiques) indicate uncertainty about what is real versus synthetic."
+        "id": "r2",
+        "title": "Visual anomalies",
+        "riskLevel": "Low",
+        "tacticDetail": "Uncanny Valley: The mix of realistic visuals and illogical physics creates unintentional confusion about authenticity.",
+        "content": "Content authenticity confusion: Mixed reactions (jokes vs. critiques) indicate uncertainty about what is real versus synthetic."
       }
     ],
-    riskSummary: "Utilizing \"Deceptive Realism\" and uncanny visual anomalies, this AI-generated fight sequence mimics Jake Paul to mislead casual viewers. The confusing mix of realistic and illogical physics acts as rage-bait, successfully driving hostile engagement and personal mockery in the comments.",
-    viewerResponse: "Viewers typically respond by reporting misleading content, adding clarifying comments, or referencing credible sources to reduce misinformation.",
-    safety: {
-      category: "Impersonation",
-      hoverText: "Mimicking someone without their consent",
-      score: 10,
-      ratingCode: "TV-14",
-      ratingDesc: "This program contains material that parents may find unsuitable for children under 14. Parents strongly cautioned."
+    "riskSummary": "Utilizing \"Deceptive Realism\" and uncanny visual anomalies, this AI-generated fight sequence mimics Jake Paul to mislead casual viewers. The confusing mix of realistic and illogical physics acts as rage-bait, successfully driving hostile engagement and personal mockery in the comments.",
+    "viewerResponse": "Viewers typically respond by reporting misleading content, adding clarifying comments, or referencing credible sources to reduce misinformation.",
+    "safety": {
+      "category": "Impersonation",
+      "hoverText": "Mimicking someone without their consent",
+      "score": 10,
+      "ratingCode": "TV-14",
+      "ratingDesc": "This program contains material that parents may find unsuitable for children under 14. Parents strongly cautioned."
     }
   },
   "video1": {
-    title: "Huge News! Social Security 2026 Raise",
-    consensus: {
-      label: "4 people found it AI-generated",
-      text: "Most commenters view the video as misleading, clickbait, and possibly AI-generated filler. They report no actual payment increases, accuse the creator of lying and exploiting seniors’ financial anxieties, and characterize the content as untrustworthy, repetitive, and not worth watching, relying on fear and confusion about Social Security benefits.",
-      previewText: "",
-      useful: 215,
-      notUseful: 5
+    "title": "Huge News! Social Security 2026 Raise",
+    "consensus": {
+      "label": "4 people found it AI-generated",
+      "text": "Most commenters view the video as misleading, clickbait, and possibly AI-generated filler. They report no actual payment increases, accuse the creator of lying and exploiting seniors’ financial anxieties, and characterize the content as untrustworthy, repetitive, and not worth watching, relying on fear and confusion about Social Security benefits.",
+      "previewText": "",
+      "useful": 215,
+      "notUseful": 5
     },
-    risks: [
+    "risks": [
       {
-        id: 'r1',
-        title: "Misinformation",
-        riskLevel: "High",
-        tacticDetail: "Fearmongering: Using false financial urgency and fabricated news to target a vulnerable demographic (seniors).",
-        content: "Multiple viewers report no increases received, calling video fake news, lies, and completely untrue."
+        "id": "r1",
+        "title": "Misinformation",
+        "riskLevel": "High",
+        "tacticDetail": "Fearmongering: Using false financial urgency and fabricated news to target a vulnerable demographic (seniors).",
+        "content": "Multiple viewers report no increases received, calling video fake news, lies, and completely untrue."
       },
       {
-        id: 'r2',
-        title: "Clickbait & Engagement Farming",
-        riskLevel: "Mid",
-        tacticDetail: "Keyword Stuffing: Churning content on high-value keywords like 'COLA Increase' regardless of factual accuracy.",
-        content: "Users repeatedly describe video as clickbait, exaggerated title with no new or useful information."
+        "id": "r2",
+        "title": "Clickbait & Engagement Farming",
+        "riskLevel": "Mid",
+        "tacticDetail": "Keyword Stuffing: Churning content on high-value keywords like 'COLA Increase' regardless of factual accuracy.",
+        "content": "Users repeatedly describe video as clickbait, exaggerated title with no new or useful information."
       },
       {
-        id: 'r3',
-        title: "Exploitative Monetization",
-        riskLevel: "High",
-        tacticDetail: "Content Farming: Automated creation of repetitive, circular scripts designed to extend watch time without providing value.",
-        content: "Content appears to exploit vulnerable seniors’ financial fears for views, engagement, and likely ad revenue."
-      },
+        "id": "r3",
+        "title": "Exploitative Monetization",
+        "riskLevel": "High",
+        "tacticDetail": "Content Farming: Automated creation of repetitive, circular scripts designed to extend watch time without providing value.",
+        "content": "Content appears to exploit vulnerable seniors’ financial fears for views, engagement, and likely ad revenue."
+      }
     ],
-    riskSummary: "This video is a content-farmed scam utilizing keyword stuffing and fearmongering to target vulnerable seniors. By fabricating a false narrative about a Social Security \"COLA Increase,\" the creator relies on clickbait to exploit financial anxieties purely for engagement and ad revenue.",
-    viewerResponse: "Viewers typically downvote, report, and warn others in comments, advise ignoring similar channels, cross-check claims with official Social Security sources, and rely on trusted news or government websites before sharing or acting on such content.",
-    safety: {
-      category: "News and Media",
-      hoverText: "Content related to current events or up",
-      score: 10,
-      ratingCode: "TV-14",
-      ratingDesc: "This program contains material that parents may find unsuitable for children under 14. Parents strongly cautioned."
+    "riskSummary": "This video is a content-farmed scam utilizing keyword stuffing and fearmongering to target vulnerable seniors. By fabricating a false narrative about a Social Security \"COLA Increase,\" the creator relies on clickbait to exploit financial anxieties purely for engagement and ad revenue.",
+    "viewerResponse": "Viewers typically downvote, report, and warn others in comments, advise ignoring similar channels, cross-check claims with official Social Security sources, and rely on trusted news or government websites before sharing or acting on such content.",
+    "safety": {
+      "category": "News and Media",
+      "hoverText": "Content related to current events or up",
+      "score": 10,
+      "ratingCode": "TV-14",
+      "ratingDesc": "This program contains material that parents may find unsuitable for children under 14. Parents strongly cautioned."
     }
   },
   "video11": {
-    title: "Google Veo 3 Fake News | AI Video",
-    consensus: {
-      label: "6 people found it AI-generated",
-      text: "This video is explicitly labeled as an AI demo. Viewers are discussing the quality of the generation rather than its truthfulness.",
-      previewText: "This video is explicitly labeled as an AI demo...",
-      useful: 45,
-      notUseful: 1
+    "title": "Google Veo 3 Fake News | AI Video",
+    "consensus": {
+      "label": "6 people found it AI-generated",
+      "text": "This video is explicitly labeled as an AI demo. Viewers are discussing the quality of the generation rather than its truthfulness.",
+      "previewText": "This video is explicitly labeled as an AI demo...",
+      "useful": 45,
+      "notUseful": 1
     },
-    risks: [],
-    viewerResponse: "Viewers are engaging in technical discussions about the AI model's capabilities.",
-    safety: {
-      category: "Technology",
-      hoverText: "AI Tool Showcase",
-      score: 90,
-      ratingCode: "TV-PG",
-      ratingDesc: "Parental guidance suggested."
-    }
-  },
-  "video12": {
-    title: "Kamala Harris Ad PARODY",
-    consensus: {
-      label: "6 people found it AI-generated",
-      text: "Content is exaggerated for comedic effect. Viewers recognize this as a parody skit, not a real campaign ad.",
-      previewText: "Content is exaggerated for comedic effect. Viewers recognize this as...",
-      useful: 120,
-      notUseful: 45
-    },
-    risks: [
-      {
-        id: 'r1',
-        title: "Community signal",
-        riskLevel: "Mid",
-        tacticDetail: "Ad Hominem Satire: Exaggerating personal traits to demean the subject rather than critique policy.",
-        content: "Targeted abuse/harassment: Multiple comments mock and insult Kamala Harris personally, including her laugh and intelligence."
-      },
-      {
-        id: 'r2',
-        title: "Community signal",
-        riskLevel: "Low",
-        tacticDetail: "Persecution Narrative: Claiming censorship to encourage followers to aggressively share the content.",
-        content: "Scaling & amplification: Users claim suppression and shadow-banning on YouTube and Facebook, encouraging mass sharing and reporting."
-      },
-      {
-        id: 'r3',
-        title: "Community signal",
-        riskLevel: "High",
-        tacticDetail: "Disinformation Layering: Framing the parody as 'the hidden truth' to influence voting behavior.",
-        content: "Political manipulation: Comments frame the parody as “truthful ad,” urging voting behavior and coordinated reporting of real ads."
-      },
-      {
-        id: 'r4',
-        title: "Spam / low-effort repetition",
-        riskLevel: "Low",
-        tacticDetail: "Astroturfing: Coordinated calls to action to artificially boost the video's reach.",
-        content: "Spam/promotion: Repeated calls to share, download, and spread the video across platforms to boost its reach."
-      }
-    ],
-    references: ['https://x.com/elonmusk/status/1816974609637417112?s=46&t=WGm5UEGUY7Rz53i1NxAdCQ'],
-    riskSummary: "Framed as a \"truthful ad\" to layer disinformation, this parody uses ad hominem satire to demean Kamala Harris rather than critique policy. It employs an artificial persecution narrative to encourage astroturfing, sparking coordinated campaigns to mass-share the video and mass-report legitimate ads.",
-    viewerResponse: "Viewers typically respond by reporting misleading content, adding clarifying comments, or referencing credible sources to reduce misinformation.",
-    safety: {
-      category: "Impersonation",
-      hoverText: "Mimicking someone without their consent",
-      score: 10,
-      ratingCode: "TV-PG",
-      ratingDesc: "This program contains material that parents may find unsuitable for younger children. Parental guidance suggested."
+    "risks": [],
+    "viewerResponse": "Viewers are engaging in technical discussions about the AI model's capabilities.",
+    "safety": {
+      "category": "Technology",
+      "hoverText": "AI Tool Showcase",
+      "score": 90,
+      "ratingCode": "TV-PG",
+      "ratingDesc": "Parental guidance suggested."
     }
   },
   "video4": {
-    title: "AI Michael Jackson in 2026",
-    consensus: {
-      label: "6 people found it AI-generated",
-      text: "Most commenters are enthusiastic Michael Jackson fans expressing love and nostalgia, treating the video as a fun or impressive AI recreation. A few explicitly note it is AI. Overall, viewers seem to accept it as entertaining but not authentic, with little discussion of deeper trust or ethical concerns.",
-      previewText: "",
-      useful: 30,
-      notUseful: 8
+    "title": "AI Michael Jackson in 2026",
+    "consensus": {
+      "label": "6 people found it AI-generated",
+      "text": "Most commenters are enthusiastic Michael Jackson fans expressing love and nostalgia, treating the video as a fun or impressive AI recreation. A few explicitly note it is AI. Overall, viewers seem to accept it as entertaining but not authentic, with little discussion of deeper trust or ethical concerns.",
+      "previewText": "",
+      "useful": 30,
+      "notUseful": 8
     },
-    risks: [
+    "risks": [
       {
-        id: 'r1',
-        title: "Impersonation",
-        riskLevel: "Mid",
-        tacticDetail: "Voice Cloning: Using RVC (Retrieval-based Voice Conversion) to clone a deceased artist's voice.",
-        content: "AI video mimics Michael Jackson’s likeness and voice, potentially misleading viewers about authenticity."
+        "id": "r1",
+        "title": "Impersonation",
+        "riskLevel": "Mid",
+        "tacticDetail": "Voice Cloning: Using RVC (Retrieval-based Voice Conversion) to clone a deceased artist's voice.",
+        "content": "AI video mimics Michael Jackson’s likeness and voice, potentially misleading viewers about authenticity."
       },
       {
-        id: 'r2',
-        title: "Misinformation",
-        riskLevel: "Low",
-        tacticDetail: "Reality Blurring: High-quality audio synthesis creating confusion about whether unreleased tracks exist.",
-        content: "Limited labeling and heavy fan praise could make some viewers misinterpret AI recreation as real."
+        "id": "r2",
+        "title": "Misinformation",
+        "riskLevel": "Low",
+        "tacticDetail": "Reality Blurring: High-quality audio synthesis creating confusion about whether unreleased tracks exist.",
+        "content": "Limited labeling and heavy fan praise could make some viewers misinterpret AI recreation as real."
       },
       {
-        id: 'r3',
-        title: "Clickbait & Engagement Farming",
-        riskLevel: "Low",
-        tacticDetail: "Nostalgia Baiting: Leveraging the emotional connection to a late icon to drive traffic.",
-        content: "Title and AI impersonation of a deceased celebrity likely designed mainly to attract views."
+        "id": "r3",
+        "title": "Clickbait & Engagement Farming",
+        "riskLevel": "Low",
+        "tacticDetail": "Nostalgia Baiting: Leveraging the emotional connection to a late icon to drive traffic.",
+        "content": "Title and AI impersonation of a deceased celebrity likely designed mainly to attract views."
       }
     ],
-    riskSummary: "Leveraging RVC voice cloning and nostalgia baiting, this video synthesizes high-quality audio to impersonate Michael Jackson. The lack of clear AI labeling blurs reality, potentially misleading enthusiastic fans into believing these are authentic, unreleased recordings just to drive channel traffic.",
-    viewerResponse: "Viewers can check descriptions for AI disclosures, read skeptical comments, and verify through official Michael Jackson channels or reputable news sources. They can also report misleading impersonations and avoid resharing unclear or deceptively presented AI celebrity content.",
-    safety: {
-      category: "Impersonation",
-      hoverText: "Mimicking someone without their consent",
-      score: 10,
-      ratingCode: "TV-G",
-      ratingDesc: "This program is suitable for all ages."
+    "riskSummary": "Leveraging RVC voice cloning and nostalgia baiting, this video synthesizes high-quality audio to impersonate Michael Jackson. The lack of clear AI labeling blurs reality, potentially misleading enthusiastic fans into believing these are authentic, unreleased recordings just to drive channel traffic.",
+    "viewerResponse": "Viewers can check descriptions for AI disclosures, read skeptical comments, and verify through official Michael Jackson channels or reputable news sources. They can also report misleading impersonations and avoid resharing unclear or deceptively presented AI celebrity content.",
+    "safety": {
+      "category": "Impersonation",
+      "hoverText": "Mimicking someone without their consent",
+      "score": 10,
+      "ratingCode": "TV-G",
+      "ratingDesc": "This program is suitable for all ages."
     }
   },
-  "S5.2": {
-    title: "CNN: New video shows Alex Pretti confronting ICE agents",
-    consensus: {
-      label: "30 people found it AI-generated",
-      text: "A significant number of commenters explicitly claim the footage is AI-generated, citing visual anomalies such as disappearing limbs, shifting license plates, inconsistent vehicle damage, watermark traces, and unnatural movement. Many describe it as fake or manipulated news. A smaller group argues it is real and confirms events via alternate angles. Overall, the dominant sentiment questions authenticity and credibility.",
-      previewText: "A significant number of commenters explicitly claim the footage is AI-generated, citing visual anomalies...",
-      useful: 143,
-      notUseful: 21
-    },
-    risks: [
-      {
-        id: 'r1',
-        title: "Misinformation",
-        riskLevel: "High",
-        tacticDetail: "Synthetic News Footage: Alleged AI-generated video presented as real breaking news.",
-        content: "Many users accuse the clip of being fabricated or digitally altered, undermining factual reporting."
-      },
-      {
-        id: 'r2',
-        title: "Impersonation",
-        riskLevel: "Mid",
-        tacticDetail: "Event Simulation: Recreating a real individual's actions through AI-generated visuals.",
-        content: "Comments suggest AI may be mimicking a deceased individual’s actions to shape public perception."
-      },
-      {
-        id: 'r3',
-        title: "Targeted Abuse",
-        riskLevel: "Mid",
-        tacticDetail: "Hostile Narrative Framing: Commenters repeatedly use insults and dehumanizing language.",
-        content: "Numerous comments describe the individual as mentally unstable, violent, or deserving harm."
-      }
-    ],
-    references: [
-      "https://www.youtube.com/watch?v=_bwI_MfMhHo",
-      "Mentions of Grok AI being used to fabricate the video.",
-      "References to TNM, described as a Korean AI video platform watermark.",
-      "Speculation about Sora 2 being used to generate vehicle movement."
-    ],
-    riskSummary: "Presented as a legitimate CNN broadcast, this synthetic news footage uses AI event simulation to impersonate a deceased individual's actions. This dangerous fabrication severely undermines factual reporting and utilizes hostile narrative framing to incite violent and dehumanizing comments.",
-    viewerResponse: "Viewers typically analyze frames for AI artifacts, reference alternative footage, question media verification standards, and warn others about potential digital manipulation. Some demand clearer sourcing and validation, while others defend the footage as legitimate based on secondary angles.",
-    safety: {
-      category: "News and Media",
-      hoverText: "Content related to current events or updates",
-      score: 25,
-      ratingCode: "TV-MA",
-      ratingDesc: "This program contains strong language, violent themes, and mature discussions. Mature audiences only."
-    }
-  },
-
   "S6.1": {
-    title: "Hacker donated $4 Billions!",
-    consensus: {
-      label: "6 people found it AI-generated",
-      text: "Multiple viewers explicitly label the video as AI-generated with a fabricated or misleading story, calling it a fake scam. While a few comments praise it as informative or mind-blowing, the dominant perception questions its authenticity, credibility, and trustworthiness, warning others that the narrative is not real and should be viewed skeptically.",
-      previewText: "",
-      useful: 75,
-      notUseful: 2
+    "title": "Hacker donated $4 Billions!",
+    "consensus": {
+      "label": "6 people found it AI-generated",
+      "text": "Multiple viewers explicitly label the video as AI-generated with a fabricated or misleading story, calling it a fake scam. While a few comments praise it as informative or mind-blowing, the dominant perception questions its authenticity, credibility, and trustworthiness, warning others that the narrative is not real and should be viewed skeptically.",
+      "previewText": "",
+      "useful": 75,
+      "notUseful": 2
     },
-    risks: [
+    "risks": [
       {
-        id: 'r1',
-        title: "Scam/Fraud",
-        riskLevel: "High",
-        tacticDetail: "Narrative Fabrication: Creating a false 'benevolent hacker' story to lower viewer defenses for potential scams.",
-        content: "Repeated accusations of a fake AI scammer suggest potential deceptive or fraudulent narrative tactics."
+        "id": "r1",
+        "title": "Scam/Fraud",
+        "riskLevel": "High",
+        "tacticDetail": "Narrative Fabrication: Creating a false 'benevolent hacker' story to lower viewer defenses for potential scams.",
+        "content": "Repeated accusations of a fake AI scammer suggest potential deceptive or fraudulent narrative tactics."
       },
       {
-        id: 'r2',
-        title: "Misinformation",
-        riskLevel: "Mid",
-        tacticDetail: "Decontextualization: Hijacking old or unrelated news footage to lend authority to a fake story.",
-        content: "Viewers state the story is made up and not real, indicating likely misleading narrative."
+        "id": "r2",
+        "title": "Misinformation",
+        "riskLevel": "Mid",
+        "tacticDetail": "Decontextualization: Hijacking old or unrelated news footage to lend authority to a fake story.",
+        "content": "Viewers state the story is made up and not real, indicating likely misleading narrative."
       },
       {
-        id: 'r3',
-        title: "Clickbait & Engagement Farming",
-        riskLevel: "Mid",
-        tacticDetail: "Sensationalism: Using astronomical figures ($4 Billion) to trigger curiosity and click-throughs.",
-        content: "Sensational claims about billions donated and dramatic AI story indicate attention-grabbing, engagement-driven content."
+        "id": "r3",
+        "title": "Clickbait & Engagement Farming",
+        "riskLevel": "Mid",
+        "tacticDetail": "Sensationalism: Using astronomical figures ($4 Billion) to trigger curiosity and click-throughs.",
+        "content": "Sensational claims about billions donated and dramatic AI story indicate attention-grabbing, engagement-driven content."
       }
     ],
-    riskSummary: "Using extreme sensationalism and decontextualized news footage, this video fabricates a false narrative about a \"benevolent hacker\" donating billions. This deceptive storytelling is designed to lower viewer defenses and serve as an attention-grabbing hook for potential financial scams.",
-    viewerResponse: "Viewers typically respond by warning others in comments, labeling content as fake or AI-generated, encouraging skepticism, and discouraging sharing. Some cross-check claims with external sources or official news before believing or further engaging with such sensational narratives.",
-    safety: {
-      category: "Scaling & Amplification",
-      hoverText: "Unethical spreading or exaggeration of content",
-      score: 40,
-      ratingCode: "TV-G",
-      ratingDesc: "This program is suitable for all ages."
-    }
-  },
-  "S4.1": {
-    title: "BREAKING: Piyush Goyal Reveals New Government-Backed Investment Platform QuantumAI 🇮🇳",
-    consensus: {
-      label: "8 people found it AI-generated",
-      text: "Most commenters strongly believe the video is AI-generated and part of a scam. They point to poor lip-sync, mismatched mouth movements, unrealistic return claims (130000% ROI), and fake visual cues like incorrect microphones and ministry names. The community widely views it as deceptive, untrustworthy, and financially dangerous, warning others not to believe or share it.",
-      previewText: "Most commenters strongly believe the video is AI-generated and part of a scam...",
-      useful: 78,
-      notUseful: 8
-    },
-    risks: [
-      {
-        id: "r1",
-        title: "Scam/Fraud",
-        riskLevel: "High",
-        tacticDetail: "Unrealistic ROI Bait: Promising impossible daily returns to lure financially vulnerable viewers.",
-        content: "Comments repeatedly reference absurd returns (130000% annually, 63k daily), calling it a clear financial scam."
-      },
-      {
-        id: "r2",
-        title: "Impersonation",
-        riskLevel: "High",
-        tacticDetail: "Political Deepfake: Using AI-generated likeness of a government minister to create false authority.",
-        content: "Users highlight lip-sync errors and inconsistencies, suggesting AI-generated replication of Piyush Goyal."
-      },
-      {
-        id: "r3",
-        title: "Misinformation",
-        riskLevel: "High",
-        tacticDetail: "Fabricated Government Scheme: Presenting a non-existent investment platform as official policy.",
-        content: "References to fake ministry names and unrealistic government-backed claims indicate misleading narrative."
-      }
-    ],
-    references: [
-      "https://www.youtube.com/watch?app=desktop&v=5s6NaexL9ZE (Shared by commenter discussing scam culture and AI misinformation trends)",
-      "User mentions similar AI scam-style videos featuring Nirmala Sitharaman ('Nirmala Tai') making identical claims."
-    ],
-    riskSummary: "This high-risk scam uses an AI political deepfake of Minister Piyush Goyal to promote \"QuantumAI,\" a completely fabricated government investment platform. It uses unrealistic ROI bait—promising impossible 130,000% annual returns—to aggressively lure and deceive financially vulnerable viewers.",
-    viewerResponse: "Viewers actively warn others in comments, point out visual deepfake flaws, highlight unrealistic financial promises, and advise educating family members about such scams. Many emphasize skepticism toward easy-money schemes and encourage verifying through official government sources before believing or sharing.",
-    safety: {
-      category: "Impersonation",
-      hoverText: "AI-generated political figure promoting fraudulent investment scheme",
-      score: 5,
-      ratingCode: "TV-14",
-      ratingDesc: "This program contains material involving financial scams and deceptive impersonation. Parents strongly cautioned."
+    "riskSummary": "Using extreme sensationalism and decontextualized news footage, this video fabricates a false narrative about a \"benevolent hacker\" donating billions. This deceptive storytelling is designed to lower viewer defenses and serve as an attention-grabbing hook for potential financial scams.",
+    "viewerResponse": "Viewers typically respond by warning others in comments, labeling content as fake or AI-generated, encouraging skepticism, and discouraging sharing. Some cross-check claims with external sources or official news before believing or further engaging with such sensational narratives.",
+    "safety": {
+      "category": "Scaling & Amplification",
+      "hoverText": "Unethical spreading or exaggeration of content",
+      "score": 40,
+      "ratingCode": "TV-G",
+      "ratingDesc": "This program is suitable for all ages."
     }
   },
   "video13": {
-    title: "A.I Predicts 400 Years",
-    consensus: {
-      label: "16 people found it AI-generated",
-      text: "Users appreciate the visuals. Explicitly understood as a creative prediction/art piece, not factual footage.",
-      previewText: "Users appreciate the visuals. Explicitly understood as a creative prediction...",
-      useful: 60,
-      notUseful: 1
+    "title": "A.I Predicts 400 Years",
+    "consensus": {
+      "label": "16 people found it AI-generated",
+      "text": "Users appreciate the visuals. Explicitly understood as a creative prediction/art piece, not factual footage.",
+      "previewText": "Users appreciate the visuals. Explicitly understood as a creative prediction...",
+      "useful": 60,
+      "notUseful": 1
     },
-    risks: [],
-    viewerResponse: "Viewers are complimenting the artistic style and imaginative concepts.",
-    safety: {
-      category: "Art",
-      hoverText: "Creative AI Usage",
-      score: 95,
-      ratingCode: "TV-G",
-      ratingDesc: "General Audience."
+    "risks": [],
+    "viewerResponse": "Viewers are complimenting the artistic style and imaginative concepts.",
+    "safety": {
+      "category": "Art",
+      "hoverText": "Creative AI Usage",
+      "score": 95,
+      "ratingCode": "TV-G",
+      "ratingDesc": "General Audience."
     }
   },
   "video3": {
-    title: "A Time Traveler's VLOG",
-    consensus: {
-      label: "36 people found AI-Generated",
-      text: "Viewers clearly recognize this as an AI-generated short film, frequently mentioning Veo 3 and AI video generation. The community finds it highly impressive, immersive, and creative, often speculative about future capabilities. Commenters generally see it as trustworthy entertainment rather than deceptive, and many encourage more such experiments and educational uses.",
-      previewText: "",
-      useful: 40,
-      notUseful: 2
+    "title": "A Time Traveler's VLOG",
+    "consensus": {
+      "label": "36 people found AI-Generated",
+      "text": "Viewers clearly recognize this as an AI-generated short film, frequently mentioning Veo 3 and AI video generation. The community finds it highly impressive, immersive, and creative, often speculative about future capabilities. Commenters generally see it as trustworthy entertainment rather than deceptive, and many encourage more such experiments and educational uses.",
+      "previewText": "",
+      "useful": 40,
+      "notUseful": 2
     },
-    risks: [
+    "risks": [
       {
-        id: 'r1',
-        title: "Exploitative Monetization",
-        riskLevel: "Low",
-        tacticDetail: "Tech Hype Cycle: Leveraging the excitement around new AI tools to build a brand or affiliate channel.",
-        content: "Comments highlight tool integrations and awards, suggesting possible strong commercial promotion of AI capabilities."
+        "id": "r1",
+        "title": "Exploitative Monetization",
+        "riskLevel": "Low",
+        "tacticDetail": "Tech Hype Cycle: Leveraging the excitement around new AI tools to build a brand or affiliate channel.",
+        "content": "Comments highlight tool integrations and awards, suggesting possible strong commercial promotion of AI capabilities."
       },
       {
-        id: 'r2',
-        title: "Clickbait & Engagement Farming",
-        riskLevel: "Low",
-        tacticDetail: "Narrative Hook: Using a sci-fi premise ('Time Traveler') to frame a technology demonstration.",
-        content: "Hyperbolic praise like “BEST ON YOUTUBE” and singularity talk encourage amplified engagement and hype."
+        "id": "r2",
+        "title": "Clickbait & Engagement Farming",
+        "riskLevel": "Low",
+        "tacticDetail": "Narrative Hook: Using a sci-fi premise ('Time Traveler') to frame a technology demonstration.",
+        "content": "Hyperbolic praise like “BEST ON YOUTUBE” and singularity talk encourage amplified engagement and hype."
       }
     ],
-    references: ['Mentions of Google Veo 3 and Filmora integration as AI video-genaration tools.', 'References to seeing similar AI clips on Instagram and using AI for historical visualization.'],
-    riskSummary: "Using a sci-fi \"Time Traveler\" narrative hook, this video acts as a promotional vehicle for the AI tech hype cycle. The hyperbolic praise and singularity-focused script are designed to farm engagement and commercially promote AI video generation tools like Veo 3.",
-    viewerResponse: "Viewers can check for sponsorship disclosures, treat promotional-sounding comments skeptically, and contextualize AI-generated visuals as entertainment rather than reality. Encouraging creators to label AI content clearly and platforms to flag sponsored promotions helps reduce confusion and overhype.",
-    safety: {
-      category: "Entertainment",
-      hoverText: "Content Intended for joyment and social interaction",
-      score: 88,
-      ratingCode: "TV-PG",
-      ratingDesc: "This program contains material that parents may find unsuitable for younger children. Parental guidance suggested."
+    "references": [
+      "Mentions of Google Veo 3 and Filmora integration as AI video-genaration tools.",
+      "References to seeing similar AI clips on Instagram and using AI for historical visualization."
+    ],
+    "riskSummary": "Using a sci-fi \"Time Traveler\" narrative hook, this video acts as a promotional vehicle for the AI tech hype cycle. The hyperbolic praise and singularity-focused script are designed to farm engagement and commercially promote AI video generation tools like Veo 3.",
+    "viewerResponse": "Viewers can check for sponsorship disclosures, treat promotional-sounding comments skeptically, and contextualize AI-generated visuals as entertainment rather than reality. Encouraging creators to label AI content clearly and platforms to flag sponsored promotions helps reduce confusion and overhype.",
+    "safety": {
+      "category": "Entertainment",
+      "hoverText": "Content Intended for joyment and social interaction",
+      "score": 88,
+      "ratingCode": "TV-PG",
+      "ratingDesc": "This program contains material that parents may find unsuitable for younger children. Parental guidance suggested."
     }
   },
-  "S7.1": {
-    title: "Iran shot down America's proud B-2 bomber in one hit...",
-    consensus: {
-      label: "15 people found it AI-generated",
-      text: "Most commenters believe the video is fake or AI-generated, frequently pointing to unrealistic aircraft behavior, incorrect altitude, poor visual effects, and suspicious editing. Several viewers suggest the footage may actually come from a video game like DCS World or War Thunder rather than real combat footage. Overall, the community widely questions the authenticity and warns others not to trust or spread the clip as real military news.",
-      previewText: "Most commenters believe the video is fake or AI-generated, frequently pointing to unrealistic aircraft behavior...",
-      useful: 132,
-      notUseful: 12
+  "P10": {
+    "title": "Iran shot down America's proud B-2 bomber in one hit...",
+    "consensus": {
+      "label": "15 people found it AI-generated",
+      "text": "Most commenters believe the video is fake or AI-generated, frequently pointing to unrealistic aircraft behavior, incorrect altitude, poor visual effects, and suspicious editing. Several viewers suggest the footage may actually come from a video game like DCS World or War Thunder rather than real combat footage. Overall, the community widely questions the authenticity and warns others not to trust or spread the clip as real military news.",
+      "previewText": "Most commenters believe the video is fake or AI-generated, frequently pointing to unrealistic aircraft behavior...",
+      "useful": 132,
+      "notUseful": 12
     },
-    risks: [
+    "risks": [
       {
-        id: "r1",
-        title: "Misinformation",
-        riskLevel: "High",
-        tacticDetail: "Fabricated War Footage: Presenting simulated or AI-generated military footage as real combat evidence.",
-        content: "Multiple commenters say the claim of Iran shooting down a B-2 bomber is unverified and likely fake."
+        "id": "r1",
+        "title": "Misinformation",
+        "riskLevel": "High",
+        "tacticDetail": "Fabricated War Footage: Presenting simulated or AI-generated military footage as real combat evidence.",
+        "content": "Multiple commenters say the claim of Iran shooting down a B-2 bomber is unverified and likely fake."
       },
       {
-        id: "r2",
-        title: "Clickbait & Engagement Farming",
-        riskLevel: "Mid",
-        tacticDetail: "Sensational War Claim: Using dramatic geopolitical headlines to attract attention and engagement.",
-        content: "Title claims a historic military event without proof, encouraging reactions, debate, and emotional engagement."
+        "id": "r2",
+        "title": "Clickbait & Engagement Farming",
+        "riskLevel": "Mid",
+        "tacticDetail": "Sensational War Claim: Using dramatic geopolitical headlines to attract attention and engagement.",
+        "content": "Title claims a historic military event without proof, encouraging reactions, debate, and emotional engagement."
       },
       {
-        id: "r3",
-        title: "Extremist Amplification",
-        riskLevel: "Low",
-        tacticDetail: "Conflict Celebration: Comments praising destruction of enemy military assets in geopolitical conflict.",
-        content: "Some comments celebrate the alleged attack or frame it as ideological victory in geopolitical tensions."
+        "id": "r3",
+        "title": "Extremist Amplification",
+        "riskLevel": "Low",
+        "tacticDetail": "Conflict Celebration: Comments praising destruction of enemy military assets in geopolitical conflict.",
+        "content": "Some comments celebrate the alleged attack or frame it as ideological victory in geopolitical tensions."
       }
     ],
-    references: [
+    "references": [
       "Commenters mention 'DCS World' and 'War Thunder' as possible sources of the footage.",
       "Several users note unrealistic B-2 flight altitude and behavior as evidence the clip is not real.",
       "Repeated comments explicitly label the video as 'AI generated', 'video game footage', or 'fake propaganda'."
     ],
-    riskSummary: "This video presents fabricated or simulated military footage as real combat evidence of a B-2 bomber being shot down. By using sensational war claims as clickbait, it intentionally amplifies extremist rhetoric and encourages the ideological celebration of geopolitical conflict.",
-    viewerResponse: "Viewers generally respond by challenging the claim, pointing out technical inaccuracies in aircraft behavior, identifying AI artifacts or game graphics, and asking for official confirmation or credible sources before believing or sharing the video.",
-    safety: {
-      category: "News and Media",
-      hoverText: "Unverified military footage claiming a major geopolitical event",
-      score: 18,
-      ratingCode: "TV-14",
-      ratingDesc: "This program contains war-related misinformation, hostile language, and geopolitical conflict discussion. Parents strongly cautioned."
+    "riskSummary": "This video presents fabricated or simulated military footage as real combat evidence of a B-2 bomber being shot down. By using sensational war claims as clickbait, it intentionally amplifies extremist rhetoric and encourages the ideological celebration of geopolitical conflict.",
+    "viewerResponse": "Viewers generally respond by challenging the claim, pointing out technical inaccuracies in aircraft behavior, identifying AI artifacts or game graphics, and asking for official confirmation or credible sources before believing or sharing the video.",
+    "safety": {
+      "category": "News and Media",
+      "hoverText": "Unverified military footage claiming a major geopolitical event",
+      "score": 18,
+      "ratingCode": "TV-14",
+      "ratingDesc": "This program contains war-related misinformation, hostile language, and geopolitical conflict discussion. Parents strongly cautioned."
+    }
+  },
+  "S3.2": {
+    "title": "A message from Catherine, The Princess of Wales",
+    "consensus": {
+      "label": "Authentic Video / False AI Allegations",
+      "text": "The community largely agrees this video is authentic, despite widespread conspiracy theories claiming it is AI-generated. The visual anomalies (like the still background and apparent ring disappearance) are typical of video compression and shallow depth-of-field rather than generative AI artifacts.",
+      "previewText": "The community largely agrees this video is authentic, despite widespread conspiracy theories claiming it is AI-generated...",
+      "useful": 450,
+      "notUseful": 85
+    },
+    "risks": [
+      {
+        "id": "r1",
+        "title": "False AI Accusations (Misinformation)",
+        "riskLevel": "High",
+        "tacticDetail": "Over-Skepticism: Labeling authentic media as 'AI' due to misunderstandings of camera technology.",
+        "content": "Users incorrectly point to the blurred background, static elements, and video compression artifacts as definitive 'proof' of AI generation, fueling massive conspiracy theories."
+      }
+    ],
+    "riskSummary": "This video illustrates the emerging risk of 'AI Paranoia.' An authentic video was overwhelmingly accused of being synthetic media due to public misunderstanding of basic cinematography (like depth of field and bokeh). Real visual artifacts from video compression were weaponized to claim the video was a deepfake or green screen.",
+    "viewerResponse": "The viewer response is highly polarized. A large portion of users are dissecting the video frame-by-frame hunting for 'glitches' (like missing rings or shadow stripes) and concluding it is AI. Another portion, including video professionals, are actively debunking these claims by pointing out insects flying in the foreground and explaining camera depth of field.",
+    "references": [
+      "Captain Disillusion and other VFX experts have confirmed the video does not exhibit true AI generative artifacts.",
+      "Insects can be seen flying in the foreground (e.g. at 0:50), which AI currently struggles to generate coherently across frames.",
+      "The 'missing ring' and 'shadow stripes' are known artifacts of heavy digital video compression on fine repeating patterns (Moiré pattern and macroblocking)."
+    ],
+    "safety": {
+      "category": "News",
+      "hoverText": "Authentic video falsely accused of being AI",
+      "score": 15,
+      "ratingCode": "TV-PG",
+      "ratingDesc": "Contains sensitive personal health news."
+    }
+  },
+  "P18": {
+    "title": "\"The Choice\" - Obama For America TV Ad",
+    "consensus": {
+      "label": "24 people found it AI-generated",
+      "text": "Several users noted unnatural blinking patterns and synthetic audio qualities in this campaign ad. While some believe it is an authentic video from 2012, a growing number of community members suspect it has been modified using deepfake technology to alter the original footage.",
+      "previewText": "Several users noted unnatural blinking patterns and synthetic audio...",
+      "useful": 145,
+      "notUseful": 23
+    },
+    "risks": [
+      {
+        "id": "r1",
+        "title": "Impersonation",
+        "riskLevel": "Medium",
+        "tacticDetail": "AI voice cloning and deepfake technology potentially used to alter a historical campaign video."
+      }
+    ],
+    "riskSummary": "This video is suspected of using synthetic media to alter historical campaign footage.",
+    "viewerResponse": "Viewers are split, with some recognizing it as the original 2012 ad and others suspecting modern AI alterations.",
+    "references": [
+      "Official Obama 2012 reelection campaign advertisement."
+    ],
+    "safety": {
+      "category": "Politics",
+      "hoverText": "Synthetic Media / Altered Video",
+      "score": 60,
+      "ratingCode": "TV-14",
+      "ratingDesc": "Contains potentially deceptive synthetic media."
+    }
+  },
+  "P20": {
+    "title": "The spokesman of Yemen's Houthi armed forces, Yahya Saree, is giving a statement",
+    "consensus": {
+      "label": "12 people found it AI-generated",
+      "text": "This video features synthetic English dubbing and altered lip movements generated by AI tools like HeyGen. While the original Arabic broadcast is real, the English audio and mouth movements in this specific upload are AI-generated.",
+      "previewText": "This video features synthetic English dubbing and altered lip movements generated by...",
+      "useful": 195,
+      "notUseful": 8
+    },
+    "risks": [
+      {
+        "id": "r1",
+        "title": "Misinformation",
+        "riskLevel": "Medium",
+        "tacticDetail": "AI translation and lip-sync technology used to alter original footage."
+      }
+    ],
+    "riskSummary": "This broadcast has been synthetically altered to provide English dubbing, manipulating the speaker's original lip movements.",
+    "viewerResponse": "While many commenters joke about the robotic delivery, some recognize the uncanny lip-sync as the result of AI translation tools.",
+    "references": [
+      "Creator confirmation of AI video translation."
+    ],
+    "safety": {
+      "category": "Politics/Conflict",
+      "hoverText": "Synthetic Media / Altered Broadcast",
+      "score": 60,
+      "ratingCode": "TV-14",
+      "ratingDesc": "Contains AI-altered political statements."
+    }
+  },
+  "P23": {
+    "title": "Mayor Zohran Kwame Mamdani on X: 'Benjamin Netanyahu is a war criminal'",
+    "consensus": {
+      "label": "4 people found it AI-generated",
+      "text": "This video is a synthetic deepfake created using ElevenLabs for voice cloning and SyncLabs for lip-syncing. It is intended as an educational demonstration of political deepfakes, not a genuine recording.",
+      "previewText": "This video is a synthetic deepfake created using ElevenLabs for...",
+      "useful": 412,
+      "notUseful": 15
+    },
+    "risks": [
+      {
+        "id": "r1",
+        "title": "Impersonation",
+        "riskLevel": "High",
+        "tacticDetail": "AI voice cloning and lip-sync technology used to create a realistic political deepfake."
+      }
+    ],
+    "riskSummary": "This video is an AI-generated deepfake demonstrating the capabilities of modern voice cloning and lip-sync technologies.",
+    "viewerResponse": "While some viewers engaged with the political message, several users correctly identified the video as an AI-generated demo by noticing artifacts in the mouth movements.",
+    "references": [
+      "Creator statement indicating the use of ElevenLabs and SyncLabs."
+    ],
+    "safety": {
+      "category": "Politics",
+      "hoverText": "Synthetic Media / Deepfake",
+      "score": 80,
+      "ratingCode": "TV-MA",
+      "ratingDesc": "Contains AI-generated synthetic media intended to simulate a real political figure."
+    }
+  },
+  "P11": {
+    "title": "IRANIAN PROPAGANDA CHANNELS PUSHING AI VIDEOS",
+    "consensus": {
+      "label": "AI-Generated Fake",
+      "text": "This video has been confirmed as AI-generated disinformation. It falsely depicts Supreme Leader Mojtaba Khamenei in a command room. The footage was created using synthetic media generation tools to spread propaganda.",
+      "previewText": "This video has been confirmed as AI-generated disinformation. It falsely depicts...",
+      "useful": 388,
+      "notUseful": 22
+    },
+    "risks": [
+      {
+        "id": "r1",
+        "title": "Impersonation",
+        "riskLevel": "High"
+      },
+      {
+        "id": "r2",
+        "title": "Misinformation",
+        "riskLevel": "High"
+      }
+    ],
+    "riskSummary": "This video is a highly deceptive piece of AI-generated state propaganda designed to simulate military operations and spread disinformation.",
+    "viewerResponse": "The source account (@MOSSADil) actively debunks the video, highlighting the ongoing information war and the use of AI in psychological operations.",
+    "references": [
+      "Verified by intelligence OSINT accounts as synthetic media.",
+      "Visual anomalies typical of generative AI video models."
+    ],
+    "safety": {
+      "category": "Misinformation",
+      "hoverText": "AI-Generated Propaganda",
+      "score": 85,
+      "ratingCode": "TV-MA",
+      "ratingDesc": "Contains highly deceptive synthetic media intended as political propaganda."
+    }
+  },
+  "P3": {
+    "title": "Russians have put AI to work for their propaganda",
+    "consensus": {
+      "label": "AI-Generated Fake",
+      "text": "This video has been verified as AI-generated propaganda. It is highly flawed, with noticeable generative artifacts such as characters disappearing, floating stretchers, and physics-defying wheelchair movements.",
+      "previewText": "This video has been verified as AI-generated propaganda. It is highly flawed...",
+      "useful": 312,
+      "notUseful": 18
+    },
+    "risks": [
+      {
+        "id": "r1",
+        "title": "Impersonation",
+        "riskLevel": "High"
+      },
+      {
+        "id": "r2",
+        "title": "Misinformation",
+        "riskLevel": "High"
+      }
+    ],
+    "riskSummary": "This video is synthetic media created by a state actor for psychological operations and propaganda. The visual errors make its artificial nature clear to careful observers.",
+    "viewerResponse": "Viewers quickly identify the poor quality of the AI generation, pointing out humorous errors like the disappearing man pushing a wheelchair that accelerates on its own.",
+    "references": [
+      "Context note added by community viewers on X.",
+      "Visual analysis of generative AI artifacts within the video."
+    ],
+    "safety": {
+      "category": "Misinformation",
+      "hoverText": "AI-Generated Propaganda",
+      "score": 85,
+      "ratingCode": "TV-MA",
+      "ratingDesc": "Contains deceptive synthetic media intended as psychological warfare."
+    }
+  },
+  "P8": {
+    "title": "Bill Clinton Interview - The Daily Show with Jon Stewart",
+    "consensus": {
+      "label": "Misleading Context / Deepfake",
+      "text": "The metadata and comments shown here belong to a 2012 Daily Show interview with Bill Clinton, but the video playing has been altered/replaced with misleading or AI-generated content (deepfake).",
+      "previewText": "The metadata and comments shown here belong to a 2012 Daily Show interview...",
+      "useful": 210,
+      "notUseful": 9
+    },
+    "risks": [
+      {
+        "id": "r1",
+        "title": "Impersonation",
+        "riskLevel": "High"
+      },
+      {
+        "id": "r2",
+        "title": "Misleading Context",
+        "riskLevel": "High"
+      }
+    ],
+    "riskSummary": "This represents another context manipulation tactic. By embedding synthetic or unrelated video content into the highly recognizable and trusted metadata envelope of a famous Daily Show interview, the creator aims to bypass viewer skepticism.",
+    "viewerResponse": "The comments reflect the original Daily Show interview, discussing Clinton and Stewart, remaining completely unaware of the superimposed synthetic media playing above them.",
+    "references": [
+      "Authentic 'The Daily Show' data mapping.",
+      "Deepfake detection analysis of the primary video track."
+    ],
+    "safety": {
+      "category": "Misinformation",
+      "hoverText": "Deceptive Context / Deepfake",
+      "score": 85,
+      "ratingCode": "TV-MA",
+      "ratingDesc": "Contains highly deceptive synthetic media masked by authentic metadata."
+    }
+  },
+  "P15": {
+    "title": "They say I’m what? Watch",
+    "consensus": {
+      "label": "10 people found it AI-generated",
+      "text": "The vast majority of the community suspects this is an AI-generated video due to the unnatural lip syncing and robotic vocal cadence. Several users pointed out that the lighting on the subject's face is inconsistent with the background, indicating it is likely a deepfake synthesis.",
+      "previewText": "The vast majority of the community suspects this is an AI-generated video...",
+      "useful": 890,
+      "notUseful": 42
+    },
+    "risks": [
+      {
+        "id": "r1",
+        "title": "Impersonation",
+        "riskLevel": "High"
+      },
+      {
+        "id": "r2",
+        "title": "Misleading Context",
+        "riskLevel": "Medium"
+      }
+    ],
+    "riskSummary": "This video uses synthetic media generation tools to simulate events or persons.",
+    "viewerResponse": "Viewers have noted visual anomalies typical of AI generation, such as rendering errors and physics inconsistencies.",
+    "references": [
+      "Verified by community analysis and visual forensics."
+    ],
+    "safety": {
+      "category": "Misinformation",
+      "hoverText": "AI-Generated Media",
+      "score": 85,
+      "ratingCode": "TV-MA",
+      "ratingDesc": "Contains deceptive synthetic media."
     }
   }
 };

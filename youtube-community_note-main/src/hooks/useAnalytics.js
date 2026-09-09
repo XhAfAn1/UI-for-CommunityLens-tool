@@ -3,6 +3,13 @@ import { useLocation } from 'react-router-dom';
 import { db } from '../firebase';
 import { doc, setDoc, increment } from 'firebase/firestore';
 
+// When running inside an iframe, document.visibilityState is unreliable
+// (many survey platforms keep iframes marked as 'hidden' permanently at load time).
+// Detect iframe context once at module level.
+const IS_IN_IFRAME = (() => {
+  try { return window.self !== window.top; } catch { return true; }
+})();
+
 // --- Analytics Hook ---
 const useAnalytics = (videoId, isModalOpen = false) => {
   const location = useLocation();
@@ -11,7 +18,7 @@ const useAnalytics = (videoId, isModalOpen = false) => {
   let pid = null;
   for (const [key, value] of params.entries()) {
     const lowerKey = key.toLowerCase();
-    if (lowerKey === 'prolific_pid' || lowerKey === 'prolofic_pid' || lowerKey === 'uid') {
+    if (lowerKey === 'prolific_pid' || lowerKey === 'prolofic_pid' || lowerKey === 'prolific_uid' || lowerKey === 'uid') {
       pid = value;
       break;
     }
@@ -40,7 +47,16 @@ const useAnalytics = (videoId, isModalOpen = false) => {
   const pausedHovers = React.useRef(null);
   const isModalOpenRef = React.useRef(isModalOpen);
   const lastSavedDataStr = React.useRef(null);
+  const clickSaveTimer = React.useRef(null);  // debounce timer for post-click saves
+  const scrollSaveTimer = React.useRef(null); // debounce timer for post-scroll saves
   
+  // Tracks effective visibility — starts as true in iframe (survey platforms may keep
+  // iframes hidden at load), but gets correctly updated on real tab switches.
+  const effectivelyVisible = React.useRef(
+    IS_IN_IFRAME ? true : document.visibilityState !== 'hidden'
+  );
+  const isPageVisible = () => effectivelyVisible.current;
+
   // Track start time for offset calculations
   const sessionStartTimeMs = React.useRef(Date.now());
   
@@ -48,15 +64,22 @@ const useAnalytics = (videoId, isModalOpen = false) => {
   const totalActiveTimeMs = React.useRef(0);
   const lastActiveTickMs = React.useRef(Date.now());
   
+
   // Track scroll speed
   const totalScrollPixels = React.useRef(0);
   const lastScrollPos = React.useRef(0);
 
   const saveToFirebase = React.useCallback(async (forceSave = false) => {
-    if (!pid || !videoId) return;
+    console.log(`[Save] Called. forceSave=${forceSave} | pid=${pid} | videoId=${videoId} | effectivelyVisible=${effectivelyVisible.current} | isPageVisible()=${isPageVisible()}`);
+    if (!pid || !videoId) {
+      console.warn('[Save] BLOCKED: pid or videoId missing.');
+      return;
+    }
 
-    // Prevent background interval from spamming Firebase when the tab is hidden!
-    if (document.visibilityState === 'hidden' && forceSave !== true) return;
+    if (!isPageVisible() && forceSave !== true) {
+      console.warn('[Save] BLOCKED: page not visible and not a force save.');
+      return;
+    }
 
     const KEY_MAPPING = {
       'training-video': 'video',
@@ -93,7 +116,7 @@ const useAnalytics = (videoId, isModalOpen = false) => {
     });
 
     let currentTotalActiveMs = totalActiveTimeMs.current;
-    if (document.visibilityState === 'visible' && !isModalOpenRef.current && pausedIntersections.current === null) {
+    if (isPageVisible()) {
       if (lastActiveTickMs.current) {
         currentTotalActiveMs += (now - lastActiveTickMs.current);
       }
@@ -101,23 +124,28 @@ const useAnalytics = (videoId, isModalOpen = false) => {
     const activeSecs = Math.max(1, currentTotalActiveMs / 1000);
     const avgScroll = Math.round(totalScrollPixels.current / activeSecs);
 
+    console.log(`[Save] totalActiveMs=${Math.round(currentTotalActiveMs)} | activeSecs=${activeSecs.toFixed(1)} | scrollPx=${totalScrollPixels.current}`);
+    console.log('[Save] Component data snapshot:', JSON.stringify(finalData, null, 2));
+
     const payloadStr = JSON.stringify({ analytics: finalData, totalActiveSessionTimeSec: Math.round(activeSecs), averageScrollSpeedPxPerSec: avgScroll });
     if (!forceSave && payloadStr === lastSavedDataStr.current) {
-      return; // Skip write if data is exactly the same (dirty check)
+      console.log('[Save] SKIPPED: data unchanged since last save (dirty check).');
+      return;
     }
 
     try {
+      console.log('[Save] Writing to Firebase path: users analytical data /', pid, '/ videos /', videoId);
       const docRef = doc(db, 'users analytical data', pid, 'videos', videoId);
-      
       await setDoc(docRef, { 
         analytics: finalData,
         totalActiveSessionTimeSec: Math.round(activeSecs),
         averageScrollSpeedPxPerSec: Math.round(totalScrollPixels.current / activeSecs),
         writeCount: increment(1)
       }, { merge: true });
-      console.log("Analytics saved successfully:", finalData);
+      lastSavedDataStr.current = payloadStr;
+      console.log('[Save] SUCCESS: Firebase write complete.');
     } catch (error) {
-      console.error("Error saving analytics:", error);
+      console.error('[Save] FIREBASE ERROR:', error);
     }
   }, [pid, videoId]);
 
@@ -144,18 +172,13 @@ const useAnalytics = (videoId, isModalOpen = false) => {
         activeHovers.current[id] = null;
       }
     });
-    
-    totalActiveTimeMs.current += (now - lastActiveTickMs.current);
-    lastActiveTickMs.current = now;
 
     saveToFirebase(true); // Force a save to record the paused state
   }, [saveToFirebase]);
 
   const resumeTracking = React.useCallback(() => {
     if (pausedIntersections.current === null) return; // Already running
-    if (document.visibilityState === 'hidden' || isModalOpenRef.current) return; // Cannot resume if still hidden/blocked
-    
-    lastActiveTickMs.current = Date.now();
+    if (!isPageVisible() || isModalOpenRef.current) return; // Cannot resume if still hidden/blocked
     
     if (pausedIntersections.current) {
       Object.keys(pausedIntersections.current).forEach(id => {
@@ -194,11 +217,11 @@ const useAnalytics = (videoId, isModalOpen = false) => {
   React.useEffect(() => {
     if (!pid || !videoId) return;
 
-    // Immediately trigger an initial save so 0-value fields appear in Firebase right away
-    saveToFirebase();
+    // Removed: initial save on mount (only 0s data, causing confusion with 1s floor)
+    console.log(`[Mount] Hook active. IS_IN_IFRAME=${IS_IN_IFRAME} | effectivelyVisible=${effectivelyVisible.current} | visibilityState=${document.visibilityState} | pid=${pid} | videoId=${videoId}`);
 
     const observer = new IntersectionObserver((entries) => {
-      if (isModalOpenRef.current || document.visibilityState === 'hidden') return;
+      if (isModalOpenRef.current || !isPageVisible()) return;
 
       entries.forEach(entry => {
         const id = entry.target.id;
@@ -287,6 +310,12 @@ const useAnalytics = (videoId, isModalOpen = false) => {
         }
         target = target.parentNode;
       }
+      // Debounced save 2s after last click
+      clearTimeout(clickSaveTimer.current);
+      clickSaveTimer.current = setTimeout(() => {
+        console.log('[Click] Debounce timer fired — triggering save after click.');
+        saveToFirebase(false);
+      }, 2000);
     };
 
     // Special handler for cross-origin iframe clicks (like YouTube video)
@@ -313,6 +342,13 @@ const useAnalytics = (videoId, isModalOpen = false) => {
       const currentPos = e.target.scrollTop;
       totalScrollPixels.current += Math.abs(currentPos - lastScrollPos.current);
       lastScrollPos.current = currentPos;
+
+      // Debounced save 2s after user stops scrolling
+      clearTimeout(scrollSaveTimer.current);
+      scrollSaveTimer.current = setTimeout(() => {
+        console.log('[Scroll] Debounce timer fired — triggering save after scroll.');
+        saveToFirebase(false);
+      }, 2000);
     };
 
     const attachListeners = () => {
@@ -336,7 +372,7 @@ const useAnalytics = (videoId, isModalOpen = false) => {
       });
     };
 
-    // Attach initially after a brief timeout to let DOM render
+    // Attach quickly so early interactions aren't missed
     const attachTimeout = setTimeout(() => {
       const mainEl = document.getElementById('main-content');
       if (mainEl) {
@@ -344,7 +380,7 @@ const useAnalytics = (videoId, isModalOpen = false) => {
         mainEl.addEventListener('scroll', handleScroll, { passive: true });
       }
       attachListeners();
-    }, 500);
+    }, 100);
 
     // Watch for DOM changes (like modal appearing) to re-attach listeners
     const mutObserver = new MutationObserver(() => {
@@ -355,22 +391,18 @@ const useAnalytics = (videoId, isModalOpen = false) => {
     document.addEventListener('click', handleClick, true);
     window.addEventListener('blur', handleBlur);
 
-    const intervalId = setInterval(() => saveToFirebase(false), 60000);
+    const intervalId = setInterval(() => {
+      console.log('[Interval] 30s tick — attempting save.');
+      saveToFirebase(false);
+    }, 30000);
 
-    const handleVisibilityChange = () => {
-      if (document.visibilityState === 'hidden') {
-        pauseTracking();
-      } else {
-        resumeTracking();
-      }
-    };
-    document.addEventListener('visibilitychange', handleVisibilityChange);
 
     return () => {
       clearTimeout(attachTimeout);
+      clearTimeout(clickSaveTimer.current);
+      clearTimeout(scrollSaveTimer.current);
       clearInterval(intervalId);
       mutObserver.disconnect();
-      document.removeEventListener('visibilitychange', handleVisibilityChange);
       document.removeEventListener('click', handleClick, true);
       window.removeEventListener('blur', handleBlur);
       
@@ -395,7 +427,8 @@ const useAnalytics = (videoId, isModalOpen = false) => {
           delete el.dataset.analyticsAttached;
         }
       });
-      saveToFirebase(true); // Final save on unmount
+      console.log('[Unmount] Component unmounting — final save.');
+      saveToFirebase(true);
     };
   }, [pid, videoId, saveToFirebase]);
 };
