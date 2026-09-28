@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { db } from '../firebase';
-import { collectionGroup, getDocs } from 'firebase/firestore';
-import { ChevronDown, ChevronUp, Clock, Activity, User, Youtube, Download, BarChart2, Radar, MousePointer, Eye } from 'lucide-react';
+import { collectionGroup, getDocs, doc, deleteDoc } from 'firebase/firestore';
+import { ChevronDown, ChevronUp, Clock, Activity, User, Youtube, Download, BarChart2, Radar, MousePointer, Eye, Trash2, AlertTriangle } from 'lucide-react';
 import * as XLSX from 'xlsx';
 import {
   BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer,
@@ -64,14 +64,31 @@ const CustomTooltip = ({ active, payload, label }) => {
 const computeAggregated = (data) => {
   const componentTotals = {};
   const componentCounts = {};
+  const contentTotals = {};
   const sessionPoints = [];
 
   Object.entries(data).forEach(([pid, videos]) => {
     Object.entries(videos).forEach(([videoId, videoData]) => {
+      const displayVideoId = videoId.replace('video', 'V');
+      
+      // Initialize content totals
+      if (!contentTotals[displayVideoId]) {
+        contentTotals[displayVideoId] = {
+          sessions: 0,
+          totalSessionTime: 0,
+          totalScrollSpeed: 0,
+          totalClicks: 0
+        };
+      }
+      
+      contentTotals[displayVideoId].sessions += 1;
+      contentTotals[displayVideoId].totalSessionTime += videoData.totalActiveSessionTimeSec || 0;
+      contentTotals[displayVideoId].totalScrollSpeed += videoData.averageScrollSpeedPxPerSec || 0;
+
       // Session scatter
       sessionPoints.push({
         user: pid.slice(0, 6) + '…',
-        video: videoId,
+        video: displayVideoId,
         sessionTime: videoData.totalActiveSessionTimeSec || 0,
         scrollSpeed: videoData.averageScrollSpeedPxPerSec || 0,
       });
@@ -88,6 +105,8 @@ const computeAggregated = (data) => {
         componentTotals[displayName].clicks += metrics.clicks || 0;
         componentTotals[displayName].revisits += metrics.revisitCount || 0;
         componentCounts[displayName]++;
+        
+        contentTotals[displayVideoId].totalClicks += metrics.clicks || 0;
       });
     });
   });
@@ -115,7 +134,16 @@ const computeAggregated = (data) => {
     'Revisits': parseFloat((componentTotals[name].revisits / maxRevisits * 100).toFixed(1)),
   }));
 
-  return { avgData, radarData, sessionPoints };
+  const contentKeys = Object.keys(contentTotals);
+  const contentData = contentKeys.map(vid => ({
+    name: vid,
+    'Total Viewers': contentTotals[vid].sessions,
+    'Avg Session Time (s)': parseFloat((contentTotals[vid].totalSessionTime / (contentTotals[vid].sessions || 1)).toFixed(1)),
+    'Total Clicks': contentTotals[vid].totalClicks,
+    'Avg Scroll Speed': parseFloat((contentTotals[vid].totalScrollSpeed / (contentTotals[vid].sessions || 1)).toFixed(1))
+  })).sort((a, b) => b['Total Viewers'] - a['Total Viewers']);
+
+  return { avgData, radarData, sessionPoints, contentData };
 };
 
 // ─── Chart Section Wrapper ────────────────────────────────────────────────────
@@ -139,6 +167,8 @@ const AnalysisResultPage = () => {
   const [expandedUsers, setExpandedUsers] = useState({});
   const [expandedVideos, setExpandedVideos] = useState({});
   const [activeTab, setActiveTab] = useState('overview');
+  const [deleteTarget, setDeleteTarget] = useState(null);
+  const [isDeleting, setIsDeleting] = useState(false);
 
   useEffect(() => {
     const fetchData = async () => {
@@ -168,6 +198,54 @@ const AnalysisResultPage = () => {
   const toggleVideo = (pid, videoId) => {
     const key = `${pid}-${videoId}`;
     setExpandedVideos(prev => ({ ...prev, [key]: !prev[key] }));
+  };
+
+  const confirmDelete = (type, id, e) => {
+    if (e) e.stopPropagation();
+    setDeleteTarget({ type, id });
+  };
+
+  const cancelDelete = () => {
+    setDeleteTarget(null);
+  };
+
+  const executeDelete = async () => {
+    if (!deleteTarget) return;
+    setIsDeleting(true);
+    try {
+      const { type, id } = deleteTarget;
+      
+      if (type === 'user') {
+        const pid = id;
+        const videoIds = Object.keys(data[pid] || {});
+        for (const vId of videoIds) {
+          await deleteDoc(doc(db, 'users', pid, 'videos', vId));
+        }
+        const newData = { ...data };
+        delete newData[pid];
+        setData(newData);
+      } else if (type === 'content') {
+        const videoId = id;
+        const newData = { ...data };
+        for (const pid of Object.keys(newData)) {
+          if (newData[pid][videoId]) {
+            await deleteDoc(doc(db, 'users', pid, 'videos', videoId));
+            delete newData[pid][videoId];
+            if (Object.keys(newData[pid]).length === 0) {
+              delete newData[pid];
+            }
+          }
+        }
+        setData(newData);
+      }
+      
+      setDeleteTarget(null);
+    } catch (err) {
+      console.error("Error deleting data:", err);
+      alert("Failed to delete data. Check console for details.");
+    } finally {
+      setIsDeleting(false);
+    }
   };
 
   const exportToExcel = () => {
@@ -205,6 +283,87 @@ const AnalysisResultPage = () => {
     XLSX.writeFile(wb, "Analytics_Export.xlsx");
   };
 
+  const exportContentWiseToExcel = () => {
+    if (!data) return;
+    
+    // Group data by content
+    const grouped = {};
+    Object.entries(data).forEach(([pid, videos]) => {
+      Object.entries(videos).forEach(([videoId, videoData]) => {
+        if (!grouped[videoId]) grouped[videoId] = {};
+        grouped[videoId][pid] = videoData;
+      });
+    });
+
+    const contentRows = [];
+
+    Object.keys(grouped).forEach(videoId => {
+      const videoUsers = grouped[videoId];
+      const userIdsForVideo = Object.keys(videoUsers);
+      
+      const row = {
+        "Video ID": videoId,
+        "Total Viewers": userIdsForVideo.length,
+        "Total Writes": 0,
+        "Total Active Session Time (s)": 0,
+        "Average Scroll Speed (px/s)": 0
+      };
+
+      const componentStats = {};
+
+      userIdsForVideo.forEach(pid => {
+        const videoData = videoUsers[pid];
+        row["Total Writes"] += (videoData.writeCount || 0);
+        row["Total Active Session Time (s)"] += (videoData.totalActiveSessionTimeSec || 0);
+        row["Average Scroll Speed (px/s)"] += (videoData.averageScrollSpeedPxPerSec || 0);
+
+        if (videoData.analytics) {
+          Object.entries(videoData.analytics).forEach(([compName, metrics]) => {
+            if (!componentStats[compName]) {
+              componentStats[compName] = { viewTimeSec: 0, hoverTimeSec: 0, clicks: 0, revisitCount: 0 };
+            }
+            componentStats[compName].viewTimeSec += metrics.viewTimeSec || 0;
+            componentStats[compName].hoverTimeSec += metrics.hoverTimeSec || 0;
+            componentStats[compName].clicks += metrics.clicks || 0;
+            componentStats[compName].revisitCount += metrics.revisitCount || 0;
+          });
+        }
+      });
+
+      if (userIdsForVideo.length > 0) {
+        row["Average Scroll Speed (px/s)"] = parseFloat((row["Average Scroll Speed (px/s)"] / userIdsForVideo.length).toFixed(1));
+      }
+
+      // Add component stats to the row
+      Object.entries(componentStats).forEach(([compName, metrics]) => {
+        const displayName = COMPONENT_NAME_MAPPING[compName] || compName;
+        row[`${displayName} - Total View Time (s)`] = metrics.viewTimeSec;
+        row[`${displayName} - Total Hover Time (s)`] = metrics.hoverTimeSec;
+        row[`${displayName} - Total Clicks`] = metrics.clicks;
+        row[`${displayName} - Total Revisits`] = metrics.revisitCount;
+      });
+
+      contentRows.push(row);
+    });
+
+    const wb = XLSX.utils.book_new();
+    const ws = XLSX.utils.json_to_sheet(contentRows);
+    XLSX.utils.book_append_sheet(wb, ws, "Content Wise Data");
+    XLSX.writeFile(wb, "Analytics_ContentWise_Export.xlsx");
+  };
+
+  const contentGroupedData = React.useMemo(() => {
+    if (!data) return {};
+    const grouped = {};
+    Object.entries(data).forEach(([pid, videos]) => {
+      Object.entries(videos).forEach(([videoId, videoData]) => {
+        if (!grouped[videoId]) grouped[videoId] = {};
+        grouped[videoId][pid] = videoData;
+      });
+    });
+    return grouped;
+  }, [data]);
+
   if (loading) {
     return (
       <div className="min-h-screen bg-[#f9f9f9] flex items-center justify-center">
@@ -233,7 +392,7 @@ const AnalysisResultPage = () => {
         sum + Object.values(data[pid]).reduce((s, v) => s + (v.totalActiveSessionTimeSec || 0), 0), 0) / totalSessions).toFixed(1)
     : 0;
 
-  const { avgData, radarData, sessionPoints } = userIds.length > 0 ? computeAggregated(data) : { avgData: [], radarData: [], sessionPoints: [] };
+  const { avgData, radarData, sessionPoints, contentData } = userIds.length > 0 ? computeAggregated(data) : { avgData: [], radarData: [], sessionPoints: [], contentData: [] };
 
   return (
     <div className="min-h-screen bg-[#f9f9f9] text-[#0f0f0f] font-sans">
@@ -250,7 +409,7 @@ const AnalysisResultPage = () => {
           <div className="flex flex-wrap gap-2 items-center">
             {/* Tabs */}
             <div className="flex gap-1 bg-gray-100 rounded-xl p-1">
-              {[['overview', 'Overview'], ['raw', 'Raw Data']].map(([key, label]) => (
+              {[['overview', 'Overview'], ['by-user', 'By User'], ['by-content', 'By Content']].map(([key, label]) => (
                 <button
                   key={key}
                   onClick={() => setActiveTab(key)}
@@ -262,14 +421,24 @@ const AnalysisResultPage = () => {
                 </button>
               ))}
             </div>
-            <button
-              onClick={exportToExcel}
-              disabled={userIds.length === 0}
-              className="bg-[#0f0f0f] disabled:bg-gray-300 disabled:cursor-not-allowed text-white px-4 py-2 rounded-xl flex items-center justify-center gap-2 hover:bg-[#272727] transition-colors shadow-sm text-sm font-medium"
-            >
-              <Download size={16} />
-              <span className="hidden sm:inline">Export Excel</span>
-            </button>
+            <div className="flex gap-2">
+              <button
+                onClick={exportToExcel}
+                disabled={userIds.length === 0}
+                className="bg-[#0f0f0f] disabled:bg-gray-300 disabled:cursor-not-allowed text-white px-3 py-2 rounded-xl flex items-center justify-center gap-2 hover:bg-[#272727] transition-colors shadow-sm text-sm font-medium"
+              >
+                <Download size={16} />
+                <span className="hidden sm:inline">Export User-wise</span>
+              </button>
+              <button
+                onClick={exportContentWiseToExcel}
+                disabled={userIds.length === 0}
+                className="bg-[#065fd4] disabled:bg-blue-300 disabled:cursor-not-allowed text-white px-3 py-2 rounded-xl flex items-center justify-center gap-2 hover:bg-[#0550b4] transition-colors shadow-sm text-sm font-medium"
+              >
+                <Download size={16} />
+                <span className="hidden sm:inline">Export Content-wise</span>
+              </button>
+            </div>
           </div>
         </div>
       </div>
@@ -416,9 +585,60 @@ const AnalysisResultPage = () => {
                 </BarChart>
               </ResponsiveContainer>
             </ChartCard>
+
+            {/* ── Content-Wise Insights Header ────────────────────────────────────────── */}
+            <div className="pt-8 pb-2">
+              <h2 className="text-xl font-bold text-[#0f0f0f] flex items-center gap-2">
+                <Youtube size={24} className="text-[#FF0000]" />
+                Content-Wise Insights
+              </h2>
+              <p className="text-sm text-[#606060] mt-1">Aggregated engagement metrics broken down by individual videos</p>
+            </div>
+
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+              {/* Avg Session Time by Content */}
+              <ChartCard
+                title="Average Session Time by Content"
+                subtitle="How long users spent viewing each video on average"
+              >
+                <ResponsiveContainer width="100%" height={280}>
+                  <BarChart data={contentData} margin={{ top: 4, right: 20, left: 0, bottom: 40 }}>
+                    <CartesianGrid strokeDasharray="3 3" stroke="#f0f0f0" />
+                    <XAxis dataKey="name" tick={{ fontSize: 10, fill: '#606060' }} angle={-35} textAnchor="end" interval={0} />
+                    <YAxis tick={{ fontSize: 11, fill: '#606060' }} />
+                    <Tooltip content={<CustomTooltip />} />
+                    <Bar dataKey="Avg Session Time (s)" radius={[4, 4, 0, 0]}>
+                      {contentData.map((entry, index) => (
+                        <Cell key={index} fill="#065fd4" />
+                      ))}
+                    </Bar>
+                  </BarChart>
+                </ResponsiveContainer>
+              </ChartCard>
+
+              {/* Total Clicks by Content */}
+              <ChartCard
+                title="Total Interactive Clicks by Content"
+                subtitle="Overall user interactions across all UI components for each video"
+              >
+                <ResponsiveContainer width="100%" height={280}>
+                  <BarChart data={contentData} margin={{ top: 4, right: 20, left: 0, bottom: 40 }}>
+                    <CartesianGrid strokeDasharray="3 3" stroke="#f0f0f0" />
+                    <XAxis dataKey="name" tick={{ fontSize: 10, fill: '#606060' }} angle={-35} textAnchor="end" interval={0} />
+                    <YAxis tick={{ fontSize: 11, fill: '#606060' }} />
+                    <Tooltip content={<CustomTooltip />} />
+                    <Bar dataKey="Total Clicks" radius={[4, 4, 0, 0]}>
+                      {contentData.map((entry, index) => (
+                        <Cell key={index} fill="#FF6B35" />
+                      ))}
+                    </Bar>
+                  </BarChart>
+                </ResponsiveContainer>
+              </ChartCard>
+            </div>
           </>
-        ) : (
-          /* ── Raw Data Tab ──────────────────────────────────────────── */
+        ) : activeTab === 'by-user' ? (
+          /* ── By User Tab (Raw Data) ──────────────────────────────────────────── */
           <div className="space-y-4">
             {userIds.map(pid => (
               <div key={pid} className="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-sm transition-all duration-300">
@@ -437,7 +657,16 @@ const AnalysisResultPage = () => {
                       </p>
                     </div>
                   </div>
-                  {expandedUsers[pid] ? <ChevronUp className="text-[#606060]" /> : <ChevronDown className="text-[#606060]" />}
+                  <div className="flex items-center gap-3">
+                    <button 
+                      onClick={(e) => confirmDelete('user', pid, e)}
+                      className="p-2 text-red-500 hover:bg-red-50 rounded-lg transition-colors"
+                      title="Delete User Data"
+                    >
+                      <Trash2 size={18} />
+                    </button>
+                    {expandedUsers[pid] ? <ChevronUp className="text-[#606060]" /> : <ChevronDown className="text-[#606060]" />}
+                  </div>
                 </button>
 
                 {expandedUsers[pid] && (
@@ -519,8 +748,242 @@ const AnalysisResultPage = () => {
               </div>
             ))}
           </div>
+        ) : (
+          /* ── By Content Tab ──────────────────────────────────────────── */
+          <div className="space-y-4">
+            {Object.keys(contentGroupedData).sort().map(videoId => {
+              const videoUsers = contentGroupedData[videoId];
+              const userIdsForVideo = Object.keys(videoUsers);
+              const totalWrites = userIdsForVideo.reduce((sum, pid) => sum + (videoUsers[pid].writeCount || 0), 0);
+              
+              let aggActiveSession = 0;
+              let aggScrollSpeed = 0;
+              const componentStats = {};
+
+              userIdsForVideo.forEach(pid => {
+                const videoData = videoUsers[pid];
+                aggActiveSession += videoData.totalActiveSessionTimeSec || 0;
+                aggScrollSpeed += videoData.averageScrollSpeedPxPerSec || 0;
+
+                if (videoData.analytics) {
+                  Object.entries(videoData.analytics).forEach(([compName, metrics]) => {
+                    if (!componentStats[compName]) {
+                      componentStats[compName] = { viewTimeSec: 0, hoverTimeSec: 0, clicks: 0, revisitCount: 0 };
+                    }
+                    componentStats[compName].viewTimeSec += metrics.viewTimeSec || 0;
+                    componentStats[compName].hoverTimeSec += metrics.hoverTimeSec || 0;
+                    componentStats[compName].clicks += metrics.clicks || 0;
+                    componentStats[compName].revisitCount += metrics.revisitCount || 0;
+                  });
+                }
+              });
+              
+              const avgScroll = userIdsForVideo.length > 0 ? (aggScrollSpeed / userIdsForVideo.length).toFixed(1) : 0;
+
+              return (
+                <div key={videoId} className="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-sm transition-all duration-300">
+                  <button
+                    onClick={() => toggleVideo('content-tab', videoId)}
+                    className="w-full flex items-center justify-between p-5 hover:bg-gray-50 transition-colors text-left"
+                  >
+                    <div className="flex items-center gap-4">
+                      <div className="w-10 h-10 rounded-full bg-[#FF0000] text-white flex items-center justify-center font-bold shadow-sm text-sm">
+                        {videoId.replace('video', 'V')}
+                      </div>
+                      <div>
+                        <h2 className="text-base font-bold text-[#0f0f0f]">{videoId}</h2>
+                        <p className="text-sm text-[#606060] mt-0.5">
+                          {userIdsForVideo.length} unique viewers
+                          <span className="mx-2">•</span>
+                          {totalWrites} writes
+                        </p>
+                      </div>
+                    </div>
+                    <div className="flex items-center gap-3">
+                      <button 
+                        onClick={(e) => confirmDelete('content', videoId, e)}
+                        className="p-2 text-red-500 hover:bg-red-50 rounded-lg transition-colors"
+                        title="Delete Content Data"
+                      >
+                        <Trash2 size={18} />
+                      </button>
+                      {expandedVideos[`content-tab-${videoId}`] ? <ChevronUp className="text-[#606060]" /> : <ChevronDown className="text-[#606060]" />}
+                    </div>
+                  </button>
+
+                  {expandedVideos[`content-tab-${videoId}`] && (
+                    <div className="p-5 border-t border-gray-200 bg-gray-50/50">
+                      
+                      {/* Overall Video Stats */}
+                      <div className="mb-4 grid grid-cols-2 md:grid-cols-4 gap-3">
+                        <div className="bg-white p-3 rounded-lg border border-gray-200 shadow-sm text-center">
+                          <p className="text-xs text-[#606060] font-medium uppercase">Total Active Time</p>
+                          <p className="text-lg font-bold text-[#065fd4] mt-1">{aggActiveSession.toFixed(1)}s</p>
+                        </div>
+                        <div className="bg-white p-3 rounded-lg border border-gray-200 shadow-sm text-center">
+                          <p className="text-xs text-[#606060] font-medium uppercase">Avg Scroll Speed</p>
+                          <p className="text-lg font-bold text-[#0f0f0f] mt-1">{avgScroll} px/s</p>
+                        </div>
+                      </div>
+
+                      {/* Component-wise Aggregation Table */}
+                      <div className="mb-6 p-4 border border-gray-200 rounded-xl overflow-x-auto bg-white shadow-sm">
+                        <h4 className="text-sm font-bold text-[#0f0f0f] mb-3 flex items-center gap-2">
+                          <BarChart2 size={16} className="text-[#FF0000]" />
+                          Aggregated Component Stats
+                        </h4>
+                        <table className="w-full text-sm text-left">
+                          <thead className="text-xs text-[#606060] border-b border-gray-200">
+                            <tr>
+                              <th className="px-4 py-2 font-medium">Component</th>
+                              <th className="px-4 py-2 font-medium">Total View Time</th>
+                              <th className="px-4 py-2 font-medium">Total Hover Time</th>
+                              <th className="px-4 py-2 font-medium">Total Clicks</th>
+                              <th className="px-4 py-2 font-medium">Total Revisits</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            {Object.entries(componentStats).map(([compName, metrics], idx) => {
+                              const displayName = COMPONENT_NAME_MAPPING[compName] || compName;
+                              return (
+                                <tr key={compName} className={`border-b border-gray-100 ${idx % 2 === 0 ? 'bg-gray-50/50' : 'bg-transparent'}`}>
+                                  <td className="px-4 py-2 font-medium text-[#0f0f0f]">{displayName}</td>
+                                  <td className="px-4 py-2 text-[#606060]">{metrics.viewTimeSec.toFixed(1)}s</td>
+                                  <td className="px-4 py-2 text-[#606060]">{metrics.hoverTimeSec.toFixed(1)}s</td>
+                                  <td className="px-4 py-2">
+                                    <span className={`inline-flex items-center justify-center px-2 py-0.5 rounded text-xs font-medium ${metrics.clicks > 0 ? 'bg-[#065fd4]/10 text-[#065fd4]' : 'text-[#606060]'}`}>
+                                      {metrics.clicks}
+                                    </span>
+                                  </td>
+                                  <td className="px-4 py-2 text-[#606060]">{metrics.revisitCount}</td>
+                                </tr>
+                              );
+                            })}
+                          </tbody>
+                        </table>
+                      </div>
+
+                      <div className="space-y-4">
+                        {userIdsForVideo.map(pid => {
+                          const videoData = videoUsers[pid];
+                          const isUserExpanded = expandedUsers[`${videoId}-${pid}`];
+                          return (
+                            <div key={pid} className="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-sm">
+                              <button
+                                onClick={() => toggleUser(`${videoId}-${pid}`)}
+                                className="w-full flex flex-col md:flex-row md:items-center justify-between p-4 hover:bg-gray-50 transition-colors text-left gap-4"
+                              >
+                                <div className="flex items-center gap-3">
+                                  <div className="bg-gray-100 p-2 rounded-full text-[#606060]"><User size={16} /></div>
+                                  <div>
+                                    <h3 className="font-medium text-[#0f0f0f]">{pid}</h3>
+                                  </div>
+                                </div>
+                                <div className="flex flex-wrap gap-3 items-center">
+                                  <div className="flex items-center gap-1.5 bg-[#f9f9f9] px-3 py-1.5 rounded-lg border border-gray-200">
+                                    <Clock size={14} className="text-[#606060]" />
+                                    <span className="text-sm font-medium text-[#0f0f0f]">{videoData.totalActiveSessionTimeSec || 0}s Active</span>
+                                  </div>
+                                  <div className="flex items-center gap-1.5 bg-[#f9f9f9] px-3 py-1.5 rounded-lg border border-gray-200">
+                                    <Activity size={14} className="text-[#606060]" />
+                                    <span className="text-sm font-medium text-[#0f0f0f]">{videoData.averageScrollSpeedPxPerSec || 0} px/s</span>
+                                  </div>
+                                  {isUserExpanded ? <ChevronUp size={20} className="text-[#606060] ml-2" /> : <ChevronDown size={20} className="text-[#606060] ml-2" />}
+                                </div>
+                              </button>
+
+                              {isUserExpanded && videoData.analytics && (
+                                <div className="p-4 border-t border-gray-200 overflow-x-auto bg-white">
+                                  <table className="w-full text-sm text-left">
+                                    <thead className="text-xs text-[#606060] border-b border-gray-200">
+                                      <tr>
+                                        <th className="px-4 py-3 font-medium">Component</th>
+                                        <th className="px-4 py-3 font-medium">View Time</th>
+                                        <th className="px-4 py-3 font-medium">Hover Time</th>
+                                        <th className="px-4 py-3 font-medium">Clicks</th>
+                                        <th className="px-4 py-3 font-medium">Revisits</th>
+                                        <th className="px-4 py-3 font-medium">First Seen</th>
+                                        <th className="px-4 py-3 font-medium">First Click</th>
+                                      </tr>
+                                    </thead>
+                                    <tbody>
+                                      {Object.entries(videoData.analytics).map(([compName, metrics], idx) => {
+                                        const displayName = COMPONENT_NAME_MAPPING[compName] || compName;
+                                        return (
+                                          <tr key={compName} className={`border-b border-gray-100 ${idx % 2 === 0 ? 'bg-gray-50/50' : 'bg-transparent'}`}>
+                                            <td className="px-4 py-3 font-medium text-[#0f0f0f]">{displayName}</td>
+                                            <td className="px-4 py-3 text-[#606060]">{metrics.viewTimeSec}s</td>
+                                            <td className="px-4 py-3 text-[#606060]">{metrics.hoverTimeSec}s</td>
+                                            <td className="px-4 py-3">
+                                              <span className={`inline-flex items-center justify-center px-2 py-0.5 rounded text-xs font-medium ${metrics.clicks > 0 ? 'bg-[#065fd4]/10 text-[#065fd4]' : 'text-[#606060]'}`}>
+                                                {metrics.clicks}
+                                              </span>
+                                            </td>
+                                            <td className="px-4 py-3 text-[#606060]">{metrics.revisitCount}</td>
+                                            <td className="px-4 py-3 text-[#606060]">{metrics.firstSeenTimeSec !== null ? `${metrics.firstSeenTimeSec}s` : '-'}</td>
+                                            <td className="px-4 py-3 text-[#606060]">{metrics.firstClickTimeSec !== null ? `${metrics.firstClickTimeSec}s` : '-'}</td>
+                                          </tr>
+                                        );
+                                      })}
+                                    </tbody>
+                                  </table>
+                                </div>
+                              )}
+                            </div>
+                          );
+                        })}
+                      </div>
+                    </div>
+                  )}
+                </div>
+              );
+            })}
+          </div>
         )}
       </div>
+      {/* ── Delete Confirmation Modal ────────────────────────────────────── */}
+      {deleteTarget && (
+        <div className="fixed inset-0 z-[100] flex items-center justify-center bg-black/60 backdrop-blur-sm p-4">
+          <div className="bg-white rounded-2xl shadow-2xl max-w-md w-full overflow-hidden animate-in fade-in zoom-in-95 duration-200">
+            <div className="p-6">
+              <div className="flex items-center justify-center w-12 h-12 bg-red-100 rounded-full mb-4 mx-auto">
+                <AlertTriangle className="text-red-600" size={24} />
+              </div>
+              <h3 className="text-xl font-bold text-center text-[#0f0f0f] mb-2">Confirm Deletion</h3>
+              <p className="text-center text-[#606060] mb-6">
+                Are you sure you want to permanently delete all analytical data for{' '}
+                <span className="font-bold text-[#0f0f0f]">
+                  {deleteTarget.type === 'user' ? `User ${deleteTarget.id}` : `Video ${deleteTarget.id}`}
+                </span>
+                ? This action cannot be undone and will permanently remove records from the database.
+              </p>
+              <div className="flex gap-3">
+                <button
+                  onClick={cancelDelete}
+                  disabled={isDeleting}
+                  className="flex-1 py-2.5 rounded-xl border border-gray-300 font-semibold text-[#0f0f0f] hover:bg-gray-50 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+                >
+                  Cancel
+                </button>
+                <button
+                  onClick={executeDelete}
+                  disabled={isDeleting}
+                  className="flex-1 py-2.5 rounded-xl bg-red-600 font-semibold text-white hover:bg-red-700 transition-colors flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed"
+                >
+                  {isDeleting ? (
+                    <>
+                      <div className="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin" />
+                      Deleting...
+                    </>
+                  ) : (
+                    "Yes, Delete"
+                  )}
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 };

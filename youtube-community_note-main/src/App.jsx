@@ -166,8 +166,9 @@ const WatchPage = ({ videos, isDarkMode, toggleTheme, currentVideoId, activeTrai
 
   // UPDATED: Dynamic comment count
   const commentCount = currentVideo.comments.length;
+  console.log("CURRENT VIDEO DATA:", currentVideo);
 
-  const platformDataContent = currentVideo.isaigenarated ? (
+  const platformDataContent = currentVideo.showPlatformIndicator ? (
     <>
       <div className="flex items-center justify-between mb-2">
         <h1 className={`text-lg font-bold ${isDarkMode ? 'text-white' : 'text-black'}`}>
@@ -207,7 +208,7 @@ const WatchPage = ({ videos, isDarkMode, toggleTheme, currentVideoId, activeTrai
           </div>
 
           {/* C2PA Button Overlay */}
-          {(["video13", "P4", "P7", "P9", "P10", "P11", "P16", "P19", "P21", "P22", "P23"].includes(currentVideo.id)) && (activeTrainingStep === undefined || activeTrainingStep >= 5) && (
+          {(currentVideo.showC2PA || ["video13", "P4", "P7", "P9", "P10", "P11", "P16", "P19", "P21", "P22", "P23"].includes(currentVideo.id)) && (
             <div className="absolute top-4 right-4 z-50">
               <button
                 id="training-c2pa-button"
@@ -233,7 +234,8 @@ const WatchPage = ({ videos, isDarkMode, toggleTheme, currentVideoId, activeTrai
         <div id="training-user-data">
           <div className="mt-3">
             <h1 className={`text-xl font-bold line-clamp-2 ${isDarkMode ? 'text-white' : 'text-black'}`}>
-              {currentVideo.hasCreatorDisclosure ? <><span className="text-red-500">[AI GENERATED]</span> </> : null}{currentVideo.title}
+              {/* Removed artificial red AI GENERATED tag as per user request */}
+              {currentVideo.title}
             </h1>
 
             <div className="flex flex-wrap items-center justify-between mt-3 gap-4">
@@ -299,16 +301,17 @@ const WatchPage = ({ videos, isDarkMode, toggleTheme, currentVideoId, activeTrai
 
             <div className={`relative ${showMore ? '' : 'max-h-20 overflow-hidden'}`}>
               <p className={`whitespace-pre-line leading-relaxed ${isDarkMode ? 'text-white/90' : 'text-black/90'}`}>
-                {currentVideo.hasCreatorDisclosure && (
+                {/* Removed artificial description disclaimer tag */}
+                {/* {(currentVideo.showCreatorDisclosure || currentVideo.hasCreatorDisclosure) && (
                   <span className="block font-bold text-red-500 mb-2">
                     Disclaimer: This video is AI-generated and makes false claims.
                   </span>
-                )}
+                )} */}
                 {currentVideo.description}
               </p>
             </div>
 
-            {currentVideo.isaigenarated && activeTrainingStep === undefined && (
+            {currentVideo.showPlatformIndicator && activeTrainingStep === undefined && (
               <div id="training-platform-data" className={`mt-4 pt-4 border-t ${isDarkMode ? 'border-zinc-700' : 'border-gray-300'}`}>
                 {platformDataContent}
               </div>
@@ -316,7 +319,7 @@ const WatchPage = ({ videos, isDarkMode, toggleTheme, currentVideoId, activeTrai
           </div>
         </div>
 
-        {currentVideo.isaigenarated && activeTrainingStep !== undefined && (
+        {currentVideo.showPlatformIndicator && activeTrainingStep !== undefined && (
           <div id="training-platform-data" className={`mt-4 rounded-xl p-3 text-sm transition-all duration-200 ${isDarkMode ? 'bg-zinc-800/50' : 'bg-gray-100'}`}>
             {platformDataContent}
           </div>
@@ -336,10 +339,10 @@ const WatchPage = ({ videos, isDarkMode, toggleTheme, currentVideoId, activeTrai
         </div>
 
         {/* Hide tool for video7 */}
-        {currentVideo.id !== "S6.1" && (
-          <div id="training-community-tool">
-            <CommunityLensUI
-              videoId={currentVideo.id}
+            {(!currentVideo.hasOwnProperty('showCommunityFlag') || currentVideo.showCommunityFlag) && currentVideo.id !== "S6.1" && (
+              <div id="training-community-tool">
+                <CommunityLensUI
+                  videoId={currentVideo.id}
               isDarkMode={isDarkMode}
               toggleTheme={toggleTheme}
               initialOpen={false} // Start collapsed for training
@@ -695,7 +698,7 @@ function AppContent() {
   const [isSurveyActive, setIsSurveyActive] = useState(false);
   // You can modify this array to show whichever mock videos you want
   // Must match the 'id' fields in VIDEO_DB
-  const fixedSurveyQueue = ['P6', 'P1', 'S2.1', 'S2.2', 'S3.1', 'S3.2', 'P9', 'S4.2', 'S5.1', 'P14', 'S5.3', 'P15', 'S6.1', 'P10', 'P4', 'P22', 'P16', 'P2', 'P3', 'P5', 'P7', 'P8', 'P11', 'P12', 'P13', 'P17', 'P18', 'P19', 'P20', 'P21', 'P23', 'P24', 'T1', 'T2', 'T3'];
+  const fixedSurveyQueue = ['C12', 'C1', 'S2.1', 'S2.2', 'S3.1', 'S3.2', 'C15', 'S4.2', 'S5.1', 'C7', 'S5.3', 'C8', 'S6.1', 'C16', 'C4', 'C23', 'C9', 'C2', 'C3', 'C11', 'C13', 'C14', 'P11', 'C5', 'C6', 'C18', 'C19', 'C20', 'C21', 'C22', 'P23', 'C10', 'T1', 'T2', 'T3', 'C17', 'C24', 'C25', 'C26', 'C27', 'C28', 'C29', 'C30', 'C31', 'C32', 'C33', 'C34', 'C35', 'C36'];
   const surveyQueue = fixedSurveyQueue;
   const setSurveyQueue = () => { };
 
@@ -828,7 +831,16 @@ function AppContent() {
 
   if (isTrainingMode) {
     const trainingVideos = INITIAL_VIDEOS.map(v =>
-      v.id === 'video13' ? { ...v, _trainingMode: true } : v
+      v.id === 'video13'
+        ? {
+            ...v,
+            _trainingMode: true,
+            showPlatformIndicator: true,
+            showCreatorDisclosure: true,
+            showCommunityFlag: true,
+            showC2PA: true
+          }
+        : v
     );
     return (
       <div className="flex h-screen bg-white p-2 md:p-4 gap-2 md:gap-4 overflow-hidden font-sans relative">

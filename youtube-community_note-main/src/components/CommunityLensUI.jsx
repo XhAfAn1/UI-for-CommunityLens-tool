@@ -120,7 +120,7 @@ const CommunityLensUI = ({ videoId, isDarkMode, toggleTheme, initialOpen = true,
               <div className="p-2 flex-1 flex flex-col">
                 <div className="flex flex-wrap items-center gap-2 mb-2">
                   <span className={`inline-block text-[10px] px-2 py-0.5 rounded-sm font-bold border uppercase ${theme.pillBg} ${theme.pillText}`}>
-                    {isAI ? 'AI-GENERATED' : 'NOT AI-GENERATED'}
+                    {!data.consensus.label.toLowerCase().includes("not ai-generated") ? 'AI-GENERATED' : 'NOT AI-GENERATED'}
                   </span>
                   <span className={`inline-block text-[10px] px-2 py-0.5 rounded-sm font-bold border tracking-wider ${theme.pillRedBg} ${theme.pillRedText}`}>
                     {data.consensus.label}
