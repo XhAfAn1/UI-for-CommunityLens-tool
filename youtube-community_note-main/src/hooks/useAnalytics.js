@@ -82,12 +82,12 @@ const useAnalytics = (videoId, isModalOpen = false) => {
     }
 
     const KEY_MAPPING = {
-      'training-video': 'video',
+      'training-video': 'Video',
       'training-user-data': 'Creator-driven indicators',
-      'training-platform-data': 'platform-provided indicators',
-      'training-community-tool': 'communitylens',
-      'training-comments': 'user comments',
-      'training-c2pa-button': 'c2pa design'
+      'training-platform-data': 'Platform indicators',
+      'training-community-tool': 'CommunityLens',
+      'training-comments': 'User Comments',
+      'training-c2pa-button': 'C2PA Design'
     };
 
     const now = Date.now();

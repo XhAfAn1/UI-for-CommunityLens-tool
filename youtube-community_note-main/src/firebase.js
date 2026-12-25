@@ -15,5 +15,6 @@ const firebaseConfig = {
 
 // Initialize Firebase
 const app = initializeApp(firebaseConfig);
-export const analytics = typeof window !== 'undefined' ? getAnalytics(app) : null;
+// Analytics throws without apiKey/appId (e.g. local dev with no .env), so only start it when configured
+export const analytics = typeof window !== 'undefined' && firebaseConfig.apiKey && firebaseConfig.appId ? getAnalytics(app) : null;
 export const db = getFirestore(app);

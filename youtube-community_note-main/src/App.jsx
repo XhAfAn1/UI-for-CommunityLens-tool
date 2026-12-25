@@ -20,6 +20,8 @@ import CustomVideoPlayer from './components/CustomVideoPlayer';
 import { INITIAL_VIDEOS } from './data/mockData';
 import useAnalytics from './hooks/useAnalytics';
 import ContentCredentialsCard from './components/ContentCredentialsCard';
+import ContentCredentialsBadge from './components/ContentCredentialsBadge';
+import { C2PA_DATABASE, GENERIC_C2PA } from './data/c2paData';
 import CommunityLensUI from './components/CommunityLensUI';
 
 
@@ -210,19 +212,14 @@ const WatchPage = ({ videos, isDarkMode, toggleTheme, currentVideoId, activeTrai
           {/* C2PA Button Overlay */}
           {(currentVideo.showC2PA || ["video13", "P4", "P7", "P9", "P10", "P11", "P16", "P19", "P21", "P22", "P23"].includes(currentVideo.id)) && (
             <div className="absolute top-4 right-4 z-50">
-              <button
+              <ContentCredentialsBadge
                 id="training-c2pa-button"
+                label={(C2PA_DATABASE[currentVideo.ytId] || GENERIC_C2PA)({}, currentVideo.ytId).type}
                 onClick={(e) => {
                   e.stopPropagation();
                   setShowC2PAModal(!showC2PAModal);
                 }}
-                className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full border transition-all hover:scale-[1.02] active:scale-95 shadow-md ${isDarkMode ? 'bg-black/60 backdrop-blur-md border-white/20 text-white hover:bg-black/80' : 'bg-white/80 backdrop-blur-md border-black/10 text-black hover:bg-white'}`}
-              >
-                <div className={`flex items-center justify-center w-4 h-4 rounded-full border font-bold text-[8px] ${isDarkMode ? 'border-white text-white' : 'border-black text-black'}`}>
-                  cr
-                </div>
-                <span className="text-xs font-bold">Content Credentials</span>
-              </button>
+              />
 
               {showC2PAModal && (
                 <ContentCredentialsCard isDarkMode={isDarkMode} onClose={() => setShowC2PAModal(false)} thumbnail={currentVideo.thumbnail} videoId={currentVideo.ytId} />
@@ -445,37 +442,37 @@ const TRAINING_STEPS = [
   {
     targetId: 'training-video',
     title: 'YouTube Video Layout',
-    subtitle: 'The main video playback area where you watch the content. You can play or pause the content by clicking on it, and you can scroll through the video using the progress bar below the player.',
+    subtitle: 'The main area where the video plays. Click the video to play or pause it, and use the progress bar to move through it.',
   },
   {
     targetId: 'training-user-data',
     title: 'Creator-provided Indicators',
-    subtitle: 'These are signals added by the creator of the video, such as the video title, description, or added hashtags. These indicators help viewers gain a better understanding of the content.',
+    subtitle: 'Details the creator adds to the video, such as the title, description, and hashtags, to help viewers understand the content.',
   },
   {
     targetId: 'training-platform-data',
     title: 'Platform-provided Indicators',
-    subtitle: 'YouTube adds an "Altered or Synthetic Content" label when it flags a video as synthetic or AI-generated, so that viewers are aware of its nature before watching.',
+    subtitle: 'YouTube adds an "Altered or synthetic content" label to videos it identifies as AI-generated, so viewers know before watching.',
   },
   {
     targetId: 'training-comments',
     title: 'Community Signals (User Comments)',
-    subtitle: 'These are insights shared by viewers of the content in the comment section, reflecting how the community perceives the content. User comments often reveal what the wider community thinks about the video, including doubts or observations about whether the content is AI-generated.',
+    subtitle: 'Comments show what viewers think of the video, including doubts or observations about whether it is AI-generated.',
   },
   {
     targetId: 'training-community-lens-header',
     title: 'CommunityLens',
-    subtitle: 'CommunityLens is an integrated feature on YouTube that gives you an in-depth look at what the community thinks about an AI-generated video. It uses signals like user comments to summarize how viewers perceive and trust the content, point out potential risks, and highlight references or resources shared by the community to provide additional context.',
+    subtitle: 'CommunityLens is a YouTube feature that summarizes what viewers think about an AI-generated video. Using signals like comments, it shows how much viewers trust the content, flags potential risks, and collects resources the community has shared.',
   },
   {
     targetId: 'training-community-lens-details',
     title: 'Detailed Breakdown of CommunityLens',
-    subtitle: 'CommunityLens analyzes community signals to help you evaluate AI-generated videos through three features: (1) Community Consensus summarizes how viewers perceive the content\'s reliability, (2) Potential Risk Patterns highlight specific concerns raised by the community, and (3) Community References extract useful links shared by viewers to help verify claims.',
+    subtitle: 'CommunityLens has three parts: (1) Community Consensus summarizes how reliable viewers find the content, (2) Potential Risk Patterns highlights concerns viewers raised, and (3) Community References lists links viewers shared to help verify claims.',
   },
   {
     targetId: 'training-c2pa-modal',
     title: 'Content Credentials with a Platform-provided C2PA Design',
-    subtitle: <>C2PA is an open standard that attaches verifiable details to digital content. A platform-provided C2PA layout explains these details directly on the video, showing you who created the content, how it was generated, the AI tools used, and any subsequent edits. <a href="https://c2pa.org/" target="_blank" rel="noopener noreferrer" className="font-bold underline hover:text-blue-700">Learn more about C2PA</a>.</>,
+    subtitle: <>C2PA is an open standard that attaches verifiable details to digital content. Click the Content Credentials badge on the video to see who created it, how it was made, which AI tools were used, and any later edits. <a href="https://c2pa.org/" target="_blank" rel="noopener noreferrer" className="font-bold underline hover:text-blue-700">Learn more about C2PA</a>.</>,
   },
 ];
 
@@ -687,7 +684,7 @@ function AppContent() {
 
       checkAndCreateUser();
     }
-  }, [location.search]);
+  }, [location.search, location.pathname]);
   const [selectedCategory, setSelectedCategory] = useState("All");
   const [searchQuery, setSearchQuery] = useState("");
   const [videos, setVideos] = useState(INITIAL_VIDEOS);
@@ -723,7 +720,7 @@ function AppContent() {
     if (idx !== -1 && idx !== currentSurveyIndex) {
       setCurrentSurveyIndex(idx);
     } else if (!pathId) {
-      navigate(`/${surveyQueue[0]}`, { replace: true });
+      navigate({ pathname: `/${surveyQueue[0]}`, search: location.search }, { replace: true });
     }
   }, [location.pathname, surveyQueue, isTrainingMode]);
 

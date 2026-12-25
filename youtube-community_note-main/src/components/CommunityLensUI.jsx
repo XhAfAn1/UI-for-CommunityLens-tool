@@ -1,9 +1,11 @@
 import React, { useState, useEffect } from 'react';
-import { ChevronDown, ChevronUp, ShieldAlert, Activity, ThumbsUp, ThumbsDown, AlertOctagon, ExternalLink, FileText, Share2, Box, PlaySquare } from 'lucide-react';
+import { ChevronDown, ChevronUp, ShieldAlert, Activity, ThumbsUp, ThumbsDown, AlertOctagon, ExternalLink, FileText, Share2, Box, PlaySquare, Hash } from 'lucide-react';
 import { NOTE_DATABASE, INITIAL_VIDEOS } from '../data/mockData';
 
 const CommunityLensUI = ({ videoId, isDarkMode, toggleTheme, initialOpen = true, activeTrainingStep }) => {
   const [isOpen, setIsOpen] = useState(initialOpen);
+  // Training page uses the updated card design; survey videos keep the original
+  const isTraining = activeTrainingStep !== undefined;
 
   useEffect(() => {
     // Step 6 (index 5) is Detailed Breakdown
@@ -39,7 +41,9 @@ const CommunityLensUI = ({ videoId, isDarkMode, toggleTheme, initialOpen = true,
     riskItemBg: isDarkMode ? 'bg-[#1e1e1e] border-[#3f3f3f]' : 'bg-white border-gray-200',
     riskHigh: isDarkMode ? 'bg-red-900/50 text-red-200 border-red-800' : 'bg-red-100 text-red-700 border-red-200',
     riskMid: isDarkMode ? 'bg-orange-900/50 text-orange-200 border-orange-800' : 'bg-orange-100 text-orange-700 border-orange-200',
-    riskLow: isDarkMode ? 'bg-zinc-800 text-zinc-300 border-zinc-700' : 'bg-gray-100 text-gray-600 border-gray-200',
+    riskLow: isTraining
+      ? (isDarkMode ? 'bg-green-900/50 text-green-200 border-green-800' : 'bg-[#e3f4e8] text-[#1d6b35] border-[#a7d9b5]')
+      : (isDarkMode ? 'bg-zinc-800 text-zinc-300 border-zinc-700' : 'bg-gray-100 text-gray-600 border-gray-200'),
     footerBorder: isDarkMode ? 'border-[#3f3f3f]' : 'border-gray-200',
     footerText: isDarkMode ? 'text-[#aaaaaa]' : 'text-gray-500',
     footerBrand: isDarkMode ? 'text-white' : 'text-black'
@@ -60,6 +64,15 @@ const CommunityLensUI = ({ videoId, isDarkMode, toggleTheme, initialOpen = true,
 
   // Function to guess an icon and title for references since data is just strings
   const parseReference = (refText) => {
+    if (typeof refText === 'object') {
+      return { 
+        title: refText.title || "Reference", 
+        text: refText.text || refText.desc || "", 
+        isUrl: !!refText.url, 
+        url: refText.url || null, 
+        Icon: refText.icon === 'hash' ? Hash : refText.url ? ExternalLink : FileText
+      };
+    }
     const isUrl = refText.match(/https?:\/\/[^\s]+/);
     let title = isUrl ? "External Link" : "Reference";
     let Icon = isUrl ? ExternalLink : FileText;
@@ -181,7 +194,7 @@ const CommunityLensUI = ({ videoId, isDarkMode, toggleTheme, initialOpen = true,
             <div className={`flex flex-col rounded-xl overflow-hidden border mb-1 ${theme.cardBorder}`}>
               <div className={`w-full p-2 pl-3 flex items-center gap-2 ${theme.cardHeaderBg}`}>
                 <ExternalLink size={16} className={theme.cardHeaderText} />
-                <h4 className={`${theme.cardHeaderText} font-bold text-xs uppercase tracking-wider`}>References</h4>
+                <h4 className={`${theme.cardHeaderText} font-bold text-xs uppercase tracking-wider`}>Evidence Cited in the Comments</h4>
               </div>
               <div className="p-2 flex-1 flex flex-col gap-1.5">
                 {data.references && data.references.length > 0 ? (

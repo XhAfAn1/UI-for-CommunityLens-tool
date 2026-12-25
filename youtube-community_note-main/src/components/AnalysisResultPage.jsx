@@ -11,12 +11,41 @@ import {
 } from 'recharts';
 
 const COMPONENT_NAME_MAPPING = {
+  // Video
+  'video': 'Video',
+  'Video': 'Video',
+  'training-video': 'Video',
+
+  // Creator indicators
   'user-data': 'Creator-driven indicators',
+  'Creator-driven indicators': 'Creator-driven indicators',
+  'creator-driven indicators': 'Creator-driven indicators',
+  'training-user-data': 'Creator-driven indicators',
+
+  // Platform indicators
   'platform-data': 'Platform indicators',
+  'Platform indicators': 'Platform indicators',
+  'platform-provided indicators': 'Platform indicators',
+  'Platform-provided indicators': 'Platform indicators',
+  'training-platform-data': 'Platform indicators',
+
+  // CommunityLens
   'community-tool': 'CommunityLens',
+  'communitylens': 'CommunityLens',
+  'CommunityLens': 'CommunityLens',
+  'training-community-tool': 'CommunityLens',
+
+  // Comments
   'comments': 'User Comments',
+  'user comments': 'User Comments',
+  'User Comments': 'User Comments',
+  'training-comments': 'User Comments',
+
+  // C2PA
   'c2pa-button': 'C2PA Design',
-  'video': 'Video'
+  'c2pa design': 'C2PA Design',
+  'C2PA Design': 'C2PA Design',
+  'training-c2pa-button': 'C2PA Design'
 };
 
 const COMPONENT_COLORS = {
@@ -214,31 +243,47 @@ const AnalysisResultPage = () => {
     setIsDeleting(true);
     try {
       const { type, id } = deleteTarget;
-      
+
       if (type === 'user') {
         const pid = id;
         const videoIds = Object.keys(data[pid] || {});
-        for (const vId of videoIds) {
-          await deleteDoc(doc(db, 'users', pid, 'videos', vId));
-        }
+        // Delete all video sub-docs in parallel, then delete the parent doc
+        await Promise.all(
+          videoIds.map(vId => deleteDoc(doc(db, 'users analytical data', pid, 'videos', vId)))
+        );
+        await deleteDoc(doc(db, 'users analytical data', pid));
         const newData = { ...data };
         delete newData[pid];
         setData(newData);
+
       } else if (type === 'content') {
         const videoId = id;
         const newData = { ...data };
+
+        // Collect all video-level deletes across all users in parallel
+        const videoDeletions = [];
+        const emptyUserIds = [];
         for (const pid of Object.keys(newData)) {
           if (newData[pid][videoId]) {
-            await deleteDoc(doc(db, 'users', pid, 'videos', videoId));
+            videoDeletions.push(deleteDoc(doc(db, 'users analytical data', pid, 'videos', videoId)));
             delete newData[pid][videoId];
             if (Object.keys(newData[pid]).length === 0) {
+              emptyUserIds.push(pid);
               delete newData[pid];
             }
           }
         }
+        // Run all video deletes in parallel
+        await Promise.all(videoDeletions);
+        // Then clean up any now-empty user docs in parallel
+        if (emptyUserIds.length > 0) {
+          await Promise.all(
+            emptyUserIds.map(pid => deleteDoc(doc(db, 'users analytical data', pid)))
+          );
+        }
         setData(newData);
       }
-      
+
       setDeleteTarget(null);
     } catch (err) {
       console.error("Error deleting data:", err);
